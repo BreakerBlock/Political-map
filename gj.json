@@ -332,6 +332,26 @@
    "desc": "Vankar weavers make shawls and stoles on pit looms just outside Bhuj",
    "wiki": "Bhuj",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Undhiyu, Surat",
+   "cat": "cuisine",
+   "lat": 21.205,
+   "lng": 72.84,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Surat's winter one-pot of seasonal vegetables, traditionally cooked upside down in earthen pots",
+   "wiki": "Undhiyu"
+  },
+  {
+   "name": "Sankheda Furniture",
+   "cat": "arts",
+   "lat": 22.1708,
+   "lng": 73.5792,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "GI-tagged lacquered teak furniture painted in maroon and gold",
+   "wiki": "Sankheda_furniture"
   }
  ]
 }

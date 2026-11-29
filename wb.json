@@ -310,6 +310,27 @@
    "desc": "Santiniketan's winter fair of Baul music and crafts, held since 1894",
    "wiki": "Santiniketan",
    "best": "Dec"
+  },
+  {
+   "name": "Gorumara National Park",
+   "cat": "fauna",
+   "lat": 26.7,
+   "lng": 88.8,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Dooars grassland and forest known for its Indian one-horned rhinos",
+   "wiki": "Gorumara_National_Park",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Tiger Hill, Darjeeling",
+   "cat": "scenic",
+   "lat": 26.9948,
+   "lng": 88.2854,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "2,590 m sunrise point where Kanchenjunga lights up before the valleys",
+   "wiki": "Tiger_Hill,_Darjeeling"
   }
  ]
 }

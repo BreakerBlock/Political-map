@@ -131,6 +131,16 @@
    "desc": "Berma (fermented fish), mosdeng relishes and chuak rice beer",
    "wiki": "Tripuri_cuisine",
    "best": "All year"
+  },
+  {
+   "name": "Pilak",
+   "cat": "history",
+   "lat": 23.2,
+   "lng": 91.6,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "8th\u201312th-century Buddhist and Hindu terracottas and sculptures in South Tripura",
+   "wiki": "Pilak,_Tripura"
   }
  ]
 }

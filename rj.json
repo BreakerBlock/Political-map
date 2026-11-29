@@ -486,6 +486,26 @@
    "desc": "Jodhpur's festival of Marwar folk music and dance",
    "wiki": "Jodhpur",
    "best": "Oct"
+  },
+  {
+   "name": "Guru Shikhar",
+   "cat": "scenic",
+   "lat": 24.6499,
+   "lng": 72.7763,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Highest point of the Aravallis (1,722 m) above Mount Abu, with a Dattatreya cave temple",
+   "wiki": "Guru_Shikhar"
+  },
+  {
+   "name": "Albert Hall Museum",
+   "cat": "arts",
+   "lat": 26.9118,
+   "lng": 75.8195,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Rajasthan's oldest museum (1887) in an Indo-Saracenic hall in Jaipur's Ram Niwas Garden",
+   "wiki": "Albert_Hall_Museum"
   }
  ]
 }

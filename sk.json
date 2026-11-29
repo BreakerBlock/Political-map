@@ -162,6 +162,17 @@
    "desc": "Gangtok museum and research institute of Tibetan icons, thangkas and texts, opened 1958",
    "wiki": "Namgyal_Institute_of_Tibetology",
    "best": "Mar\u2013May, Oct\u2013Dec"
+  },
+  {
+   "name": "Yuksom",
+   "cat": "history",
+   "lat": 27.3733,
+   "lng": 88.2208,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Sikkim's first capital (1642) and the trailhead for Dzongri and Goecha La",
+   "wiki": "Yuksom",
+   "best": "Mar\u2013May, Sep\u2013Nov"
   }
  ]
 }

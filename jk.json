@@ -227,6 +227,27 @@
    "desc": "Ramnagar's cheese, cooked in its own fat until golden, salted and eaten hot",
    "wiki": "Kalari_cheese",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Saffron Fields, Pampore",
+   "cat": "cuisine",
+   "lat": 34.02,
+   "lng": 74.93,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Purple crocus fields behind most of India's saffron, GI-tagged in 2020; they bloom in October",
+   "wiki": "Pampore",
+   "best": "Oct"
+  },
+  {
+   "name": "Kolahoi Glacier Trek, Aru",
+   "cat": "adventure",
+   "lat": 34.0908,
+   "lng": 75.2633,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Alpine trek from Aru near Pahalgam to the glacier below 5,425 m Kolahoi Peak",
+   "wiki": "Kolahoi_Peak"
   }
  ]
 }

@@ -417,6 +417,27 @@
    "desc": "The 'City of Biryani', where the Thalappakatti biryani house began in 1957",
    "wiki": "Dindigul",
    "best": "All year"
+  },
+  {
+   "name": "Mukurthi National Park",
+   "cat": "fauna",
+   "lat": 11.2667,
+   "lng": 76.475,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "High Nilgiri grassland and shola created to protect the Nilgiri tahr",
+   "wiki": "Mukurthi_National_Park",
+   "best": "Feb\u2013May, Sep\u2013Nov"
+  },
+  {
+   "name": "DakshinaChitra",
+   "cat": "arts",
+   "lat": 12.8224,
+   "lng": 80.2431,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Living-history museum (1996) of relocated South Indian houses and crafts on the ECR",
+   "wiki": "DakshinaChitra"
   }
  ]
 }

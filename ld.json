@@ -44,6 +44,17 @@
    "desc": "Long coral island in the Amindivi group with kayaking, snorkelling and scuba diving",
    "wiki": "Kadmat_Island",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Kalpeni",
+   "cat": "scenic",
+   "lat": 10.0761,
+   "lng": 73.6461,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Inhabited Lakshadweep atoll with islets like Cheriyam across a wide lagoon",
+   "wiki": "Kalpeni",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

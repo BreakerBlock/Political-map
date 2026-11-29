@@ -4487,7 +4487,152 @@
    "desc": "Portuguese church of 1603 in the walled town of Moti Daman, with a richly carved fa\u00e7ade",
    "wiki": "Daman,_India",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Asola Bhatti Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 28.4761,
+   "lng": 77.23,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Delhi's wild side on the southern Aravalli ridge \u2014 leopards, nilgai and golden jackals since 1986",
+   "wiki": "Asola_Bhatti_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Parambikulam Tiger Reserve",
+   "cat": "fauna",
+   "lat": 10.3833,
+   "lng": 76.7083,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Teak forests of the Anamalai hills with tigers, gaur, Nilgiri tahr and lion-tailed macaques",
+   "wiki": "Parambikulam_Tiger_Reserve",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Gorumara National Park",
+   "cat": "fauna",
+   "lat": 26.7,
+   "lng": 88.8,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Dooars grassland and forest known for its Indian one-horned rhinos",
+   "wiki": "Gorumara_National_Park",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Kanwar Lake Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 25.61,
+   "lng": 86.14,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Asia's largest freshwater oxbow lake and Bihar's first Ramsar site, busy with winter birds",
+   "wiki": "Kanwar_Lake_Bird_Sanctuary",
+   "best": "Sep\u2013Apr"
+  },
+  {
+   "name": "Irani Chai, Hyderabad",
+   "cat": "cuisine",
+   "lat": 17.3616,
+   "lng": 78.4747,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Milky Irani chai with Osmania biscuits in the old city's Irani caf\u00e9s",
+   "wiki": "Irani_caf%C3%A9"
+  },
+  {
+   "name": "Saffron Fields, Pampore",
+   "cat": "cuisine",
+   "lat": 34.02,
+   "lng": 74.93,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Purple crocus fields behind most of India's saffron, GI-tagged in 2020; they bloom in October",
+   "wiki": "Pampore",
+   "best": "Oct"
+  },
+  {
+   "name": "Kotumsar Cave",
+   "cat": "adventure",
+   "lat": 18.8692,
+   "lng": 81.9347,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Limestone cave near Jagdalpur with a ~200 m main tunnel and blind fish; closed in the monsoon",
+   "wiki": "Kotumsar_Cave"
+  },
+  {
+   "name": "Gaumukh\u2013Tapovan Trek",
+   "cat": "adventure",
+   "lat": 30.9268,
+   "lng": 79.0808,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Walk ~18 km from Gangotri to the Gangotri Glacier's snout at Gomukh, then up to Tapovan under Shivling",
+   "wiki": "Gangotri_Glacier"
+  },
+  {
+   "name": "Tiger Hill, Darjeeling",
+   "cat": "scenic",
+   "lat": 26.9948,
+   "lng": 88.2854,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "2,590 m sunrise point where Kanchenjunga lights up before the valleys",
+   "wiki": "Tiger_Hill,_Darjeeling"
+  },
+  {
+   "name": "Yuksom",
+   "cat": "history",
+   "lat": 27.3733,
+   "lng": 88.2208,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Sikkim's first capital (1642) and the trailhead for Dzongri and Goecha La",
+   "wiki": "Yuksom",
+   "best": "Mar\u2013May, Sep\u2013Nov"
+  },
+  {
+   "name": "Salar Jung Museum",
+   "cat": "arts",
+   "lat": 17.3714,
+   "lng": 78.4803,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "One of India's great museums (1951): sculptures, paintings, manuscripts and ceramics by the Musi",
+   "wiki": "Salar_Jung_Museum"
+  },
+  {
+   "name": "Albert Hall Museum",
+   "cat": "arts",
+   "lat": 26.9118,
+   "lng": 75.8195,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Rajasthan's oldest museum (1887) in an Indo-Saracenic hall in Jaipur's Ram Niwas Garden",
+   "wiki": "Albert_Hall_Museum"
+  },
+  {
+   "name": "DakshinaChitra",
+   "cat": "arts",
+   "lat": 12.8224,
+   "lng": 80.2431,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Living-history museum (1996) of relocated South Indian houses and crafts on the ECR",
+   "wiki": "DakshinaChitra"
+  },
+  {
+   "name": "National Museum, New Delhi",
+   "cat": "arts",
+   "lat": 28.6118,
+   "lng": 77.2193,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "About 200,000 works spanning 5,000 years, from Harappan finds to miniatures",
+   "wiki": "National_Museum_of_India"
   }
  ],
- "total": 777
+ "total": 806
 }

@@ -163,6 +163,16 @@
    "desc": "Try dhuska, deep-fried rice-and-lentil pancakes, with a spicy gram curry",
    "wiki": "Jharkhandi_cuisine",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Hazaribagh Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.1475,
+   "lng": 85.36,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Hilly 1955 sanctuary of sal forest with chital, sambar and sloth bears",
+   "wiki": "Hazaribagh_Wildlife_Sanctuary"
   }
  ]
 }

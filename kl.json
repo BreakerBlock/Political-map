@@ -393,6 +393,37 @@
    "desc": "Kerala's first bird sanctuary, on the Periyar; Salim Ali rated it peninsular India's richest bird habitat",
    "wiki": "Thattekad_Bird_Sanctuary",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Parambikulam Tiger Reserve",
+   "cat": "fauna",
+   "lat": 10.3833,
+   "lng": 76.7083,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Teak forests of the Anamalai hills with tigers, gaur, Nilgiri tahr and lion-tailed macaques",
+   "wiki": "Parambikulam_Tiger_Reserve",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Chinnar Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 10.3,
+   "lng": 77.175,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Dry rain-shadow forest near Munnar, home to Kerala's largest mugger population and grizzled giant squirrels",
+   "wiki": "Chinnar_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Napier Museum",
+   "cat": "arts",
+   "lat": 8.5086,
+   "lng": 76.955,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Art and natural-history museum with bronzes, ivory carvings and a temple chariot",
+   "wiki": "Napier_Museum"
   }
  ]
 }

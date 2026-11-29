@@ -141,6 +141,16 @@
    "desc": "Pnar festival 'to drive away disease': logs are paraded and plunged into a mud pool",
    "wiki": "Jowai",
    "best": "Jul"
+  },
+  {
+   "name": "Elephant Falls",
+   "cat": "scenic",
+   "lat": 25.5379,
+   "lng": 91.8221,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Tiered waterfall ~12 km from Shillong, named by the British after an elephant-shaped rock",
+   "wiki": "Elephant_Falls"
   }
  ]
 }

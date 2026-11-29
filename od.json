@@ -262,6 +262,16 @@
    "desc": "Kartika Purnima fair on the Mahanadi honouring the Odia mariners who sailed to Bali",
    "wiki": "Cuttack",
    "best": "Nov"
+  },
+  {
+   "name": "Nandankanan Zoological Park",
+   "cat": "fauna",
+   "lat": 20.4,
+   "lng": 85.8147,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Bhubaneswar's 1960 zoo and botanical park, famous for white tigers and gharial breeding",
+   "wiki": "Nandankanan_Zoological_Park"
   }
  ]
 }

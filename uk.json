@@ -367,6 +367,16 @@
    "desc": "Trek from Munsiyari up the Goriganga valley to the glacier that feeds the river",
    "wiki": "Milam_Glacier",
    "best": "Mar\u2013May, Sep\u2013Oct"
+  },
+  {
+   "name": "Gaumukh\u2013Tapovan Trek",
+   "cat": "adventure",
+   "lat": 30.9268,
+   "lng": 79.0808,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Walk ~18 km from Gangotri to the Gangotri Glacier's snout at Gomukh, then up to Tapovan under Shivling",
+   "wiki": "Gangotri_Glacier"
   }
  ]
 }

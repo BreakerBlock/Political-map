@@ -207,6 +207,27 @@
    "desc": "Maki & Associates' 2015 museum \u2014 the Didarganj Yakshi and Bihar's deep past",
    "wiki": "Bihar_Museum",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kanwar Lake Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 25.61,
+   "lng": 86.14,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Asia's largest freshwater oxbow lake and Bihar's first Ramsar site, busy with winter birds",
+   "wiki": "Kanwar_Lake_Bird_Sanctuary",
+   "best": "Sep\u2013Apr"
+  },
+  {
+   "name": "Mithila Makhana, Darbhanga",
+   "cat": "cuisine",
+   "lat": 26.17,
+   "lng": 85.9,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "GI-tagged fox nuts (2022) from Mithila, which grows most of India's makhana",
+   "wiki": "Mithila_Makhana"
   }
  ]
 }

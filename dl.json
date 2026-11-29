@@ -203,6 +203,26 @@
    "desc": "India's premier modern art museum, in Jaipur House near India Gate since 1954",
    "wiki": "National_Gallery_of_Modern_Art",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Asola Bhatti Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 28.4761,
+   "lng": 77.23,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Delhi's wild side on the southern Aravalli ridge \u2014 leopards, nilgai and golden jackals since 1986",
+   "wiki": "Asola_Bhatti_Wildlife_Sanctuary"
+  },
+  {
+   "name": "National Museum, New Delhi",
+   "cat": "arts",
+   "lat": 28.6118,
+   "lng": 77.2193,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "About 200,000 works spanning 5,000 years, from Harappan finds to miniatures",
+   "wiki": "National_Museum_of_India"
   }
  ]
 }

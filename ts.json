@@ -225,6 +225,36 @@
    "desc": "A biennial four-day forest jatara at Medaram honouring the tribal goddesses Sammakka and Sarakka",
    "wiki": "Sammakka_Saralamma_Jatara",
    "best": "Feb"
+  },
+  {
+   "name": "Kawal Tiger Reserve",
+   "cat": "fauna",
+   "lat": 19.1189,
+   "lng": 78.999,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Godavari-belt teak forest with tigers, gaur, sloth bears and the four-horned antelope",
+   "wiki": "Kawal_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Irani Chai, Hyderabad",
+   "cat": "cuisine",
+   "lat": 17.3616,
+   "lng": 78.4747,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Milky Irani chai with Osmania biscuits in the old city's Irani caf\u00e9s",
+   "wiki": "Irani_caf%C3%A9"
+  },
+  {
+   "name": "Salar Jung Museum",
+   "cat": "arts",
+   "lat": 17.3714,
+   "lng": 78.4803,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "One of India's great museums (1951): sculptures, paintings, manuscripts and ceramics by the Musi",
+   "wiki": "Salar_Jung_Museum"
   }
  ]
 }

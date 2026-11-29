@@ -290,6 +290,14 @@
      "key": "LD|Kadmat Island",
      "line": "Kayak and dive in a Lakshadweep coral lagoon.",
      "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "UK|Gaumukh\u2013Tapovan Trek",
+     "line": "Hike to the glacier snout where the Bhagirathi is born."
+    },
+    {
+     "key": "CG|Kotumsar Cave",
+     "line": "Duck into a limestone cave where blind fish live in the dark."
     }
    ]
   },
@@ -558,6 +566,21 @@
      "key": "OD|Gahirmatha Marine Sanctuary",
      "line": "Where olive ridley turtles come ashore in their thousands to nest.",
      "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "WB|Gorumara National Park",
+     "line": "Watch one-horned rhinos graze the Dooars grasslands.",
+     "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "BR|Kanwar Lake Bird Sanctuary",
+     "line": "Scan Asia's largest freshwater oxbow lake for winter migrants.",
+     "season": "Sep\u2013Apr"
+    },
+    {
+     "key": "KL|Parambikulam Tiger Reserve",
+     "line": "Track gaur and lion-tailed macaques through Anamalai teak.",
+     "season": "Nov\u2013Apr"
     }
    ]
   },
@@ -859,6 +882,10 @@
      "key": "JK|Gurez Valley",
      "line": "A hidden Kishanganga valley of log villages beneath Habba Khatoon peak.",
      "season": "May\u2013Oct"
+    },
+    {
+     "key": "WB|Tiger Hill, Darjeeling",
+     "line": "Watch Kanchenjunga turn pink before the sun reaches the valleys."
     }
    ]
   },
@@ -993,6 +1020,15 @@
      "key": "KA|Benne Dosa, Davanagere",
      "line": "Butter-laced dosa straight off Davanagere's griddles.",
      "season": "All year"
+    },
+    {
+     "key": "JK|Saffron Fields, Pampore",
+     "line": "Walk purple crocus fields as Kashmir's saffron is picked.",
+     "season": "Oct"
+    },
+    {
+     "key": "TS|Irani Chai, Hyderabad",
+     "line": "Dunk an Osmania biscuit in milky Irani chai in the old city."
     }
    ]
   },
@@ -1127,6 +1163,14 @@
      "key": "SK|Namgyal Institute of Tibetology",
      "line": "Study thangkas and icons in Gangtok's Tibetology museum.",
      "season": "Mar\u2013May, Oct\u2013Dec"
+    },
+    {
+     "key": "TS|Salar Jung Museum",
+     "line": "Lose an afternoon among a Nizam-era minister's vast collection."
+    },
+    {
+     "key": "TN|DakshinaChitra",
+     "line": "Walk through relocated South Indian homes and watch crafts being made."
     }
    ]
   },

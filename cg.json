@@ -153,6 +153,16 @@
    "desc": "Food of India's rice bowl: rice, rice flour, curd and greens; try bore baasi",
    "wiki": "Chhattisgarhi_cuisine",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Kotumsar Cave",
+   "cat": "adventure",
+   "lat": 18.8692,
+   "lng": 81.9347,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Limestone cave near Jagdalpur with a ~200 m main tunnel and blind fish; closed in the monsoon",
+   "wiki": "Kotumsar_Cave"
   }
  ]
 }
