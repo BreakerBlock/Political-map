@@ -298,6 +298,10 @@
     {
      "key": "CG|Kotumsar Cave",
      "line": "Duck into a limestone cave where blind fish live in the dark."
+    },
+    {
+     "key": "KL|Muzhappilangad Drive-in Beach",
+     "line": "Drive along the surf on Kerala's longest drive-in beach."
     }
    ]
   },
@@ -463,6 +467,26 @@
     {
      "key": "OD|Bali Jatra, Cuttack",
      "line": "Wander a week-long fair on the Mahanadi that honours Odisha's seafaring past.",
+     "season": "Nov"
+    },
+    {
+     "key": "WB|Joydev Kenduli Baul Mela",
+     "line": "Sleep under the stars while wandering Bauls sing all night.",
+     "season": "Jan"
+    },
+    {
+     "key": "KL|Pulikali, Thrissur",
+     "line": "Watch painted tigers dance through Thrissur on Onam.",
+     "season": "Aug\u2013Sep"
+    },
+    {
+     "key": "TN|Madras Music Season",
+     "line": "Hop between Carnatic concerts and canteen filter coffee in Margazhi.",
+     "season": "Dec"
+    },
+    {
+     "key": "ML|Shillong Cherry Blossom Festival",
+     "line": "See Shillong's streets blush pink with wild cherry blossom.",
      "season": "Nov"
     }
    ]
@@ -670,6 +694,18 @@
      "key": "AS|Umananda Temple",
      "line": "Take the ferry to a Shiva temple on a tiny island in the Brahmaputra.",
      "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "TN|Sri Ranganathaswamy Temple, Srirangam",
+     "line": "Walk seven concentric walls into the world's largest working temple."
+    },
+    {
+     "key": "MH|Haji Ali Dargah",
+     "line": "Cross the causeway at low tide to a shrine floating off Worli."
+    },
+    {
+     "key": "KA|Namdroling Monastery, Bylakuppe",
+     "line": "Hear monks chant beneath three giant gilded Buddhas."
     }
    ]
   },
@@ -1029,6 +1065,15 @@
     {
      "key": "TS|Irani Chai, Hyderabad",
      "line": "Dunk an Osmania biscuit in milky Irani chai in the old city."
+    },
+    {
+     "key": "MH|Alphonso Mangoes, Ratnagiri",
+     "line": "Eat a hapus mango in the Konkan, where it grows.",
+     "season": "Apr\u2013Jun"
+    },
+    {
+     "key": "MH|Sula Vineyards, Nashik",
+     "line": "Taste Indian wine among Nashik's vineyards."
     }
    ]
   },

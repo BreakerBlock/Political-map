@@ -529,6 +529,26 @@
    "desc": "Western Ghats tiger reserve around the Bhadra reservoir, a sanctuary since 1951",
    "wiki": "Bhadra_Wildlife_Sanctuary",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Namdroling Monastery, Bylakuppe",
+   "cat": "religious",
+   "lat": 12.4305,
+   "lng": 75.9674,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "The Golden Temple of the Tibetan settlement \u2014 the world's largest Nyingma teaching centre, founded 1963",
+   "wiki": "Namdroling_Monastery"
+  },
+  {
+   "name": "Baba Budangiri Coffee Hills",
+   "cat": "cuisine",
+   "lat": 13.421,
+   "lng": 75.763,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "1,895 m hills where Baba Budan planted coffee seeds from Mocha \u2014 the cradle of Indian coffee",
+   "wiki": "Baba_Budangiri"
   }
  ]
 }

@@ -419,6 +419,68 @@
    "desc": "Beak-shaped cliff above Khandala, a favourite for rock climbing and rappelling",
    "wiki": "Khandala",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Haji Ali Dargah",
+   "cat": "religious",
+   "lat": 18.985,
+   "lng": 72.81,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mosque and shrine of 1431 on an islet off Worli, reached by a 1 km causeway only at low tide",
+   "wiki": "Haji_Ali_Dargah"
+  },
+  {
+   "name": "Hazur Sahib, Nanded",
+   "cat": "religious",
+   "lat": 19.1528,
+   "lng": 77.3186,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "One of the five Sikh takhts, built 1832\u201337 on the Godavari where Guru Gobind Singh died in 1708",
+   "wiki": "Hazur_Sahib"
+  },
+  {
+   "name": "Sawai Gandharva Bhimsen Festival, Pune",
+   "cat": "festivals",
+   "lat": 18.5211,
+   "lng": 73.8553,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Pune's all-night Hindustani classical festival, held every December since 1953",
+   "wiki": "Sawai_Gandharva_Bhimsen_Festival",
+   "best": "Dec"
+  },
+  {
+   "name": "Alphonso Mangoes, Ratnagiri",
+   "cat": "cuisine",
+   "lat": 16.9944,
+   "lng": 73.3,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "The Konkan's hapus, GI-tagged in 2018 \u2014 India's most prized mango",
+   "wiki": "Alphonso_mango",
+   "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Sula Vineyards, Nashik",
+   "cat": "cuisine",
+   "lat": 20.0069,
+   "lng": 73.6885,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Vineyard and tasting room founded in 1999 that put Nashik on India's wine map",
+   "wiki": "Sula_Vineyards"
+  },
+  {
+   "name": "Nagpur Oranges",
+   "cat": "cuisine",
+   "lat": 21.15,
+   "lng": 79.083,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "The Orange City's GI-tagged (2014) mandarins; the ambiya crop ripens Sep\u2013Dec",
+   "wiki": "Nagpur_orange"
   }
  ]
 }

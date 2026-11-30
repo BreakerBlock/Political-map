@@ -352,6 +352,17 @@
    "stateCode": "GJ",
    "desc": "GI-tagged lacquered teak furniture painted in maroon and gold",
    "wiki": "Sankheda_furniture"
+  },
+  {
+   "name": "Bhavnath Mahashivratri Fair, Junagadh",
+   "cat": "festivals",
+   "lat": 21.5222,
+   "lng": 70.4579,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Naga sadhus gather at the foot of Girnar for the midnight Mahapuja on Maha Shivaratri",
+   "wiki": "Bhavnath_fair",
+   "best": "Feb\u2013Mar"
   }
  ]
 }

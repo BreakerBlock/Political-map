@@ -151,6 +151,17 @@
    "stateCode": "ML",
    "desc": "Tiered waterfall ~12 km from Shillong, named by the British after an elephant-shaped rock",
    "wiki": "Elephant_Falls"
+  },
+  {
+   "name": "Shillong Cherry Blossom Festival",
+   "cat": "festivals",
+   "lat": 25.5822,
+   "lng": 91.8944,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Shillong turns pink each November as wild Himalayan cherry trees bloom; held since 2016",
+   "wiki": "Shillong_Cherry_Blossom_Festival",
+   "best": "Nov"
   }
  ]
 }

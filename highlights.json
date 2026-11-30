@@ -4632,7 +4632,134 @@
    "stateCode": "DL",
    "desc": "About 200,000 works spanning 5,000 years, from Harappan finds to miniatures",
    "wiki": "National_Museum_of_India"
+  },
+  {
+   "name": "Sri Ranganathaswamy Temple, Srirangam",
+   "cat": "religious",
+   "lat": 10.8625,
+   "lng": 78.6897,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Island temple on the Kaveri, often called the world's largest functioning religious complex; its Margazhi festival draws about a million",
+   "wiki": "Ranganathaswamy_Temple,_Srirangam",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Madras Music Season",
+   "cat": "festivals",
+   "lat": 13.0825,
+   "lng": 80.275,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Margazhi in Chennai: hundreds of Carnatic concerts and dance recitals, led by the Music Academy (1928)",
+   "wiki": "Madras_Music_Season",
+   "best": "Dec"
+  },
+  {
+   "name": "Haji Ali Dargah",
+   "cat": "religious",
+   "lat": 18.985,
+   "lng": 72.81,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mosque and shrine of 1431 on an islet off Worli, reached by a 1 km causeway only at low tide",
+   "wiki": "Haji_Ali_Dargah"
+  },
+  {
+   "name": "Alphonso Mangoes, Ratnagiri",
+   "cat": "cuisine",
+   "lat": 16.9944,
+   "lng": 73.3,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "The Konkan's hapus, GI-tagged in 2018 \u2014 India's most prized mango",
+   "wiki": "Alphonso_mango",
+   "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Sula Vineyards, Nashik",
+   "cat": "cuisine",
+   "lat": 20.0069,
+   "lng": 73.6885,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Vineyard and tasting room founded in 1999 that put Nashik on India's wine map",
+   "wiki": "Sula_Vineyards"
+  },
+  {
+   "name": "Namdroling Monastery, Bylakuppe",
+   "cat": "religious",
+   "lat": 12.4305,
+   "lng": 75.9674,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "The Golden Temple of the Tibetan settlement \u2014 the world's largest Nyingma teaching centre, founded 1963",
+   "wiki": "Namdroling_Monastery"
+  },
+  {
+   "name": "Paradesi Synagogue",
+   "cat": "religious",
+   "lat": 9.9572,
+   "lng": 76.2594,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Built in 1568 in Jew Town, Mattancherry \u2014 the oldest active synagogue in the Commonwealth",
+   "wiki": "Paradesi_Synagogue"
+  },
+  {
+   "name": "Pulikali, Thrissur",
+   "cat": "festivals",
+   "lat": 10.5249,
+   "lng": 76.2144,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Painted tiger dancers parade around Thekkinkadu Maidan on the fourth day of Onam",
+   "wiki": "Puli_Kali",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Golden Pagoda, Namsai",
+   "cat": "religious",
+   "lat": 27.7725,
+   "lng": 95.9749,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Kongmu Kham, a gilded Burmese-style Theravada pagoda of the Tai-Khamti people, opened in 2010",
+   "wiki": "Golden_Pagoda,_Namsai"
+  },
+  {
+   "name": "Jaipur Literature Festival",
+   "cat": "festivals",
+   "lat": 26.915,
+   "lng": 75.82,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Founded 2006 and billed as the greatest literary show on Earth \u2014 free talks every late January",
+   "wiki": "Jaipur_Literature_Festival",
+   "best": "Jan"
+  },
+  {
+   "name": "Joydev Kenduli Baul Mela",
+   "cat": "festivals",
+   "lat": 23.63,
+   "lng": 87.43,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bauls sing on the Ajay river at Makar Sankranti in the village held to be poet Jayadeva's birthplace",
+   "wiki": "Jaydev_Kenduli",
+   "best": "Jan"
+  },
+  {
+   "name": "Shillong Cherry Blossom Festival",
+   "cat": "festivals",
+   "lat": 25.5822,
+   "lng": 91.8944,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Shillong turns pink each November as wild Himalayan cherry trees bloom; held since 2016",
+   "wiki": "Shillong_Cherry_Blossom_Festival",
+   "best": "Nov"
   }
  ],
- "total": 806
+ "total": 837
 }

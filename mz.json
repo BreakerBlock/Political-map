@@ -132,6 +132,16 @@
    "desc": "The 'Rice Bowl of Mizoram', a 1,678 m town of paddy fields near the Myanmar border",
    "wiki": "Champhai",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Palak Dil",
+   "cat": "scenic",
+   "lat": 22.3403,
+   "lng": 92.9425,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Mizoram's largest lake, in the forested far south near Phura",
+   "wiki": "Palak_Dil"
   }
  ]
 }

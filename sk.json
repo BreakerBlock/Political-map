@@ -173,6 +173,17 @@
    "desc": "Sikkim's first capital (1642) and the trailhead for Dzongri and Goecha La",
    "wiki": "Yuksom",
    "best": "Mar\u2013May, Sep\u2013Nov"
+  },
+  {
+   "name": "Tashiding Monastery",
+   "cat": "religious",
+   "lat": 27.3083,
+   "lng": 88.2981,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Hilltop monastery founded in 1641, home of the Bumchu sacred-water festival",
+   "wiki": "Tashiding_Monastery",
+   "best": "Feb\u2013Mar"
   }
  ]
 }

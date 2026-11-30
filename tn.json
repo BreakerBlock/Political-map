@@ -438,6 +438,39 @@
    "stateCode": "TN",
    "desc": "Living-history museum (1996) of relocated South Indian houses and crafts on the ECR",
    "wiki": "DakshinaChitra"
+  },
+  {
+   "name": "Sri Ranganathaswamy Temple, Srirangam",
+   "cat": "religious",
+   "lat": 10.8625,
+   "lng": 78.6897,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Island temple on the Kaveri, often called the world's largest functioning religious complex; its Margazhi festival draws about a million",
+   "wiki": "Ranganathaswamy_Temple,_Srirangam",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Velankanni Basilica",
+   "cat": "religious",
+   "lat": 10.68,
+   "lng": 79.8497,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Basilica of Our Lady of Good Health, a minor basilica since 1962; its feast runs 29 Aug \u2013 8 Sep",
+   "wiki": "Basilica_of_Our_Lady_of_Good_Health,_Velankanni",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Madras Music Season",
+   "cat": "festivals",
+   "lat": 13.0825,
+   "lng": 80.275,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Margazhi in Chennai: hundreds of Carnatic concerts and dance recitals, led by the Music Academy (1928)",
+   "wiki": "Madras_Music_Season",
+   "best": "Dec"
   }
  ]
 }

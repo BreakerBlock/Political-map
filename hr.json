@@ -144,6 +144,16 @@
    "desc": "Shivalik-foothill shrine at Panchkula built 1811\u201315, with big Navratri melas",
    "wiki": "Mata_Mansa_Devi_Mandir",
    "best": "Sep\u2013Apr"
+  },
+  {
+   "name": "Jyotisar",
+   "cat": "religious",
+   "lat": 29.9614,
+   "lng": 76.7711,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "The spot in Kurukshetra where Krishna is said to have spoken the Bhagavad Gita to Arjuna",
+   "wiki": "Jyotisar"
   }
  ]
 }

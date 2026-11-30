@@ -195,6 +195,17 @@
    "desc": "Where Guru Gobind Singh's youngest sons were martyred in 1705",
    "wiki": "Gurdwara_Fatehgarh_Sahib",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Harballabh Sangeet Sammelan, Jalandhar",
+   "cat": "festivals",
+   "lat": 31.3436,
+   "lng": 75.5831,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Classical music at Devi Talab Mandir every late December since 1875",
+   "wiki": "Harballabh_Sangeet_Sammelan",
+   "best": "Dec"
   }
  ]
 }

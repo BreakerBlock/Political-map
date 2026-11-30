@@ -228,6 +228,16 @@
    "stateCode": "BR",
    "desc": "GI-tagged fox nuts (2022) from Mithila, which grows most of India's makhana",
    "wiki": "Mithila_Makhana"
+  },
+  {
+   "name": "Shahi Litchi, Muzaffarpur",
+   "cat": "cuisine",
+   "lat": 26.1225,
+   "lng": 85.3906,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "The Lychee Kingdom: GI-tagged Shahi litchi (2018) from Muzaffarpur's orchards",
+   "wiki": "Shahi_lychee"
   }
  ]
 }

@@ -506,6 +506,17 @@
    "stateCode": "RJ",
    "desc": "Rajasthan's oldest museum (1887) in an Indo-Saracenic hall in Jaipur's Ram Niwas Garden",
    "wiki": "Albert_Hall_Museum"
+  },
+  {
+   "name": "Jaipur Literature Festival",
+   "cat": "festivals",
+   "lat": 26.915,
+   "lng": 75.82,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Founded 2006 and billed as the greatest literary show on Earth \u2014 free talks every late January",
+   "wiki": "Jaipur_Literature_Festival",
+   "best": "Jan"
   }
  ]
 }

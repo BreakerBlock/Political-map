@@ -357,6 +357,17 @@
    "desc": "Old Himalayan trade fair on the Sutlej: wool, dry fruit and Chamurthi horses",
    "wiki": "Rampur,_Himachal_Pradesh",
    "best": "Nov"
+  },
+  {
+   "name": "Shimla Ice Skating Rink",
+   "cat": "adventure",
+   "lat": 31.1033,
+   "lng": 77.1722,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Skate under the Ridge on South Asia's largest natural ice rink, open Dec\u2013Feb",
+   "wiki": "Shimla",
+   "best": "Dec\u2013Feb"
   }
  ]
 }

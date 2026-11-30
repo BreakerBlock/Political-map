@@ -225,6 +225,17 @@
    "desc": "Kakinada's hollow fried pastry soaked in sugar syrup, the gottam kaja",
    "wiki": "Kakinada_Kaja",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Guntur Chilli Market",
+   "cat": "cuisine",
+   "lat": 16.3008,
+   "lng": 80.4428,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Asia's largest chilli market yard, home of the fiery Guntur Sannam",
+   "wiki": "Guntur_chilli",
+   "best": "Dec\u2013May"
   }
  ]
 }

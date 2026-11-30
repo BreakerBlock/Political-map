@@ -331,6 +331,17 @@
    "stateCode": "WB",
    "desc": "2,590 m sunrise point where Kanchenjunga lights up before the valleys",
    "wiki": "Tiger_Hill,_Darjeeling"
+  },
+  {
+   "name": "Joydev Kenduli Baul Mela",
+   "cat": "festivals",
+   "lat": 23.63,
+   "lng": 87.43,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bauls sing on the Ajay river at Makar Sankranti in the village held to be poet Jayadeva's birthplace",
+   "wiki": "Jaydev_Kenduli",
+   "best": "Jan"
   }
  ]
 }

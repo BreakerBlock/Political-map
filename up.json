@@ -324,6 +324,16 @@
    "desc": "'The Ceramics City', with hundreds of workshops making glazed pottery",
    "wiki": "Khurja",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dasheri Mangoes, Malihabad",
+   "cat": "cuisine",
+   "lat": 26.94,
+   "lng": 80.72,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Orchard town near Lucknow that leads India in growing and exporting Dasheri mangoes",
+   "wiki": "Malihabad"
   }
  ]
 }

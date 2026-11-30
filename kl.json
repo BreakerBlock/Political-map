@@ -424,6 +424,37 @@
    "stateCode": "KL",
    "desc": "Art and natural-history museum with bronzes, ivory carvings and a temple chariot",
    "wiki": "Napier_Museum"
+  },
+  {
+   "name": "Paradesi Synagogue",
+   "cat": "religious",
+   "lat": 9.9572,
+   "lng": 76.2594,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Built in 1568 in Jew Town, Mattancherry \u2014 the oldest active synagogue in the Commonwealth",
+   "wiki": "Paradesi_Synagogue"
+  },
+  {
+   "name": "Pulikali, Thrissur",
+   "cat": "festivals",
+   "lat": 10.5249,
+   "lng": 76.2144,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Painted tiger dancers parade around Thekkinkadu Maidan on the fourth day of Onam",
+   "wiki": "Puli_Kali",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Muzhappilangad Drive-in Beach",
+   "cat": "adventure",
+   "lat": 11.7962,
+   "lng": 75.442,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "A 3.8 km beach near Kannur firm enough to drive along the surf",
+   "wiki": "Muzhappilangad_Beach"
   }
  ]
 }
