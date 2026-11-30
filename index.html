@@ -8,13 +8,25 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="theme-color" content="#B5452A">
 <meta name="apple-mobile-web-app-title" content="BharatYatra">
+<script>
+/* Start downloading the place data right away, in parallel with Leaflet and the fonts, instead of after them.
+   The app below picks these promises up (BOOT.*) and falls back to its own fetches if any of them failed. */
+window.BOOT=(()=>{try{const F={cache:'no-cache'},j=u=>fetch(u,F).then(r=>r.ok?r.json():null).catch(()=>null);
+  const idx=j('states-index.json');
+  return{idx,hl:j('highlights.json'),geo:j('india-boundary.geojson'),
+    states:idx.then(i=>{const o={};if(i)for(const sc in i)o[sc]=j(sc.toLowerCase()+'.json');return o})}}catch(e){return null}})();
+</script>
+<link rel="preconnect" href="https://server.arcgisonline.com">
+<link rel="preconnect" href="https://en.wikipedia.org" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
   --parchment:#F5EDE0;--surface:#FFFDF8;--surface-hover:#F0E8DA;
@@ -102,7 +114,7 @@ header h1 span{color:var(--accent)}
 .place-list::-webkit-scrollbar{width:4px}
 .place-list::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
 .place-list{padding:6px 8px 10px}
-.place-card{position:relative;padding:10px 10px 10px 12px;border-radius:10px;cursor:pointer;display:flex;align-items:flex-start;gap:11px;border:1px solid transparent;transition:background .15s,box-shadow .18s,transform .18s,border-color .15s;animation:cardIn .28s ease both}
+.place-card{position:relative;padding:10px 10px 10px 12px;border-radius:10px;cursor:pointer;display:flex;align-items:flex-start;gap:11px;border:1px solid transparent;transition:background .15s,box-shadow .18s,transform .18s,border-color .15s;animation:cardIn .28s ease both;content-visibility:auto;contain-intrinsic-size:auto 92px}
 .place-card+.place-card{margin-top:2px}
 .place-card::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--c);opacity:0;transition:opacity .15s}
 .place-card:hover{background:#fff;border-color:var(--border-light);box-shadow:0 4px 14px rgba(44,24,16,0.08);transform:translateX(2px)}
@@ -532,6 +544,15 @@ body.flying .fo-btn{opacity:0;pointer-events:none}
 .fo-next{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
 body.flying .teaser,body.flying .sp{display:none}
 body.flying .leaflet-control-scale{opacity:0;transition:opacity .3s}
+/* Map credits fold into a small ⓘ (tap to read them) instead of a full-width strip */
+.leaflet-control-attribution.attr-mini{font-size:0!important;line-height:0!important;padding:0!important;width:20px;height:20px;border-radius:10px;margin:0 6px 6px 0!important;background:rgba(18,12,8,.5)!important;color:#F5EDE0;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);box-shadow:0 0 0 1px rgba(255,233,199,.25);transition:background .2s}
+.attr-mini::before{content:'i';font:italic 700 12px/1 Georgia,'Times New Roman',serif;color:#FFE9C7}
+.attr-mini:hover{background:rgba(18,12,8,.75)!important}
+.attr-mini a{display:none}
+.leaflet-control-attribution.attr-mini.open{font-size:10px!important;line-height:1.5!important;width:auto;height:auto;max-width:calc(100vw - 24px);padding:3px 10px!important;display:block;white-space:normal;text-align:right}
+.attr-mini.open::before{display:none}
+.attr-mini.open a{display:inline;color:#FFD39A}
+
 .md-chip.md-fly{background:linear-gradient(135deg,#24508F,#0E7C86);--c:#24508F;color:#fff}
 .md-chip.md-dice{background:linear-gradient(135deg,#138808,#0E7C86);--c:#0E7C86;color:#fff}
 .md-chip.md-toy{background:linear-gradient(135deg,#B8862B,#8A2B2B);--c:#B8862B;color:#fff}
@@ -726,7 +747,6 @@ button,a,.place-card,.cat-btn{-webkit-tap-highlight-color:transparent;touch-acti
   body.list-open .pc-chev{transform:rotate(180deg)}
   .leaflet-control-zoom a{width:38px!important;height:38px!important;line-height:38px!important}
   .disclaimer{font-size:0.5rem;bottom:20px;left:6px}
-  .leaflet-control-attribution{font-size:9px!important;line-height:1.5!important;padding:0 5px!important;max-width:100%}
   .place-count{padding:6px 12px}
   .place-count .total-badge{font-size:0.62rem}
   .vt{padding:6px 12px;font-size:0.78rem}
@@ -1112,6 +1132,9 @@ body.dz-open .leaflet-control-container{visibility:hidden}
 <script>
 const CONTACT_EMAIL='utkarsh.khurana@outlook.com';
 const DATA_BASE='';
+// Data files are revalidated with the server (ETag → 304) instead of re-downloaded with a ?v=<time> buster,
+// so repeat visits reuse the browser cache yet still pick up new places as soon as they're pushed.
+const FRESH={cache:'no-cache'};
 
 const ICONS={
 scenic:`<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21l4-10 4 10"/><path d="M2 21l5-12 3 6"/><circle cx="18" cy="5" r="2"/></svg>`,
@@ -1150,8 +1173,14 @@ showAllIndia();
 /* Basemap: key-free Esri World_Imagery satellite at every zoom (satellite only, per Utkarsh 2026-11-12).
    The imagery draws NO borders or labels, so india-boundary.geojson stays the only boundary on the map. */
 const ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/';
-const satTiles=L.tileLayer(ESRI+'World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics',maxNativeZoom:18,maxZoom:19,className:'tile-sat'}).addTo(map);
+const satTiles=L.tileLayer(ESRI+'World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics',maxNativeZoom:18,maxZoom:19,className:'tile-sat',updateWhenZooming:false,keepBuffer:3}).addTo(map);
 document.body.classList.add('sat-on');
+// Credits stay on the map (Esri and OSM require them) but fold into a small ⓘ; tap or Enter to read them.
+map.attributionControl.setPrefix(false);
+(()=>{const el=map.attributionControl.getContainer();el.classList.add('attr-mini');el.title='Map credits';el.setAttribute('role','button');el.tabIndex=0;el.setAttribute('aria-label','Map credits');
+  const tog=e=>{if(e.target.closest&&e.target.closest('a'))return;el.classList.toggle('open')};
+  el.addEventListener('click',tog);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(e)}});
+  map.on('click movestart',()=>el.classList.remove('open'))})();
 L.control.scale({imperial:false,position:'bottomright'}).addTo(map);
 
 const clusters=L.markerClusterGroup({maxClusterRadius:45,spiderfyOnMaxZoom:true,showCoverageOnHover:false,zoomToBoundsOnClick:true,disableClusteringAtZoom:12});
@@ -1242,8 +1271,9 @@ syncLabels();
 let indiaGeo=null; // the official outline, kept for the designer's route map
 async function loadBoundary(){
   try{
-    const r=await fetch('india-boundary.geojson');if(!r.ok)throw 0;
-    const g=await r.json();indiaGeo=g;
+    let g=window.BOOT?await Promise.resolve(window.BOOT.geo).catch(()=>null):null;
+    if(!g){const r=await fetch('india-boundary.geojson',FRESH);if(!r.ok)throw 0;g=await r.json()}
+    indiaGeo=g;
     const holes=g.features[0].geometry.coordinates.map(p=>p[0].map(pt=>[pt[1],pt[0]]));
     // Neighbouring countries sink into a deep blue-grey veil so India glows on the satellite imagery
     L.polygon([[ [-89,-179],[-89,179],[89,179],[89,-179] ],...holes],{stroke:false,fillColor:'#0A1218',fillOpacity:0.5,interactive:false,className:'india-mask'}).addTo(map);
@@ -1277,21 +1307,24 @@ map.on('moveend',async()=>{
 /* ══════ DATA LOADING ══════ */
 async function init(){
   try{
-    const [hlRes,siRes]=await Promise.all([
-      fetch(DATA_BASE+'highlights.json?v='+Date.now()),
-      fetch(DATA_BASE+'states-index.json?v='+Date.now())
-    ]);
-    if(!hlRes.ok||!siRes.ok)throw new Error('init fetch failed');
-    const hlData=await hlRes.json();
-    const siData=await siRes.json();
-    highlightPlaces=hlData.places;
-    totalPlaces=hlData.total;
-    statesIndex=siData;
-    allPlaces=[...highlightPlaces];
+    // The small index comes first and every state file starts downloading the moment it arrives;
+    // the larger highlights file loads alongside (it's only a fallback for a state that fails, and the curated set).
+    const B=window.BOOT||{};
+    const hlP=Promise.resolve(B.hl).then(d=>d||fetch(DATA_BASE+'highlights.json',FRESH).then(r=>r.ok?r.json():null)).catch(()=>null);
+    let si=await Promise.resolve(B.idx).catch(()=>null);
+    if(!si){const siRes=await fetch(DATA_BASE+'states-index.json',FRESH);if(!siRes.ok)throw new Error('init fetch failed');si=await siRes.json()}
+    statesIndex=si;
     populateStateSelect();
+    totalPlaces=Object.values(statesIndex).reduce((t,s)=>t+(s.count||0),0);
     // Load every state up front so the map and the list show all places, not just highlights
-    // (each state file is small; failures fall back to that state's highlights).
-    await Promise.all(Object.keys(statesIndex).map(loadStateData));
+    const statesP=Promise.all(Object.keys(statesIndex).map(loadStateData));
+    const hlData=await hlP;
+    if(hlData){
+      highlightPlaces=hlData.places||[];totalPlaces=Math.max(totalPlaces,hlData.total||0);
+      // a state whose file failed (or hasn't arrived yet) shows its highlights meanwhile
+      allPlaces=allPlaces.concat(highlightPlaces.filter(p=>!loadedStates[p.stateCode]));
+    }
+    await statesP;
     totalPlaces=Math.max(totalPlaces,allPlaces.length);
   }catch(e){console.warn('Init:',e.message)}
   document.getElementById('loader').style.display='none';
@@ -1307,11 +1340,16 @@ function loadStateData(sc){
 async function fetchStateData(sc){
   try{
     // State files live next to index.html (e.g. kl.json); fall back to the older states/ folder layout.
-    const f=sc.toLowerCase()+'.json',v='?v='+Date.now();
-    let r=await fetch(DATA_BASE+f+v);
-    if(!r.ok)r=await fetch(DATA_BASE+'states/'+f+v);
-    if(!r.ok)throw new Error('HTTP '+r.status);
-    const d=await r.json();
+    const f=sc.toLowerCase()+'.json';
+    // use the copy the <head> started downloading, if it arrived
+    let d=null;
+    try{const pre=window.BOOT&&window.BOOT.states?(await window.BOOT.states)[sc]:null;if(pre)d=await pre}catch(e){}
+    if(!d||!d.places){
+      let r=await fetch(DATA_BASE+f,FRESH);
+      if(!r.ok)r=await fetch(DATA_BASE+'states/'+f,FRESH);
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      d=await r.json();
+    }
     loadedStates[sc]=d.places;
     // Merge: replace highlights for this state with full state data
     allPlaces=allPlaces.filter(p=>p.stateCode!==sc).concat(d.places);
@@ -1461,7 +1499,8 @@ function render(){
   let reopen=null;
   for(const[k,m] of Object.entries(markerByKey)){if(m.isPopupOpen&&m.isPopupOpen()){reopen=k;break}}
   clusters.clearLayers();stopPinLayer.clearLayers();markerByKey={};
-  document.getElementById('map').style.setProperty('--pw',popW()+'px');
+  const pw=popW();  // measure once: reading clientWidth per pin forced a layout for each of 800+ cards
+  document.getElementById('map').style.setProperty('--pw',pw+'px');
   const listEl=document.getElementById('placeList');listEl.innerHTML='';
   const q=(document.getElementById('searchInput').value||'').toLowerCase();
 
@@ -1473,7 +1512,7 @@ function render(){
   visible.forEach(p=>{
     const c=CATS[p.cat]||CATS.scenic;
     const m=L.marker([p.lat,p.lng],{icon:makeIcon(p.cat)});
-    m.bindPopup(()=>popupHTML(p,p.img?[p.img]:imgCache[p.wiki]||null),{maxWidth:popW(),minWidth:popW(),autoPanPaddingTopLeft:[16,64],autoPanPaddingBottomRight:[16,36]});
+    m.bindPopup(()=>popupHTML(p,p.img?[p.img]:imgCache[p.wiki]||null),{maxWidth:pw,minWidth:pw,autoPanPaddingTopLeft:[16,64],autoPanPaddingBottomRight:[16,36]});
     m.bindTooltip(p.name,{permanent:true,direction:'right',offset:[2,0],className:'pin-label'});
     m.on('popupopen',async()=>{
       selectCard(placeKey(p));
@@ -1598,7 +1637,8 @@ function suggestPlace(){
 const TRIP_LS='bharatyatra.trip.v1';
 let trip=[];
 const tripLayer=L.layerGroup().addTo(map);
-const findPlace=k=>allPlaces.find(p=>placeKey(p)===k);
+let _pIdx=null,_pIdxSrc=null,_pIdxLen=-1;
+const findPlace=k=>{if(_pIdxSrc!==allPlaces||_pIdxLen!==allPlaces.length){_pIdx=new Map();for(const p of allPlaces){const k=placeKey(p);if(!_pIdx.has(k))_pIdx.set(k,p)}_pIdxSrc=allPlaces;_pIdxLen=allPlaces.length}return _pIdx.get(k)};
 const inTrip=p=>trip.includes(placeKey(p));
 function tripBtnHTML(p){
   const k=encodeURIComponent(placeKey(p));
@@ -2110,7 +2150,7 @@ const hlKeys=()=>new Set(highlightPlaces.map(placeKey));
 const peekCache={};
 function peekState(sc){
   if(loadedStates[sc])return Promise.resolve(loadedStates[sc]);
-  if(!peekCache[sc])peekCache[sc]=fetch(DATA_BASE+sc.toLowerCase()+'.json?v='+Date.now()).then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[]).catch(()=>[]);
+  if(!peekCache[sc])peekCache[sc]=fetch(DATA_BASE+sc.toLowerCase()+'.json',FRESH).then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[]).catch(()=>[]);
   return peekCache[sc];
 }
 async function everyPlace(){return (await Promise.all(Object.keys(statesIndex).map(peekState))).flat()}
@@ -2207,7 +2247,7 @@ async function ensureDeckPlaces(d){
 }
 let storiesRaw={};
 async function loadStories(){
-  try{const r=await fetch(DATA_BASE+'slides.json?v='+Date.now());if(!r.ok)throw 0;storiesRaw=await r.json();storyDecks=storiesRaw.decks||[]}catch(e){storyDecks=[]}
+  try{const r=await fetch(DATA_BASE+'slides.json',FRESH);if(!r.ok)throw 0;storiesRaw=await r.json();storyDecks=storiesRaw.decks||[]}catch(e){storyDecks=[]}
   if(!storyDecks.length)return;
   storyDecks.splice(1,0,{id:'season',gen:'season',month:defaultSeasonMonth(),title:'Best in '+MONTHS[defaultSeasonMonth()],kicker:'',slides:[]},{id:'surprise',gen:'surprise',title:'Surprise me',kicker:'',slides:[]});
   flyKeys=Array.isArray(storiesRaw.flyover)?storiesRaw.flyover:[];
@@ -2666,7 +2706,7 @@ const NO_RAIL_STATES={AN:'Andaman & Nicobar',LD:'Lakshadweep'}; // no railway: r
 let airports=[],stations=[],heritage=[],railZones={};const hubMemo={};
 async function loadHubs(){
   try{
-    const [a,s]=await Promise.all(['airports.json','railway-stations.json'].map(f=>fetch(DATA_BASE+f+'?v='+Date.now()).then(r=>r.ok?r.json():null)));
+    const [a,s]=await Promise.all(['airports.json','railway-stations.json'].map(f=>fetch(DATA_BASE+f,FRESH).then(r=>r.ok?r.json():null)));
     airports=(a&&a.airports)||[];stations=(s&&s.stations)||[];heritage=(s&&s.heritage)||[];railZones=(s&&s.zones)||{};
   }catch(e){console.warn('Hubs:',e)}
   syncHubLayers();
