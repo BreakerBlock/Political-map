@@ -236,6 +236,39 @@
    "desc": "Asia's largest chilli market yard, home of the fiery Guntur Sannam",
    "wiki": "Guntur_chilli",
    "best": "Dec\u2013May"
+  },
+  {
+   "name": "Pulicat Lake Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 13.567,
+   "lng": 80.2,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Lagoon sanctuary (1976) \u2014 flocks of greater flamingos, with pelicans and storks",
+   "wiki": "Pulicat_Lake_Bird_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nelapattu Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 13.77167,
+   "lng": 79.97806,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Breeding colony of spot-billed pelicans, with black-headed ibises and openbills",
+   "wiki": "Nelapattu_Bird_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kolleru Lake",
+   "cat": "fauna",
+   "lat": 16.65,
+   "lng": 81.217,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Big freshwater lake \u2014 resident pelicans and painted storks, winter migrants Oct\u2013Mar",
+   "wiki": "Kolleru_Lake",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

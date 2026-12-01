@@ -4759,7 +4759,139 @@
    "desc": "Shillong turns pink each November as wild Himalayan cherry trees bloom; held since 2016",
    "wiki": "Shillong_Cherry_Blossom_Festival",
    "best": "Nov"
+  },
+  {
+   "name": "Pin Valley National Park",
+   "cat": "fauna",
+   "lat": 32.0,
+   "lng": 77.88,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Cold-desert park in Spiti \u2014 snow leopard, Siberian ibex and bharal roam 675 km\u00b2",
+   "wiki": "Pin_Valley_National_Park",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Kalindi Khal Trek",
+   "cat": "adventure",
+   "lat": 30.91773,
+   "lng": 79.28218,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "~86 km glacier crossing at ~5,950 m linking Gangotri to Badrinath \u2014 inner line permit needed",
+   "wiki": "Kalindi_Pass",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Kang Yatze",
+   "cat": "adventure",
+   "lat": 33.748215,
+   "lng": 77.556825,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "6,400 m peak above the Markha Valley \u2014 its 6,200 m twin is a non-technical climb",
+   "wiki": "Kang_Yatze",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Anamudi",
+   "cat": "adventure",
+   "lat": 10.16923,
+   "lng": 77.06066,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "South India's highest peak (2,695 m), in Eravikulam NP near Munnar \u2014 Nilgiri tahr country",
+   "wiki": "Anamudi",
+   "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Rajgad Fort Trek",
+   "cat": "adventure",
+   "lat": 18.246111,
+   "lng": 73.6825,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Shivaji's first capital at 1,376 m, UNESCO-listed in 2025 \u2014 big enough for an overnight stay",
+   "wiki": "Rajgad_Fort",
+   "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Agumbe Rainforest",
+   "cat": "fauna",
+   "lat": 13.5087,
+   "lng": 75.0959,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "One of India's wettest places \u2014 king cobra country, with a rainforest research station since 2005",
+   "wiki": "Agumbe",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Buxa Tiger Reserve",
+   "cat": "fauna",
+   "lat": 26.65,
+   "lng": 89.58,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "760 km\u00b2 of Dooars forest (1983) \u2014 elephants, gaur and clouded leopard below Bhutan",
+   "wiki": "Buxa_Tiger_Reserve",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Kolleru Lake",
+   "cat": "fauna",
+   "lat": 16.65,
+   "lng": 81.217,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Big freshwater lake \u2014 resident pelicans and painted storks, winter migrants Oct\u2013Mar",
+   "wiki": "Kolleru_Lake",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kotgarh Apple Orchards",
+   "cat": "cuisine",
+   "lat": 31.31,
+   "lng": 77.47,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "The \u2018Apple Bowl of India\u2019 \u2014 Satyanand Stokes planted India's first American apple tree here in 1916",
+   "wiki": "Kotgarh",
+   "best": "Aug\u2013Oct"
+  },
+  {
+   "name": "Bagru Block Printing",
+   "cat": "arts",
+   "lat": 26.82,
+   "lng": 75.55,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Chhipa printers' town \u2014 Dabu mud-resist prints in indigo and natural dyes",
+   "wiki": "Bagru_print",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Thenzawl Handloom",
+   "cat": "arts",
+   "lat": 23.32,
+   "lng": 92.75,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Centre of traditional Mizo handloom weaving, south of Aizawl",
+   "wiki": "Thenzawl",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Karaikal Beach",
+   "cat": "scenic",
+   "lat": 10.918,
+   "lng": 79.853,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Karaikal's Bay of Bengal beach beside the Arasalar estuary",
+   "wiki": "Karaikal_Beach",
+   "best": "Nov\u2013Mar"
   }
  ],
- "total": 837
+ "total": 867
 }

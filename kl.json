@@ -455,6 +455,28 @@
    "stateCode": "KL",
    "desc": "A 3.8 km beach near Kannur firm enough to drive along the surf",
    "wiki": "Muzhappilangad_Beach"
+  },
+  {
+   "name": "Anamudi",
+   "cat": "adventure",
+   "lat": 10.16923,
+   "lng": 77.06066,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "South India's highest peak (2,695 m), in Eravikulam NP near Munnar \u2014 Nilgiri tahr country",
+   "wiki": "Anamudi",
+   "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Kumily Spice Plantations",
+   "cat": "cuisine",
+   "lat": 9.61667,
+   "lng": 77.15,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Cardamom Hills spice hub beside Thekkady \u2014 cardamom, pepper, cinnamon, nutmeg and clove",
+   "wiki": "Kumily",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

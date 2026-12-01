@@ -377,6 +377,39 @@
    "stateCode": "UK",
    "desc": "Walk ~18 km from Gangotri to the Gangotri Glacier's snout at Gomukh, then up to Tapovan under Shivling",
    "wiki": "Gangotri_Glacier"
+  },
+  {
+   "name": "Deoria Tal Trek",
+   "cat": "adventure",
+   "lat": 30.52222,
+   "lng": 79.12778,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Short climb from Sari to a 2,438 m lake that mirrors Chaukhamba and the Kedar range",
+   "wiki": "Deoria_Tal",
+   "best": "Apr\u2013Jun \u00b7 Sep\u2013Nov"
+  },
+  {
+   "name": "Kedartal Trek",
+   "cat": "adventure",
+   "lat": 30.91206,
+   "lng": 78.95758,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Tough 17 km trek from Gangotri up the Kedar Ganga gorge to a glacial lake at ~4,750 m",
+   "wiki": "Kedartal",
+   "best": "May\u2013Jun \u00b7 Sep\u2013Oct"
+  },
+  {
+   "name": "Kalindi Khal Trek",
+   "cat": "adventure",
+   "lat": 30.91773,
+   "lng": 79.28218,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "~86 km glacier crossing at ~5,950 m linking Gangotri to Badrinath \u2014 inner line permit needed",
+   "wiki": "Kalindi_Pass",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

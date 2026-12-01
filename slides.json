@@ -302,6 +302,26 @@
     {
      "key": "KL|Muzhappilangad Drive-in Beach",
      "line": "Drive along the surf on Kerala's longest drive-in beach."
+    },
+    {
+     "key": "UK|Kalindi Khal Trek",
+     "line": "Cross a 5,900 m glacier pass from Gangotri to Badrinath.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "LA|Kang Yatze",
+     "line": "Summit a 6,000 m Ladakh peak above the Markha Valley.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "MH|Rajgad Fort Trek",
+     "line": "Climb to Shivaji's first capital and sleep among its ramparts.",
+     "season": "Jul\u2013Feb"
+    },
+    {
+     "key": "HP|Kareri Lake Trek",
+     "line": "Hike above Dharamshala to a high lake with a hilltop temple.",
+     "season": "May\u2013Jun \u00b7 Sep\u2013Nov"
     }
    ]
   },
@@ -605,6 +625,21 @@
      "key": "KL|Parambikulam Tiger Reserve",
      "line": "Track gaur and lion-tailed macaques through Anamalai teak.",
      "season": "Nov\u2013Apr"
+    },
+    {
+     "key": "HP|Pin Valley National Park",
+     "line": "Scan Spiti\u2019s cliffs for snow leopard, ibex and blue sheep.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "KA|Agumbe Rainforest",
+     "line": "Walk the rain-soaked forest where king cobras rule.",
+     "season": "Oct\u2013Feb"
+    },
+    {
+     "key": "AP|Nelapattu Bird Sanctuary",
+     "line": "Watch spot-billed pelicans raise their chicks.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1074,6 +1109,16 @@
     {
      "key": "MH|Sula Vineyards, Nashik",
      "line": "Taste Indian wine among Nashik's vineyards."
+    },
+    {
+     "key": "HP|Kotgarh Apple Orchards",
+     "line": "Pick apples where India's first American apple tree took root.",
+     "season": "Aug\u2013Oct"
+    },
+    {
+     "key": "WB|Tiretta Bazaar, Kolkata",
+     "line": "Eat your way through Kolkata's old Chinatown.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1216,6 +1261,11 @@
     {
      "key": "TN|DakshinaChitra",
      "line": "Walk through relocated South Indian homes and watch crafts being made."
+    },
+    {
+     "key": "RJ|Bagru Block Printing",
+     "line": "Watch Chhipa printers stamp mud-resist patterns in indigo.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },

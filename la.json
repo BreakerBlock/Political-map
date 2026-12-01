@@ -215,6 +215,17 @@
    "desc": "Warming Ladakhi fare: thukpa noodle soup, tsampa barley flour, and skyu and chutagi stews",
    "wiki": "Thukpa",
    "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Kang Yatze",
+   "cat": "adventure",
+   "lat": 33.748215,
+   "lng": 77.556825,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "6,400 m peak above the Markha Valley \u2014 its 6,200 m twin is a non-technical climb",
+   "wiki": "Kang_Yatze",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

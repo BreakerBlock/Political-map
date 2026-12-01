@@ -517,6 +517,28 @@
    "desc": "Founded 2006 and billed as the greatest literary show on Earth \u2014 free talks every late January",
    "wiki": "Jaipur_Literature_Festival",
    "best": "Jan"
+  },
+  {
+   "name": "Bagru Block Printing",
+   "cat": "arts",
+   "lat": 26.82,
+   "lng": 75.55,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Chhipa printers' town \u2014 Dabu mud-resist prints in indigo and natural dyes",
+   "wiki": "Bagru_print",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Alwar Kalakand",
+   "cat": "cuisine",
+   "lat": 27.55,
+   "lng": 76.636,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Alwar's grainy milk cake, credited to Baba Thakur Das's sweet shop in 1947",
+   "wiki": "Kalakand",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

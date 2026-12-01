@@ -334,6 +334,17 @@
    "stateCode": "UP",
    "desc": "Orchard town near Lucknow that leads India in growing and exporting Dasheri mangoes",
    "wiki": "Malihabad"
+  },
+  {
+   "name": "Nizamabad Black Pottery",
+   "cat": "arts",
+   "lat": 26.05,
+   "lng": 83.06,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Smoke-fired black clay pottery with silvery engraved patterns, GI-tagged in 2015",
+   "wiki": "Nizamabad_black_clay_pottery",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

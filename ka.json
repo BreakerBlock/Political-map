@@ -549,6 +549,28 @@
    "stateCode": "KA",
    "desc": "1,895 m hills where Baba Budan planted coffee seeds from Mocha \u2014 the cradle of Indian coffee",
    "wiki": "Baba_Budangiri"
+  },
+  {
+   "name": "Agumbe Rainforest",
+   "cat": "fauna",
+   "lat": 13.5087,
+   "lng": 75.0959,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "One of India's wettest places \u2014 king cobra country, with a rainforest research station since 2005",
+   "wiki": "Agumbe",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Byadgi Chilli Market",
+   "cat": "cuisine",
+   "lat": 14.6883,
+   "lng": 75.4886,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Home of the deep-red, mild Byadgi chilli (GI-tagged 2011), traded at the town's APMC market",
+   "wiki": "Byadagi_chilli",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

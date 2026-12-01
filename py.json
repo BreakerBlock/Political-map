@@ -132,6 +132,17 @@
    "desc": "Chola bronzes and finds from the ancient port of Arikamedu",
    "wiki": "Pondicherry_Museum",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Karaikal Beach",
+   "cat": "scenic",
+   "lat": 10.918,
+   "lng": 79.853,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Karaikal's Bay of Bengal beach beside the Arasalar estuary",
+   "wiki": "Karaikal_Beach",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

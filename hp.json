@@ -368,6 +368,50 @@
    "desc": "Skate under the Ridge on South Asia's largest natural ice rink, open Dec\u2013Feb",
    "wiki": "Shimla",
    "best": "Dec\u2013Feb"
+  },
+  {
+   "name": "Pin Valley National Park",
+   "cat": "fauna",
+   "lat": 32.0,
+   "lng": 77.88,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Cold-desert park in Spiti \u2014 snow leopard, Siberian ibex and bharal roam 675 km\u00b2",
+   "wiki": "Pin_Valley_National_Park",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Kotgarh Apple Orchards",
+   "cat": "cuisine",
+   "lat": 31.31,
+   "lng": 77.47,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "The \u2018Apple Bowl of India\u2019 \u2014 Satyanand Stokes planted India's first American apple tree here in 1916",
+   "wiki": "Kotgarh",
+   "best": "Aug\u2013Oct"
+  },
+  {
+   "name": "Kasauli Brewery and Distillery",
+   "cat": "cuisine",
+   "lat": 30.9032,
+   "lng": 76.9748,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Set up by Edward Dyer in 1855 \u2014 the birthplace of Lion, Asia's oldest beer brand still in production",
+   "wiki": "Kasauli_Brewery_and_Distillery",
+   "best": "Mar\u2013Jun"
+  },
+  {
+   "name": "Kareri Lake Trek",
+   "cat": "adventure",
+   "lat": 32.3256,
+   "lng": 76.2736,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "13 km trek above Dharamshala to a 2,934 m lake with a hilltop Shiva temple; frozen Dec\u2013Mar",
+   "wiki": "Kareri_Lake",
+   "best": "May\u2013Jun \u00b7 Sep\u2013Nov"
   }
  ]
 }

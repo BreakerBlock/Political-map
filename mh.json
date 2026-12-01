@@ -481,6 +481,50 @@
    "stateCode": "MH",
    "desc": "The Orange City's GI-tagged (2014) mandarins; the ambiya crop ripens Sep\u2013Dec",
    "wiki": "Nagpur_orange"
+  },
+  {
+   "name": "Rajgad Fort Trek",
+   "cat": "adventure",
+   "lat": 18.246111,
+   "lng": 73.6825,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Shivaji's first capital at 1,376 m, UNESCO-listed in 2025 \u2014 big enough for an overnight stay",
+   "wiki": "Rajgad_Fort",
+   "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Devkund Waterfall Trek",
+   "cat": "adventure",
+   "lat": 18.4775,
+   "lng": 73.40861,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "6.5 km forest trek near Bhira to a plunge-pool waterfall \u2014 go with a guide",
+   "wiki": "Devkund_Waterfall",
+   "best": "Sep\u2013Nov"
+  },
+  {
+   "name": "Radhanagari Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 16.38483,
+   "lng": 73.95533,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Sahyadri stronghold of the Indian bison \u2014 about 1,091 gaur counted in 2014",
+   "wiki": "Radhanagari_Wildlife_Sanctuary",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Nagzira Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 21.243942,
+   "lng": 79.985962,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Teak-forest sanctuary (1970) with tiger, leopard, gaur, dhole and ~166 bird species",
+   "wiki": "Nagzira",
+   "best": "Oct\u2013Jun"
   }
  ]
 }

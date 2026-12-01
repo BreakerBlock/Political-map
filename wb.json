@@ -342,6 +342,39 @@
    "desc": "Bauls sing on the Ajay river at Makar Sankranti in the village held to be poet Jayadeva's birthplace",
    "wiki": "Jaydev_Kenduli",
    "best": "Jan"
+  },
+  {
+   "name": "Buxa Tiger Reserve",
+   "cat": "fauna",
+   "lat": 26.65,
+   "lng": 89.58,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "760 km\u00b2 of Dooars forest (1983) \u2014 elephants, gaur and clouded leopard below Bhutan",
+   "wiki": "Buxa_Tiger_Reserve",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Bandel Cheese",
+   "cat": "cuisine",
+   "lat": 22.922743,
+   "lng": 88.379542,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Salted, crumbly cheese \u2014 plain or smoked \u2014 a Portuguese legacy named after Bandel",
+   "wiki": "Bandel_cheese",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tiretta Bazaar, Kolkata",
+   "cat": "cuisine",
+   "lat": 22.57389,
+   "lng": 88.355,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata's old Chinatown, named after Venetian Edoardo Tiretta \u2014 still known for Chinese food",
+   "wiki": "Tiriti_Bazaar",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

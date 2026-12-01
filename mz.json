@@ -142,6 +142,28 @@
    "stateCode": "MZ",
    "desc": "Mizoram's largest lake, in the forested far south near Phura",
    "wiki": "Palak_Dil"
+  },
+  {
+   "name": "Lengteng Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 23.83333,
+   "lng": 93.21667,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Hill sanctuary (2001) \u2014 Mrs Hume's pheasant, grey peacock-pheasant and pied hornbills",
+   "wiki": "Lengteng_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Thenzawl Handloom",
+   "cat": "arts",
+   "lat": 23.32,
+   "lng": 92.75,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Centre of traditional Mizo handloom weaving, south of Aizawl",
+   "wiki": "Thenzawl",
+   "best": "Oct\u2013Mar"
   }
  ]
 }
