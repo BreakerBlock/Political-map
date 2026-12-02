@@ -172,6 +172,17 @@
    "stateCode": "AR",
    "desc": "Kongmu Kham, a gilded Burmese-style Theravada pagoda of the Tai-Khamti people, opened in 2010",
    "wiki": "Golden_Pagoda,_Namsai"
+  },
+  {
+   "name": "Gori Chen",
+   "cat": "adventure",
+   "lat": 27.7951,
+   "lng": 92.3877,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Glacier-fed Himalayan peak group, third-highest in northeast India",
+   "wiki": "Gori_Chen",
+   "best": "Apr\u2013Jun \u00b7 Sep\u2013Oct"
   }
  ]
 }

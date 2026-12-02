@@ -322,6 +322,23 @@
      "key": "HP|Kareri Lake Trek",
      "line": "Hike above Dharamshala to a high lake with a hilltop temple.",
      "season": "May\u2013Jun \u00b7 Sep\u2013Nov"
+    },
+    {
+     "key": "JK|Kausar Nag Trek",
+     "line": "Hike from Aharbal to a 3,500 m Pir Panjal lake that thaws only in late summer.",
+     "season": "Aug\u2013Sep",
+     "title": "Kausar Nag trek"
+    },
+    {
+     "key": "LA|Nun Kun",
+     "line": "Gaze up at twin 7,000 m peaks from the Suru valley on the road to Zanskar.",
+     "season": "Jul\u2013Sep"
+    },
+    {
+     "key": "ML|Mawsmai Cave",
+     "line": "Squeeze through a lit limestone cave of stalactites near Cherrapunji.",
+     "season": "Oct\u2013Apr",
+     "title": "Caving at Mawsmai"
     }
    ]
   },
@@ -508,6 +525,30 @@
      "key": "ML|Shillong Cherry Blossom Festival",
      "line": "See Shillong's streets blush pink with wild cherry blossom.",
      "season": "Nov"
+    },
+    {
+     "key": "LA|Dosmoche, Leh",
+     "line": "Masked cham dancers close Ladakh's New Year below Leh Palace.",
+     "season": "Feb",
+     "title": "Dosmoche in Leh"
+    },
+    {
+     "key": "JH|Shravani Mela, Deoghar",
+     "line": "Walk with saffron-clad pilgrims carrying Ganga water 105 km to Baidyanath.",
+     "season": "Jul\u2013Aug",
+     "title": "Shravani Mela, Deoghar"
+    },
+    {
+     "key": "AP|Srivari Brahmotsavam, Tirumala",
+     "line": "Nine nights of processions for Lord Venkateswara, peaking with the Garuda Seva.",
+     "season": "Sep\u2013Oct",
+     "title": "Brahmotsavam at Tirumala"
+    },
+    {
+     "key": "JK|Kheer Bhawani Mela, Tulmulla",
+     "line": "Kashmiri Pandits gather at the sacred spring of Tulmulla on Jyeshtha Ashtami.",
+     "season": "May\u2013Jun",
+     "title": "Kheer Bhawani Mela"
     }
    ]
   },
@@ -1119,6 +1160,17 @@
      "key": "WB|Tiretta Bazaar, Kolkata",
      "line": "Eat your way through Kolkata's old Chinatown.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DL|Karim's, Old Delhi",
+     "line": "Mutton korma and kebabs in Gali Kababian, serving since 1913 beside Jama Masjid.",
+     "season": "All year",
+     "title": "Karim's, Old Delhi"
+    },
+    {
+     "key": "SK|Temi Tea Garden",
+     "line": "Walk the terraces of Temi, planted in 1969 by Sikkim's last Chogyal.",
+     "season": "Mar\u2013May \u00b7 Oct\u2013Nov"
     }
    ]
   },
@@ -1265,6 +1317,16 @@
     {
      "key": "RJ|Bagru Block Printing",
      "line": "Watch Chhipa printers stamp mud-resist patterns in indigo.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MH|Jehangir Art Gallery",
+     "line": "Browse India's best-known contemporary art gallery in Kala Ghoda \u2014 entry is free.",
+     "season": "All year"
+    },
+    {
+     "key": "UP|Bharat Kala Bhavan",
+     "line": "Mughal and Pahari miniatures in a museum on the BHU campus, Varanasi.",
      "season": "Oct\u2013Mar"
     }
    ]

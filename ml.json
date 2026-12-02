@@ -162,6 +162,17 @@
    "desc": "Shillong turns pink each November as wild Himalayan cherry trees bloom; held since 2016",
    "wiki": "Shillong_Cherry_Blossom_Festival",
    "best": "Nov"
+  },
+  {
+   "name": "Mawsmai Cave",
+   "cat": "adventure",
+   "lat": 25.2958,
+   "lng": 91.6906,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Lit limestone cave near Cherrapunji with stalactites and stalagmites",
+   "wiki": "Mawsmai_Cave",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

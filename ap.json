@@ -269,6 +269,28 @@
    "desc": "Big freshwater lake \u2014 resident pelicans and painted storks, winter migrants Oct\u2013Mar",
    "wiki": "Kolleru_Lake",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Srivari Brahmotsavam, Tirumala",
+   "cat": "festivals",
+   "lat": 13.6833,
+   "lng": 79.3472,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Nine-day festival of Venkateswara, with the Garuda Seva procession on the fifth night",
+   "wiki": "Srivari_Brahmotsavam",
+   "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Narasapuram Crochet Lace",
+   "cat": "arts",
+   "lat": 16.4361,
+   "lng": 81.7016,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Godavari delta town where handmade cotton crochet lace is a leading industry",
+   "wiki": "Narasapuram",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

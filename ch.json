@@ -87,6 +87,17 @@
    "desc": "Linear park of gardens and trails along a seasonal stream, running from Sector 1 to 53",
    "wiki": "Leisure_Valley,_Chandigarh",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Parrot Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 30.725,
+   "lng": 76.7792,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Sector 21 bird sanctuary where parrots gather in the hundreds",
+   "wiki": "Parrot_Bird_Sanctuary,_Chandigarh",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

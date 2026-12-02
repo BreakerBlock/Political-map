@@ -410,6 +410,28 @@
    "desc": "~86 km glacier crossing at ~5,950 m linking Gangotri to Badrinath \u2014 inner line permit needed",
    "wiki": "Kalindi_Pass",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Kanwar Yatra, Haridwar",
+   "cat": "festivals",
+   "lat": 29.9567,
+   "lng": 78.1708,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Shravan pilgrimage where millions of kanwariyas collect Ganga water at Haridwar",
+   "wiki": "Kanwar_Yatra",
+   "best": "Jul\u2013Aug"
+  },
+  {
+   "name": "Khatling Glacier Trek",
+   "cat": "adventure",
+   "lat": 30.8278,
+   "lng": 78.9222,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Source of the Bhilangana, reached by a 45 km trek from Ghuttu via Gangi",
+   "wiki": "Khatling_Glacier",
+   "best": "May\u2013Jun \u00b7 Sep\u2013Oct"
   }
  ]
 }

@@ -255,6 +255,17 @@
    "stateCode": "TS",
    "desc": "One of India's great museums (1951): sculptures, paintings, manuscripts and ceramics by the Musi",
    "wiki": "Salar_Jung_Museum"
+  },
+  {
+   "name": "Karachi Bakery, Hyderabad",
+   "cat": "cuisine",
+   "lat": 17.3845,
+   "lng": 78.4751,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Bakery founded in 1953 at Moazzam Jahi Market, known for its fruit biscuits",
+   "wiki": "Karachi_Bakery",
+   "best": "All year"
   }
  ]
 }

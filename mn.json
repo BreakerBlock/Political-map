@@ -140,6 +140,39 @@
    "stateCode": "MN",
    "desc": "Village east of Imphal where pottery is made by hand only by married women",
    "wiki": "Andro,_Imphal_East"
+  },
+  {
+   "name": "Imphal War Cemetery",
+   "cat": "history",
+   "lat": 24.8225,
+   "lng": 93.9462,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "CWGC cemetery with about 1,600 graves, nearly all from the Second World War",
+   "wiki": "Imphal_War_Cemetery",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Chak-Hao Black Rice, Imphal",
+   "cat": "cuisine",
+   "lat": 24.8074,
+   "lng": 93.9384,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "GI-tagged aromatic black rice of the Imphal valley, cooked into chakhao kheer",
+   "wiki": "Chak-Hao_black_rice",
+   "best": "All year"
+  },
+  {
+   "name": "Mount Koubru",
+   "cat": "adventure",
+   "lat": 25.063,
+   "lng": 93.8717,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Sacred 2,131 m Manipur peak popular for hiking, climbing and pilgrimage",
+   "wiki": "Mount_Koubru",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

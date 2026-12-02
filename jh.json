@@ -173,6 +173,17 @@
    "stateCode": "JH",
    "desc": "Hilly 1955 sanctuary of sal forest with chital, sambar and sloth bears",
    "wiki": "Hazaribagh_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Shravani Mela, Deoghar",
+   "cat": "festivals",
+   "lat": 24.4925,
+   "lng": 86.7,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Month-long Shravan pilgrimage carrying Ganga water 105 km on foot to Baidyanath",
+   "wiki": "Shravani_Mela",
+   "best": "Jul\u2013Aug"
   }
  ]
 }

@@ -151,6 +151,17 @@
    "stateCode": "TR",
    "desc": "Late-15th-century hilltop Kali temple of Maharaja Dhanya Manikya, beside the Bangladesh border",
    "wiki": "Kasbeswari_Kali_Mata"
+  },
+  {
+   "name": "Rowa Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.29,
+   "lng": 92.17,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Small North Tripura sanctuary of mixed forest with barking deer and macaques",
+   "wiki": "Rowa_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

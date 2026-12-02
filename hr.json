@@ -154,6 +154,28 @@
    "stateCode": "HR",
    "desc": "The spot in Kurukshetra where Krishna is said to have spoken the Bhagavad Gita to Arjuna",
    "wiki": "Jyotisar"
+  },
+  {
+   "name": "Agroha Mound",
+   "cat": "history",
+   "lat": 29.3317,
+   "lng": 75.6194,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Ancient fortified-town mound with a Buddhist stupa, linked to Maharaja Agrasen",
+   "wiki": "Agroha_Mound",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kapal Mochan Mela",
+   "cat": "festivals",
+   "lat": 30.3256,
+   "lng": 77.3175,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "November fair at an ancient pond sacred to Hindus and Sikhs, drawing lakhs of pilgrims",
+   "wiki": "Kapal_Mochan",
+   "best": "Nov"
   }
  ]
 }

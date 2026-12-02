@@ -152,6 +152,17 @@
    "stateCode": "NL",
    "desc": "Mushroom-domed stone pillars of the medieval Dimasa Kachari kingdom, still a mystery",
    "wiki": "Ruins_of_Kachari_Rajbari"
+  },
+  {
+   "name": "Lake Shilloi",
+   "cat": "scenic",
+   "lat": 25.5954,
+   "lng": 94.793,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Highland lake near L\u00fctsam village in Nagaland's remote Meluri district",
+   "wiki": "Lake_Shilloi",
+   "best": "Oct\u2013May"
   }
  ]
 }

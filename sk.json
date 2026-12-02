@@ -184,6 +184,17 @@
    "desc": "Hilltop monastery founded in 1641, home of the Bumchu sacred-water festival",
    "wiki": "Tashiding_Monastery",
    "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Temi Tea Garden",
+   "cat": "cuisine",
+   "lat": 27.2367,
+   "lng": 88.4222,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Organic tea estate of 177 hectares, set up in 1969 by Sikkim's last Chogyal",
+   "wiki": "Temi_Tea_Garden",
+   "best": "Mar\u2013May \u00b7 Oct\u2013Nov"
   }
  ]
 }

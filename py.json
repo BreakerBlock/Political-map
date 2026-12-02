@@ -143,6 +143,17 @@
    "desc": "Karaikal's Bay of Bengal beach beside the Arasalar estuary",
    "wiki": "Karaikal_Beach",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Kameeswarar Temple, Villianur",
+   "cat": "religious",
+   "lat": 11.9145,
+   "lng": 79.7558,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Chola-era Shiva temple at Villianur with a Kokilamba Amman shrine and temple tank",
+   "wiki": "Kameeswarar_temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

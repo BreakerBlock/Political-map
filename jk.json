@@ -248,6 +248,28 @@
    "stateCode": "JK",
    "desc": "Alpine trek from Aru near Pahalgam to the glacier below 5,425 m Kolahoi Peak",
    "wiki": "Kolahoi_Peak"
+  },
+  {
+   "name": "Kheer Bhawani Mela, Tulmulla",
+   "cat": "festivals",
+   "lat": 34.2211,
+   "lng": 74.73,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Kashmiri Hindu gathering at the Tulmulla spring temple on Jyeshtha Ashtami",
+   "wiki": "Kheer_Bhawani_Temple",
+   "best": "May\u2013Jun"
+  },
+  {
+   "name": "Kausar Nag Trek",
+   "cat": "adventure",
+   "lat": 33.5123,
+   "lng": 74.7688,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "3,500 m Pir Panjal lake, a 36 km hike from Aharbal; frozen Nov\u2013Jul",
+   "wiki": "Kausar_Nag",
+   "best": "Aug\u2013Sep"
   }
  ]
 }

@@ -3,43 +3,43 @@
   "name": "Jammu & Kashmir",
   "lat": 33.8,
   "lng": 75.5,
-  "count": 23
+  "count": 25
  },
  "LA": {
   "name": "Ladakh",
   "lat": 34.3,
   "lng": 77.6,
-  "count": 21
+  "count": 23
  },
  "HP": {
   "name": "Himachal Pradesh",
   "lat": 31.8,
   "lng": 77.3,
-  "count": 38
+  "count": 39
  },
  "PB": {
   "name": "Punjab",
   "lat": 31.0,
   "lng": 75.4,
-  "count": 19
+  "count": 21
  },
  "HR": {
   "name": "Haryana",
   "lat": 29.2,
   "lng": 76.1,
-  "count": 14
+  "count": 16
  },
  "UK": {
   "name": "Uttarakhand",
   "lat": 30.1,
   "lng": 79.2,
-  "count": 38
+  "count": 40
  },
  "DL": {
   "name": "Delhi",
   "lat": 28.6,
   "lng": 77.2,
-  "count": 21
+  "count": 22
  },
  "RJ": {
   "name": "Rajasthan",
@@ -51,13 +51,13 @@
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 33
+  "count": 34
  },
  "BR": {
   "name": "Bihar",
   "lat": 25.7,
   "lng": 85.6,
-  "count": 22
+  "count": 23
  },
  "GJ": {
   "name": "Gujarat",
@@ -81,7 +81,7 @@
   "name": "Jharkhand",
   "lat": 23.6,
   "lng": 85.5,
-  "count": 16
+  "count": 17
  },
  "WB": {
   "name": "West Bengal",
@@ -93,25 +93,25 @@
   "name": "Odisha",
   "lat": 20.4,
   "lng": 84.6,
-  "count": 25
+  "count": 28
  },
  "MH": {
   "name": "Maharashtra",
   "lat": 19.3,
   "lng": 76.2,
-  "count": 49
+  "count": 50
  },
  "TS": {
   "name": "Telangana",
   "lat": 17.9,
   "lng": 79.1,
-  "count": 24
+  "count": 25
  },
  "AP": {
   "name": "Andhra Pradesh",
   "lat": 15.7,
   "lng": 79.9,
-  "count": 25
+  "count": 27
  },
  "KA": {
   "name": "Karnataka",
@@ -141,31 +141,31 @@
   "name": "Assam",
   "lat": 26.3,
   "lng": 92.9,
-  "count": 19
+  "count": 20
  },
  "ML": {
   "name": "Meghalaya",
   "lat": 25.5,
   "lng": 91.2,
-  "count": 15
+  "count": 16
  },
  "AR": {
   "name": "Arunachal Pradesh",
   "lat": 28.1,
   "lng": 94.6,
-  "count": 16
+  "count": 17
  },
  "NL": {
   "name": "Nagaland",
   "lat": 26.1,
   "lng": 94.4,
-  "count": 14
+  "count": 15
  },
  "MN": {
   "name": "Manipur",
   "lat": 24.7,
   "lng": 93.9,
-  "count": 13
+  "count": 16
  },
  "MZ": {
   "name": "Mizoram",
@@ -177,19 +177,19 @@
   "name": "Tripura",
   "lat": 23.8,
   "lng": 91.7,
-  "count": 14
+  "count": 15
  },
  "SK": {
   "name": "Sikkim",
   "lat": 27.6,
   "lng": 88.5,
-  "count": 17
+  "count": 18
  },
  "AN": {
   "name": "Andaman & Nicobar",
   "lat": 11.6,
   "lng": 92.7,
-  "count": 13
+  "count": 15
  },
  "LD": {
   "name": "Lakshadweep",
@@ -201,18 +201,18 @@
   "name": "Puducherry",
   "lat": 11.9,
   "lng": 79.8,
-  "count": 13
+  "count": 14
  },
  "CH": {
   "name": "Chandigarh",
   "lat": 30.7,
   "lng": 76.8,
-  "count": 8
+  "count": 9
  },
  "DH": {
   "name": "Dadra & Nagar Haveli and Daman & Diu",
   "lat": 20.55,
   "lng": 71.9,
-  "count": 12
+  "count": 13
  }
 }

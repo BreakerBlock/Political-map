@@ -272,6 +272,39 @@
    "stateCode": "OD",
    "desc": "Bhubaneswar's 1960 zoo and botanical park, famous for white tigers and gharial breeding",
    "wiki": "Nandankanan_Zoological_Park"
+  },
+  {
+   "name": "Rasabali, Kendrapara",
+   "cat": "cuisine",
+   "lat": 20.5033,
+   "lng": 86.4194,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Fried chhena patties in thickened milk, born at the Baladevjew Temple; GI-tagged 2023",
+   "wiki": "Rasabali",
+   "best": "All year"
+  },
+  {
+   "name": "Mahendragiri",
+   "cat": "adventure",
+   "lat": 18.9744,
+   "lng": 84.3681,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "1,501 m Eastern Ghats peak, a biodiversity hotspot dotted with old temples",
+   "wiki": "Mahendragiri_(Odisha)",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Kotpad Handloom",
+   "cat": "arts",
+   "lat": 19.1624,
+   "lng": 82.3256,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Village where tribal Mirgan weavers make vegetable-dyed handloom sarees",
+   "wiki": "Kotpad_Handloom_fabrics",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

@@ -141,6 +141,28 @@
    "desc": "Twin islands near Diglipur joined by a sandbar; turtles nest here",
    "wiki": "Ross_Island,_North_and_Middle_Andaman_district",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Samudrika Naval Marine Museum",
+   "cat": "arts",
+   "lat": 11.672,
+   "lng": 92.726,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Indian Navy museum of Andaman history, island peoples, corals and marine life",
+   "wiki": "Samudrika_Naval_Marine_Museum",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Little Andaman",
+   "cat": "scenic",
+   "lat": 10.65,
+   "lng": 92.49,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Large southern island of white beaches, waterfalls and surfing at Butler Bay",
+   "wiki": "Little_Andaman",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

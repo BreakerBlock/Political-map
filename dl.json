@@ -223,6 +223,17 @@
    "stateCode": "DL",
    "desc": "About 200,000 works spanning 5,000 years, from Harappan finds to miniatures",
    "wiki": "National_Museum_of_India"
+  },
+  {
+   "name": "Karim's, Old Delhi",
+   "cat": "cuisine",
+   "lat": 28.6507,
+   "lng": 77.2334,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Mughlai eatery founded in 1913 in Gali Kababian beside Jama Masjid",
+   "wiki": "Karim's",
+   "best": "All year"
   }
  ]
 }

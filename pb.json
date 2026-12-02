@@ -206,6 +206,28 @@
    "desc": "Classical music at Devi Talab Mandir every late December since 1875",
    "wiki": "Harballabh_Sangeet_Sammelan",
    "best": "Dec"
+  },
+  {
+   "name": "Shaheedi Jor Mela, Fatehgarh Sahib",
+   "cat": "festivals",
+   "lat": 30.6261,
+   "lng": 76.3966,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Three-day gathering marking the martyrdom of Guru Gobind Singh's youngest sons",
+   "wiki": "Shaheedi_Jor_Mela",
+   "best": "Dec"
+  },
+  {
+   "name": "Thathera Brassware, Jandiala Guru",
+   "cat": "arts",
+   "lat": 31.5614,
+   "lng": 75.0267,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Thathera brass and copper utensil craft, UNESCO-listed in 2014",
+   "wiki": "Thathera",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

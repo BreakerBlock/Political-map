@@ -525,6 +525,17 @@
    "desc": "Teak-forest sanctuary (1970) with tiger, leopard, gaur, dhole and ~166 bird species",
    "wiki": "Nagzira",
    "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Jehangir Art Gallery",
+   "cat": "arts",
+   "lat": 18.9275,
+   "lng": 72.8317,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Kala Ghoda gallery of contemporary Indian art, opened 1952, free entry",
+   "wiki": "Jehangir_Art_Gallery",
+   "best": "All year"
   }
  ]
 }

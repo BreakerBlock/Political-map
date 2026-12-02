@@ -238,6 +238,17 @@
    "stateCode": "BR",
    "desc": "The Lychee Kingdom: GI-tagged Shahi litchi (2018) from Muzaffarpur's orchards",
    "wiki": "Shahi_lychee"
+  },
+  {
+   "name": "Pitru Paksha Mela, Gaya",
+   "cat": "festivals",
+   "lat": 24.6103,
+   "lng": 85.0092,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Shraddha rites for ancestors at Vishnupad Temple on the banks of the Phalgu",
+   "wiki": "Vishnupad_Temple",
+   "best": "Sep\u2013Oct"
   }
  ]
 }
