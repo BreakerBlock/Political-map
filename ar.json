@@ -183,6 +183,16 @@
    "desc": "Glacier-fed Himalayan peak group, third-highest in northeast India",
    "wiki": "Gori_Chen",
    "best": "Apr\u2013Jun \u00b7 Sep\u2013Oct"
+  },
+  {
+   "name": "Eaglenest Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.1,
+   "lng": 92.4,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Birding hotspot with 454+ species, home of the Bugun liocichla",
+   "wiki": "Eaglenest_Wildlife_Sanctuary"
   }
  ]
 }

@@ -305,6 +305,16 @@
    "desc": "Village where tribal Mirgan weavers make vegetable-dyed handloom sarees",
    "wiki": "Kotpad_Handloom_fabrics",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Debrigarh Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 21.5571,
+   "lng": 83.6461,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Gaur, leopard, sloth bear and dhole in the hills above Hirakud",
+   "wiki": "Debrigarh_Wildlife_Sanctuary"
   }
  ]
 }

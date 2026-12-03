@@ -217,6 +217,16 @@
    "desc": "Terracotta village on the Gadadhar, home of the Hatima mother-and-child doll",
    "wiki": "Asharikandi_Terracotta_Craft",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Orang National Park",
+   "cat": "fauna",
+   "lat": 26.5568,
+   "lng": 92.3279,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Rhino stronghold on the Brahmaputra's north bank, a national park since 1999",
+   "wiki": "Orang_National_Park"
   }
  ]
 }

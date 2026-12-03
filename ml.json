@@ -173,6 +173,16 @@
    "desc": "Lit limestone cave near Cherrapunji with stalactites and stalagmites",
    "wiki": "Mawsmai_Cave",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Mawphlang Sacred Forest",
+   "cat": "fauna",
+   "lat": 25.467,
+   "lng": 91.767,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Khasi sacred grove protected for centuries, with ancient monoliths",
+   "wiki": "Mawphlang"
   }
  ]
 }

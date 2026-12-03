@@ -482,6 +482,26 @@
    "desc": "Silky korai-grass mats from the Thamirabarani banks, GI-tagged",
    "wiki": "Pattamadai_Mat",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gulf of Mannar Marine NP",
+   "cat": "fauna",
+   "lat": 9.1596,
+   "lng": 79.447,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Coral reefs, dugongs and sea turtles around 21 islands off Ramanathapuram",
+   "wiki": "Gulf_of_Mannar_Marine_National_Park"
+  },
+  {
+   "name": "Kalakkad Mundanthurai Tiger Reserve",
+   "cat": "fauna",
+   "lat": 8.683,
+   "lng": 77.317,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Tamil Nadu's 1988 tiger reserve in the southern Western Ghats",
+   "wiki": "Kalakkad_Mundanthurai_Tiger_Reserve"
   }
  ]
 }

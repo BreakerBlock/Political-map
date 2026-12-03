@@ -536,6 +536,56 @@
    "desc": "Kala Ghoda gallery of contemporary Indian art, opened 1952, free entry",
    "wiki": "Jehangir_Art_Gallery",
    "best": "All year"
+  },
+  {
+   "name": "Harihar Fort Trek",
+   "cat": "adventure",
+   "lat": 19.905,
+   "lng": 73.472,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Seuna-era hill fort at 1,120 m, climbed by near-vertical rock-cut steps",
+   "wiki": "Harihar_fort"
+  },
+  {
+   "name": "Ratangad Fort Trek",
+   "cat": "adventure",
+   "lat": 19.5,
+   "lng": 73.69,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "1,297 m hill fort above Bhandardara, the 'Jewel of the Sahyadris'",
+   "wiki": "Ratangad"
+  },
+  {
+   "name": "Visapur Fort Trek",
+   "cat": "adventure",
+   "lat": 18.7225,
+   "lng": 73.49,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "1,084 m hill fort built 1713\u20131720 by Balaji Vishwanath, the first Peshwa",
+   "wiki": "Visapur_Fort"
+  },
+  {
+   "name": "Tikona Fort Trek",
+   "cat": "adventure",
+   "lat": 18.6317,
+   "lng": 73.5128,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Pyramid-shaped hill fort in Maval, taken by Shivaji in 1657",
+   "wiki": "Tikona"
+  },
+  {
+   "name": "Siddhivinayak Temple",
+   "cat": "religious",
+   "lat": 19.0169,
+   "lng": 72.8304,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's Ganesha temple, completed 19 November 1801",
+   "wiki": "Siddhivinayak_Temple,_Mumbai"
   }
  ]
 }

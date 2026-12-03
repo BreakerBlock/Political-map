@@ -248,6 +248,26 @@
    "desc": "Twin 7,000 m peaks above the Suru valley; Nun first climbed in 1953",
    "wiki": "Nun_Kun",
    "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Hemis Monastery",
+   "cat": "religious",
+   "lat": 33.9125,
+   "lng": 77.7028,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Ladakh's great Drukpa monastery, re-established in 1672 under King Sengge Namgyal",
+   "wiki": "Hemis_Monastery"
+  },
+  {
+   "name": "Tso Kar",
+   "cat": "scenic",
+   "lat": 33.3,
+   "lng": 77.983,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Salt lake at 4,530 m on the Rupshu plateau; Ramsar site, black-necked cranes",
+   "wiki": "Tso_Kar"
   }
  ]
 }

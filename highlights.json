@@ -5045,7 +5045,168 @@
    "desc": "Kala Ghoda gallery of contemporary Indian art, opened 1952, free entry",
    "wiki": "Jehangir_Art_Gallery",
    "best": "All year"
+  },
+  {
+   "name": "Harihar Fort Trek",
+   "cat": "adventure",
+   "lat": 19.905,
+   "lng": 73.472,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Seuna-era hill fort at 1,120 m, climbed by near-vertical rock-cut steps",
+   "wiki": "Harihar_fort"
+  },
+  {
+   "name": "Chandrashila Summit",
+   "cat": "adventure",
+   "lat": 30.488,
+   "lng": 79.221,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "3,690 m 'Moon Stone' summit, a short climb on foot above Tungnath from Chopta",
+   "wiki": "Chandrashila"
+  },
+  {
+   "name": "Ranipuram Hills",
+   "cat": "adventure",
+   "lat": 12.517,
+   "lng": 75.333,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "1,048 m summit, Kasaragod's highest, with shola-forest trekking trails",
+   "wiki": "Ranipuram_Hills",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Siddhivinayak Temple",
+   "cat": "religious",
+   "lat": 19.0169,
+   "lng": 72.8304,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's Ganesha temple, completed 19 November 1801",
+   "wiki": "Siddhivinayak_Temple,_Mumbai"
+  },
+  {
+   "name": "Dakshineswar Kali Temple",
+   "cat": "religious",
+   "lat": 22.655,
+   "lng": 88.3578,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Rani Rashmoni's Kali temple on the Hooghly, completed in 1855",
+   "wiki": "Dakshineswar_Kali_Temple"
+  },
+  {
+   "name": "Belur Math",
+   "cat": "religious",
+   "lat": 22.6325,
+   "lng": 88.3564,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Headquarters of the Ramakrishna Math and Mission, founded by Vivekananda in 1897",
+   "wiki": "Belur_Math"
+  },
+  {
+   "name": "Tabo Monastery",
+   "cat": "religious",
+   "lat": 32.08,
+   "lng": 78.38,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Founded in 996 CE by Rinchen Zangpo \u2014 the 'Ajanta of the Himalayas'",
+   "wiki": "Tabo_Monastery"
+  },
+  {
+   "name": "Hemis Monastery",
+   "cat": "religious",
+   "lat": 33.9125,
+   "lng": 77.7028,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Ladakh's great Drukpa monastery, re-established in 1672 under King Sengge Namgyal",
+   "wiki": "Hemis_Monastery"
+  },
+  {
+   "name": "Bamleshwari Temple, Dongargarh",
+   "cat": "religious",
+   "lat": 21.1794,
+   "lng": 80.7525,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Hilltop Durga shrine reached by 1,000 steps or a ropeway; huge Navratri crowds",
+   "wiki": "Bambleshwari_Temple"
+  },
+  {
+   "name": "Tambdi Surla Mahadev Temple",
+   "cat": "religious",
+   "lat": 15.4389,
+   "lng": 74.2522,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Kadamba-style basalt Shiva temple deep in the forest, unique in Goa",
+   "wiki": "Mahadev_Temple,_Tambdi_Surla"
+  },
+  {
+   "name": "Eaglenest Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.1,
+   "lng": 92.4,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Birding hotspot with 454+ species, home of the Bugun liocichla",
+   "wiki": "Eaglenest_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Orang National Park",
+   "cat": "fauna",
+   "lat": 26.5568,
+   "lng": 92.3279,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Rhino stronghold on the Brahmaputra's north bank, a national park since 1999",
+   "wiki": "Orang_National_Park"
+  },
+  {
+   "name": "Gulf of Mannar Marine NP",
+   "cat": "fauna",
+   "lat": 9.1596,
+   "lng": 79.447,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Coral reefs, dugongs and sea turtles around 21 islands off Ramanathapuram",
+   "wiki": "Gulf_of_Mannar_Marine_National_Park"
+  },
+  {
+   "name": "Udhwa Lake Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 24.9693,
+   "lng": 87.8563,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Jharkhand's only bird sanctuary and a Ramsar site since 2025; winter migrants",
+   "wiki": "Udhwa"
+  },
+  {
+   "name": "Mawphlang Sacred Forest",
+   "cat": "fauna",
+   "lat": 25.467,
+   "lng": 91.767,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Khasi sacred grove protected for centuries, with ancient monoliths",
+   "wiki": "Mawphlang"
+  },
+  {
+   "name": "Tso Kar",
+   "cat": "scenic",
+   "lat": 33.3,
+   "lng": 77.983,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Salt lake at 4,530 m on the Rupshu plateau; Ramsar site, black-necked cranes",
+   "wiki": "Tso_Kar"
   }
  ],
- "total": 903
+ "total": 942
 }

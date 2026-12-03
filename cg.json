@@ -163,6 +163,46 @@
    "stateCode": "CG",
    "desc": "Limestone cave near Jagdalpur with a ~200 m main tunnel and blind fish; closed in the monsoon",
    "wiki": "Kotumsar_Cave"
+  },
+  {
+   "name": "Bamleshwari Temple, Dongargarh",
+   "cat": "religious",
+   "lat": 21.1794,
+   "lng": 80.7525,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Hilltop Durga shrine reached by 1,000 steps or a ropeway; huge Navratri crowds",
+   "wiki": "Bambleshwari_Temple"
+  },
+  {
+   "name": "Mahamaya Temple, Ratanpur",
+   "cat": "religious",
+   "lat": 22.2884,
+   "lng": 82.1599,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Kalachuri-era temple of Ratanpur, the old capital, attributed to King Ratnadeva",
+   "wiki": "Mahamaya_Temple"
+  },
+  {
+   "name": "Barnawapara Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 21.4,
+   "lng": 82.4639,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Leopard, sloth bear, gaur and reintroduced blackbuck near Raipur",
+   "wiki": "Barnawapara_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Guru Ghasidas\u2013Tamor Pingla Tiger Reserve",
+   "cat": "fauna",
+   "lat": 23.6019,
+   "lng": 82.4719,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "India's 56th tiger reserve (2024), 2,829 km\u00b2 of sal forest",
+   "wiki": "Guru_Ghasidas_-_Tamor_Pingla_Tiger_Reserve"
   }
  ]
 }

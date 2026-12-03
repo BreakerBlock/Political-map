@@ -184,6 +184,26 @@
    "desc": "Month-long Shravan pilgrimage carrying Ganga water 105 km on foot to Baidyanath",
    "wiki": "Shravani_Mela",
    "best": "Jul\u2013Aug"
+  },
+  {
+   "name": "Jagannath Temple, Ranchi",
+   "cat": "religious",
+   "lat": 23.3169,
+   "lng": 85.2817,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "17th-century hilltop temple built by Ani Nath Shahdeo, with a Puri-style Rath Yatra",
+   "wiki": "Jagannath_Temple,_Ranchi"
+  },
+  {
+   "name": "Udhwa Lake Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 24.9693,
+   "lng": 87.8563,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Jharkhand's only bird sanctuary and a Ramsar site since 2025; winter migrants",
+   "wiki": "Udhwa"
   }
  ]
 }

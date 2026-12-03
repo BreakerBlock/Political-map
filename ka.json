@@ -571,6 +571,36 @@
    "desc": "Home of the deep-red, mild Byadgi chilli (GI-tagged 2011), traded at the town's APMC market",
    "wiki": "Byadagi_chilli",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Brahmagiri Trek",
+   "cat": "adventure",
+   "lat": 11.95,
+   "lng": 75.95,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Western Ghats range on the Kodagu\u2013Wayanad border, topping out at 1,608 m",
+   "wiki": "Brahmagiri_(Karnataka)"
+  },
+  {
+   "name": "Kollur Mookambika Temple",
+   "cat": "religious",
+   "lat": 13.8638,
+   "lng": 74.8145,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Goddess temple on the Souparnika at the foot of Kodachadri, linked to Adi Shankara",
+   "wiki": "Kollur_Mookambika_Temple"
+  },
+  {
+   "name": "Bannerghatta National Park",
+   "cat": "fauna",
+   "lat": 12.8008,
+   "lng": 77.5756,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Elephants, leopards and sloth bears on Bengaluru's doorstep",
+   "wiki": "Bannerghatta_National_Park"
   }
  ]
 }

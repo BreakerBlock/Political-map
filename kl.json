@@ -477,6 +477,17 @@
    "desc": "Cardamom Hills spice hub beside Thekkady \u2014 cardamom, pepper, cinnamon, nutmeg and clove",
    "wiki": "Kumily",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ranipuram Hills",
+   "cat": "adventure",
+   "lat": 12.517,
+   "lng": 75.333,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "1,048 m summit, Kasaragod's highest, with shola-forest trekking trails",
+   "wiki": "Ranipuram_Hills",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

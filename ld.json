@@ -55,6 +55,36 @@
    "desc": "Inhabited Lakshadweep atoll with islets like Cheriyam across a wide lagoon",
    "wiki": "Kalpeni",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Andrott",
+   "cat": "scenic",
+   "lat": 10.8279,
+   "lng": 73.6738,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Lakshadweep's largest island and the closest to the mainland",
+   "wiki": "Andrott"
+  },
+  {
+   "name": "Kiltan",
+   "cat": "scenic",
+   "lat": 11.4848,
+   "lng": 73.0094,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "3.4 km coral island of the Amindivi group",
+   "wiki": "Kiltan"
+  },
+  {
+   "name": "Amini",
+   "cat": "scenic",
+   "lat": 11.1145,
+   "lng": 72.7447,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Oval coral island ~407 km west of Kochi, among the first settled",
+   "wiki": "Amini,_India"
   }
  ]
 }

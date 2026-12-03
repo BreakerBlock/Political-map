@@ -176,6 +176,16 @@
    "desc": "November fair at an ancient pond sacred to Hindus and Sikhs, drawing lakhs of pilgrims",
    "wiki": "Kapal_Mochan",
    "best": "Nov"
+  },
+  {
+   "name": "Pehowa",
+   "cat": "religious",
+   "lat": 29.98,
+   "lng": 76.58,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Sarasvati-bank pilgrim town where pandas keep family genealogy registers",
+   "wiki": "Pehowa"
   }
  ]
 }

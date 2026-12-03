@@ -339,6 +339,26 @@
      "line": "Squeeze through a lit limestone cave of stalactites near Cherrapunji.",
      "season": "Oct\u2013Apr",
      "title": "Caving at Mawsmai"
+    },
+    {
+     "key": "MH|Harihar Fort Trek",
+     "title": "Harihar's rock-cut stairs",
+     "line": "Climb near-vertical steps carved into the rock to a Seuna-era fort at 1,120 m.",
+     "season": "Oct\u2013Feb"
+    },
+    {
+     "key": "UK|Chandrashila Summit",
+     "title": "Sunrise on Chandrashila",
+     "line": "Walk past Tungnath to the 3,690 m 'Moon Stone' summit above Chopta."
+    },
+    {
+     "key": "HP|Kinnaur Kailash Parikrama",
+     "line": "Circle a ~6,050 m peak sacred to Hindus and Buddhists, one of the Panch Kailash."
+    },
+    {
+     "key": "KL|Ranipuram Hills",
+     "line": "Trek through shola forest to Kasaragod's highest summit, 1,048 m.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -681,6 +701,14 @@
      "key": "AP|Nelapattu Bird Sanctuary",
      "line": "Watch spot-billed pelicans raise their chicks.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "AR|Eaglenest Wildlife Sanctuary",
+     "line": "Bird the misty slopes where the Bugun liocichla was discovered."
+    },
+    {
+     "key": "AS|Orang National Park",
+     "line": "The 'mini Kaziranga': one-horned rhinos on the Brahmaputra's north bank."
     }
    ]
   },
@@ -782,6 +810,19 @@
     {
      "key": "KA|Namdroling Monastery, Bylakuppe",
      "line": "Hear monks chant beneath three giant gilded Buddhas."
+    },
+    {
+     "key": "WB|Dakshineswar Kali Temple",
+     "line": "Rani Rashmoni's 1855 Kali temple on the Hooghly, where Ramakrishna served as priest."
+    },
+    {
+     "key": "HP|Tabo Monastery",
+     "line": "Thousand-year-old murals in a monastery founded in 996 \u2014 the 'Ajanta of the Himalayas'.",
+     "season": "May\u2013Oct"
+    },
+    {
+     "key": "MH|Siddhivinayak Temple",
+     "line": "Join Mumbai's queue for darshan at the Ganesha temple completed in 1801."
     }
    ]
   },
@@ -998,6 +1039,10 @@
     {
      "key": "WB|Tiger Hill, Darjeeling",
      "line": "Watch Kanchenjunga turn pink before the sun reaches the valleys."
+    },
+    {
+     "key": "LA|Tso Kar",
+     "line": "A salt lake at 4,530 m where black-necked cranes nest on the Rupshu plateau."
     }
    ]
   },

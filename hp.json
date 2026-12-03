@@ -423,6 +423,36 @@
    "desc": "Hand-woven wool shawls with bright geometric borders",
    "wiki": "Kullu_shawl",
    "best": "Mar\u2013Jun \u00b7 Sep\u2013Nov"
+  },
+  {
+   "name": "Kinnaur Kailash Parikrama",
+   "cat": "adventure",
+   "lat": 31.521,
+   "lng": 78.364,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Circuit around a ~6,050 m peak sacred to Hindus and Buddhists, one of the Panch Kailash",
+   "wiki": "Kinnaur_Kailash"
+  },
+  {
+   "name": "Friendship Peak",
+   "cat": "adventure",
+   "lat": 32.396,
+   "lng": 77.103,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "5,287 m Pir Panjal summit near Manali, a popular first Himalayan climb",
+   "wiki": "Mount_Friendship"
+  },
+  {
+   "name": "Tabo Monastery",
+   "cat": "religious",
+   "lat": 32.08,
+   "lng": 78.38,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Founded in 996 CE by Rinchen Zangpo \u2014 the 'Ajanta of the Himalayas'",
+   "wiki": "Tabo_Monastery"
   }
  ]
 }

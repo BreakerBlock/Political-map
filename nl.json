@@ -163,6 +163,26 @@
    "desc": "Highland lake near L\u00fctsam village in Nagaland's remote Meluri district",
    "wiki": "Lake_Shilloi",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Kohima Cathedral",
+   "cat": "religious",
+   "lat": 25.6525,
+   "lng": 94.1048,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Mary Help of Christians Cathedral with a Naga-house fa\u00e7ade, consecrated in 1991",
+   "wiki": "Mary_Help_of_Christians_Cathedral,_Kohima"
+  },
+  {
+   "name": "Pulie Badze Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.6481,
+   "lng": 94.0725,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Small forest sanctuary, home of Blyth's tragopan, Nagaland's state bird",
+   "wiki": "Pulie_Badze_Wildlife_Sanctuary"
   }
  ]
 }

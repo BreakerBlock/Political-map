@@ -432,6 +432,26 @@
    "desc": "Source of the Bhilangana, reached by a 45 km trek from Ghuttu via Gangi",
    "wiki": "Khatling_Glacier",
    "best": "May\u2013Jun \u00b7 Sep\u2013Oct"
+  },
+  {
+   "name": "Chandrashila Summit",
+   "cat": "adventure",
+   "lat": 30.488,
+   "lng": 79.221,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "3,690 m 'Moon Stone' summit, a short climb on foot above Tungnath from Chopta",
+   "wiki": "Chandrashila"
+  },
+  {
+   "name": "Bedni Bugyal",
+   "cat": "adventure",
+   "lat": 30.206,
+   "lng": 79.663,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Alpine meadow at 3,354 m with Bedni Kund, on the Nanda Devi Raj Jat route",
+   "wiki": "Bedni_Bugyal"
   }
  ]
 }

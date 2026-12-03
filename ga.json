@@ -182,6 +182,26 @@
    "desc": "Old Goa honours the saint on 3 Dec after a novena; his relics rest in Bom Jesus nearby",
    "wiki": "Se_Cathedral",
    "best": "Nov\u2013Dec"
+  },
+  {
+   "name": "Tambdi Surla Mahadev Temple",
+   "cat": "religious",
+   "lat": 15.4389,
+   "lng": 74.2522,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Kadamba-style basalt Shiva temple deep in the forest, unique in Goa",
+   "wiki": "Mahadev_Temple,_Tambdi_Surla"
+  },
+  {
+   "name": "Netravali Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 15.09,
+   "lng": 74.22,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Western Ghats forest with gaur, giant squirrels and the Savari waterfall",
+   "wiki": "Netravali_Wildlife_Sanctuary"
   }
  ]
 }

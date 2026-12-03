@@ -375,6 +375,26 @@
    "desc": "Kolkata's old Chinatown, named after Venetian Edoardo Tiretta \u2014 still known for Chinese food",
    "wiki": "Tiriti_Bazaar",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dakshineswar Kali Temple",
+   "cat": "religious",
+   "lat": 22.655,
+   "lng": 88.3578,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Rani Rashmoni's Kali temple on the Hooghly, completed in 1855",
+   "wiki": "Dakshineswar_Kali_Temple"
+  },
+  {
+   "name": "Belur Math",
+   "cat": "religious",
+   "lat": 22.6325,
+   "lng": 88.3564,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Headquarters of the Ramakrishna Math and Mission, founded by Vivekananda in 1897",
+   "wiki": "Belur_Math"
   }
  ]
 }
