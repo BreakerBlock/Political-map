@@ -488,6 +488,37 @@
    "desc": "1,048 m summit, Kasaragod's highest, with shola-forest trekking trails",
    "wiki": "Ranipuram_Hills",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ambalappuzha Palpayasam",
+   "cat": "cuisine",
+   "lat": 9.3836,
+   "lng": 76.3695,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Krishna temple famed for its palpayasam, a sweet rice-and-milk pudding served to pilgrims",
+   "wiki": "Ambalappuzha_Sri_Krishna_Temple"
+  },
+  {
+   "name": "KDHP Tea Museum, Munnar",
+   "cat": "cuisine",
+   "lat": 10.0955,
+   "lng": 77.0507,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Tea museum at Nallathanni Estate near Munnar, opened in 2004",
+   "wiki": "KDHP_Tea_Museum"
+  },
+  {
+   "name": "Kalpathi Ratholsavam",
+   "cat": "festivals",
+   "lat": 10.817,
+   "lng": 76.65,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Ten-day chariot festival of the Kalpathy Viswanathaswamy temple, Palakkad",
+   "wiki": "Kalpathi_Ratholsavam",
+   "best": "Nov"
   }
  ]
 }

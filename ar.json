@@ -193,6 +193,16 @@
    "stateCode": "AR",
    "desc": "Birding hotspot with 454+ species, home of the Bugun liocichla",
    "wiki": "Eaglenest_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Jawaharlal Nehru Museum, Itanagar",
+   "cat": "arts",
+   "lat": 27.102,
+   "lng": 93.625,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Arunachal Pradesh's state museum of tribal ethnography and archaeology",
+   "wiki": "Jawaharlal_Nehru_Museum,_Itanagar"
   }
  ]
 }

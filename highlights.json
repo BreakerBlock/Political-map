@@ -5206,7 +5206,157 @@
    "stateCode": "LA",
    "desc": "Salt lake at 4,530 m on the Rupshu plateau; Ramsar site, black-necked cranes",
    "wiki": "Tso_Kar"
+  },
+  {
+   "name": "Ambalappuzha Palpayasam",
+   "cat": "cuisine",
+   "lat": 9.3836,
+   "lng": 76.3695,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Krishna temple famed for its palpayasam, a sweet rice-and-milk pudding served to pilgrims",
+   "wiki": "Ambalappuzha_Sri_Krishna_Temple"
+  },
+  {
+   "name": "Goan Feni",
+   "cat": "cuisine",
+   "lat": 15.4989,
+   "lng": 73.8278,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Goan spirit distilled from cashew or coconut; cashew feni got GI registration in 2009",
+   "wiki": "Feni_(liquor)",
+   "best": "Feb\u2013May"
+  },
+  {
+   "name": "Kangra Tea, Palampur",
+   "cat": "cuisine",
+   "lat": 32.12,
+   "lng": 76.53,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "GI-tagged tea grown around Palampur and Dharamshala in the Kangra valley",
+   "wiki": "Kangra_tea"
+  },
+  {
+   "name": "Devaraja Market, Mysuru",
+   "cat": "cuisine",
+   "lat": 12.3111,
+   "lng": 76.652,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Market of 1886 selling flowers, fruit, kumkum, spices and sandalwood goods",
+   "wiki": "Devaraja_Market"
+  },
+  {
+   "name": "Kishangarh Painting",
+   "cat": "arts",
+   "lat": 26.57,
+   "lng": 74.87,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Home of the Kishangarh school and its famous Bani Thani portraits of c.1750",
+   "wiki": "Bani_Thani"
+  },
+  {
+   "name": "Apricot Blossom Festival, Garkone",
+   "cat": "festivals",
+   "lat": 34.6349,
+   "lng": 76.4327,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Village-hopping spring festival as apricot trees bloom across Kargil and Leh",
+   "wiki": "Garkon",
+   "best": "Apr"
+  },
+  {
+   "name": "Shad Suk Mynsiem, Shillong",
+   "cat": "festivals",
+   "lat": 25.5822,
+   "lng": 91.8944,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Khasi 'Dance of Peaceful Hearts', staged at Weiking Ground since 1911",
+   "wiki": "Seng_Khasi_Movement",
+   "best": "Apr"
+  },
+  {
+   "name": "Pinjore Heritage Festival",
+   "cat": "festivals",
+   "lat": 30.7933,
+   "lng": 76.9133,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Two-day winter heritage festival in the Mughal-style Pinjore (Yadavindra) Gardens",
+   "wiki": "Yadavindra_Gardens",
+   "best": "Dec"
+  },
+  {
+   "name": "Deepotsav, Ayodhya",
+   "cat": "festivals",
+   "lat": 26.7992,
+   "lng": 82.2044,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Diwali-eve lamp festival on the Saryu ghats of Ram ki Paidi \u2014 record-breaking diyas",
+   "wiki": "Ram_ki_Paidi",
+   "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Pang Lhabsol, Gangtok",
+   "cat": "festivals",
+   "lat": 27.326,
+   "lng": 88.615,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Festival honouring Khangchendzonga as guardian deity, with the Pangtoed warrior dance",
+   "wiki": "Tsuklakhang_Palace",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Kalpathi Ratholsavam",
+   "cat": "festivals",
+   "lat": 10.817,
+   "lng": 76.65,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Ten-day chariot festival of the Kalpathy Viswanathaswamy temple, Palakkad",
+   "wiki": "Kalpathi_Ratholsavam",
+   "best": "Nov"
+  },
+  {
+   "name": "Modhera Dance Festival",
+   "cat": "festivals",
+   "lat": 23.5838,
+   "lng": 72.1327,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Three-day classical dance festival at the Modhera Sun Temple, held since 1992",
+   "wiki": "Sun_Temple,_Modhera",
+   "best": "Jan"
+  },
+  {
+   "name": "Kambala, Mangaluru",
+   "cat": "festivals",
+   "lat": 12.8842,
+   "lng": 74.8553,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Buffalo races through flooded paddy tracks of coastal Karnataka; Kadri is a historic venue",
+   "wiki": "Kambala",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Laitlum Canyons",
+   "cat": "scenic",
+   "lat": 25.4507,
+   "lng": 91.9093,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "'End of the Hills' \u2014 a viewpoint over deep gorges ~24 km from Shillong",
+   "wiki": "East_Khasi_Hills_district",
+   "best": "Oct\u2013May"
   }
  ],
- "total": 942
+ "total": 968
 }

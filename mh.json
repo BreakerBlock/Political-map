@@ -586,6 +586,16 @@
    "stateCode": "MH",
    "desc": "Mumbai's Ganesha temple, completed 19 November 1801",
    "wiki": "Siddhivinayak_Temple,_Mumbai"
+  },
+  {
+   "name": "Lonavala Chikki",
+   "cat": "cuisine",
+   "lat": 18.7481,
+   "lng": 73.4072,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Nut-and-jaggery brittle named after Lonavala, sold to travellers on the Mumbai\u2013Pune line",
+   "wiki": "Lonavala_chikki"
   }
  ]
 }

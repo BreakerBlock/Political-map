@@ -164,6 +164,16 @@
    "desc": "Centre of traditional Mizo handloom weaving, south of Aizawl",
    "wiki": "Thenzawl",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mizoram State Museum",
+   "cat": "arts",
+   "lat": 23.7381,
+   "lng": 92.7156,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Ethnographic museum in Aizawl, founded in 1977, with five galleries",
+   "wiki": "Mizoram_State_Museum"
   }
  ]
 }

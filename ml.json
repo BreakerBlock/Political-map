@@ -183,6 +183,38 @@
    "stateCode": "ML",
    "desc": "Khasi sacred grove protected for centuries, with ancient monoliths",
    "wiki": "Mawphlang"
+  },
+  {
+   "name": "Shad Suk Mynsiem, Shillong",
+   "cat": "festivals",
+   "lat": 25.5822,
+   "lng": 91.8944,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Khasi 'Dance of Peaceful Hearts', staged at Weiking Ground since 1911",
+   "wiki": "Seng_Khasi_Movement",
+   "best": "Apr"
+  },
+  {
+   "name": "Laitlum Canyons",
+   "cat": "scenic",
+   "lat": 25.4507,
+   "lng": 91.9093,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "'End of the Hills' \u2014 a viewpoint over deep gorges ~24 km from Shillong",
+   "wiki": "East_Khasi_Hills_district",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Ward's Lake, Shillong",
+   "cat": "scenic",
+   "lat": 25.575,
+   "lng": 91.887,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Horseshoe-shaped lake of 1894 with gardens, a wooden bridge and boating",
+   "wiki": "Ward's_Lake_(Shillong)"
   }
  ]
 }

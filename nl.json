@@ -183,6 +183,16 @@
    "stateCode": "NL",
    "desc": "Small forest sanctuary, home of Blyth's tragopan, Nagaland's state bird",
    "wiki": "Pulie_Badze_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Nagaland State Museum",
+   "cat": "arts",
+   "lat": 25.685,
+   "lng": 94.1049,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Bayav\u00fc Hill museum of Naga sculpture, traditional dress and artefacts, opened 1970",
+   "wiki": "Nagaland_State_Museum"
   }
  ]
 }

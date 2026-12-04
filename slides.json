@@ -569,6 +569,44 @@
      "line": "Kashmiri Pandits gather at the sacred spring of Tulmulla on Jyeshtha Ashtami.",
      "season": "May\u2013Jun",
      "title": "Kheer Bhawani Mela"
+    },
+    {
+     "key": "LA|Apricot Blossom Festival, Garkone",
+     "title": "Apricot blossom in Ladakh",
+     "line": "Follow the white-pink bloom village to village across Kargil in April.",
+     "season": "Apr"
+    },
+    {
+     "key": "KA|Kambala, Mangaluru",
+     "title": "Kambala buffalo races",
+     "line": "Watch buffalo pairs and their jockeys splash down flooded paddy tracks.",
+     "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "UP|Deepotsav, Ayodhya",
+     "line": "See the Saryu ghats lit by lakhs of diyas on the eve of Diwali.",
+     "season": "Oct\u2013Nov"
+    },
+    {
+     "key": "GJ|Modhera Dance Festival",
+     "line": "Classical dance under the floodlit Sun Temple in January.",
+     "season": "Jan"
+    },
+    {
+     "key": "ML|Shad Suk Mynsiem, Shillong",
+     "title": "Dance of Peaceful Hearts",
+     "line": "Join Shillong for the Khasi thanksgiving dance at Weiking Ground.",
+     "season": "Apr"
+    },
+    {
+     "key": "KL|Kalpathi Ratholsavam",
+     "line": "Watch six chariots roll through Palakkad's old agraharam streets.",
+     "season": "Nov"
+    },
+    {
+     "key": "SK|Pang Lhabsol, Gangtok",
+     "line": "Masked warrior dances honour Khangchendzonga as guardian deity.",
+     "season": "Aug\u2013Sep"
     }
    ]
   },
@@ -1216,6 +1254,20 @@
      "key": "SK|Temi Tea Garden",
      "line": "Walk the terraces of Temi, planted in 1969 by Sikkim's last Chogyal.",
      "season": "Mar\u2013May \u00b7 Oct\u2013Nov"
+    },
+    {
+     "key": "KL|Ambalappuzha Palpayasam",
+     "title": "Palpayasam at Ambalappuzha",
+     "line": "Taste the temple rice-and-milk pudding Kerala reveres."
+    },
+    {
+     "key": "GA|Goan Feni",
+     "line": "Sip cashew feni, distilled only from late February to mid-May.",
+     "season": "Feb\u2013May"
+    },
+    {
+     "key": "HP|Kangra Tea, Palampur",
+     "line": "Walk the GI-tagged tea gardens below the Dhauladhar."
     }
    ]
   },
@@ -1373,6 +1425,15 @@
      "key": "UP|Bharat Kala Bhavan",
      "line": "Mughal and Pahari miniatures in a museum on the BHU campus, Varanasi.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "RJ|Kishangarh Painting",
+     "title": "Bani Thani of Kishangarh",
+     "line": "See where Rajasthan's most elegant miniature style was born."
+    },
+    {
+     "key": "NL|Nagaland State Museum",
+     "line": "Meet the Naga tribes' carvings, dress and ornaments on Bayav\u00fc Hill."
     }
    ]
   },

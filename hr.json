@@ -186,6 +186,28 @@
    "stateCode": "HR",
    "desc": "Sarasvati-bank pilgrim town where pandas keep family genealogy registers",
    "wiki": "Pehowa"
+  },
+  {
+   "name": "Pinjore Heritage Festival",
+   "cat": "festivals",
+   "lat": 30.7933,
+   "lng": 76.9133,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Two-day winter heritage festival in the Mughal-style Pinjore (Yadavindra) Gardens",
+   "wiki": "Yadavindra_Gardens",
+   "best": "Dec"
+  },
+  {
+   "name": "Bhima Devi Temple, Pinjore",
+   "cat": "history",
+   "lat": 30.7968,
+   "lng": 76.9145,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Excavated 8th\u201312th c. temple site, dubbed the 'Khajuraho of North India'",
+   "wiki": "Bhima_Devi_Temple_Site_Museum",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

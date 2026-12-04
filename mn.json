@@ -173,6 +173,27 @@
    "desc": "Sacred 2,131 m Manipur peak popular for hiking, climbing and pilgrimage",
    "wiki": "Mount_Koubru",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Manipur State Museum",
+   "cat": "arts",
+   "lat": 24.8053,
+   "lng": 93.9372,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Museum near the Imphal Polo Ground, opened 1969 \u2014 ethnology, archaeology and a royal boat",
+   "wiki": "Manipur_State_Museum"
+  },
+  {
+   "name": "Heikru Hidongba, Imphal",
+   "cat": "festivals",
+   "lat": 24.8074,
+   "lng": 93.9384,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Meitei boat-race festival held only at the Bijoy Govinda moat in Sagolband",
+   "wiki": "Heikru_Hidongba",
+   "best": "Sep"
   }
  ]
 }

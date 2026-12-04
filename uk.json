@@ -452,6 +452,17 @@
    "stateCode": "UK",
    "desc": "Alpine meadow at 3,354 m with Bedni Kund, on the Nanda Devi Raj Jat route",
    "wiki": "Bedni_Bugyal"
+  },
+  {
+   "name": "Uttarayani Mela, Bageshwar",
+   "cat": "festivals",
+   "lat": 29.838,
+   "lng": 79.771,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Makar Sankranti fair at the Bagnath Temple, where the Saryu meets the Gomti",
+   "wiki": "Uttarayani_Mela",
+   "best": "Jan"
   }
  ]
 }

@@ -202,6 +202,17 @@
    "stateCode": "GA",
    "desc": "Western Ghats forest with gaur, giant squirrels and the Savari waterfall",
    "wiki": "Netravali_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Goan Feni",
+   "cat": "cuisine",
+   "lat": 15.4989,
+   "lng": 73.8278,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Goan spirit distilled from cashew or coconut; cashew feni got GI registration in 2009",
+   "wiki": "Feni_(liquor)",
+   "best": "Feb\u2013May"
   }
  ]
 }

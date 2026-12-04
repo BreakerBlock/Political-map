@@ -601,6 +601,27 @@
    "stateCode": "KA",
    "desc": "Elephants, leopards and sloth bears on Bengaluru's doorstep",
    "wiki": "Bannerghatta_National_Park"
+  },
+  {
+   "name": "Devaraja Market, Mysuru",
+   "cat": "cuisine",
+   "lat": 12.3111,
+   "lng": 76.652,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Market of 1886 selling flowers, fruit, kumkum, spices and sandalwood goods",
+   "wiki": "Devaraja_Market"
+  },
+  {
+   "name": "Kambala, Mangaluru",
+   "cat": "festivals",
+   "lat": 12.8842,
+   "lng": 74.8553,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Buffalo races through flooded paddy tracks of coastal Karnataka; Kadri is a historic venue",
+   "wiki": "Kambala",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

@@ -268,6 +268,17 @@
    "stateCode": "LA",
    "desc": "Salt lake at 4,530 m on the Rupshu plateau; Ramsar site, black-necked cranes",
    "wiki": "Tso_Kar"
+  },
+  {
+   "name": "Apricot Blossom Festival, Garkone",
+   "cat": "festivals",
+   "lat": 34.6349,
+   "lng": 76.4327,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Village-hopping spring festival as apricot trees bloom across Kargil and Leh",
+   "wiki": "Garkon",
+   "best": "Apr"
   }
  ]
 }

@@ -453,6 +453,16 @@
    "stateCode": "HP",
    "desc": "Founded in 996 CE by Rinchen Zangpo \u2014 the 'Ajanta of the Himalayas'",
    "wiki": "Tabo_Monastery"
+  },
+  {
+   "name": "Kangra Tea, Palampur",
+   "cat": "cuisine",
+   "lat": 32.12,
+   "lng": 76.53,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "GI-tagged tea grown around Palampur and Dharamshala in the Kangra valley",
+   "wiki": "Kangra_tea"
   }
  ]
 }

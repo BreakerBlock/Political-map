@@ -539,6 +539,16 @@
    "desc": "Alwar's grainy milk cake, credited to Baba Thakur Das's sweet shop in 1947",
    "wiki": "Kalakand",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kishangarh Painting",
+   "cat": "arts",
+   "lat": 26.57,
+   "lng": 74.87,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Home of the Kishangarh school and its famous Bani Thani portraits of c.1750",
+   "wiki": "Bani_Thani"
   }
  ]
 }

@@ -502,6 +502,16 @@
    "stateCode": "TN",
    "desc": "Tamil Nadu's 1988 tiger reserve in the southern Western Ghats",
    "wiki": "Kalakkad_Mundanthurai_Tiger_Reserve"
+  },
+  {
+   "name": "Kovilpatti Kadalai Mittai",
+   "cat": "cuisine",
+   "lat": 9.1744,
+   "lng": 77.8683,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Town known for kadalai mittai, peanut-and-jaggery candy GI-tagged in 2020",
+   "wiki": "Kovilpatti"
   }
  ]
 }
