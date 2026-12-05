@@ -359,6 +359,11 @@
      "key": "KL|Ranipuram Hills",
      "line": "Trek through shola forest to Kasaragod's highest summit, 1,048 m.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "KL|Kuruva Island",
+     "line": "Pole a bamboo raft across the Kabini to a maze of wooded, uninhabited islets.",
+     "season": "Dec\u2013May"
     }
    ]
   },
@@ -861,6 +866,18 @@
     {
      "key": "MH|Siddhivinayak Temple",
      "line": "Join Mumbai's queue for darshan at the Ganesha temple completed in 1801."
+    },
+    {
+     "key": "BR|Jal Mandir, Pawapuri",
+     "line": "A white marble temple afloat on a lotus pond, where Mahavira was cremated."
+    },
+    {
+     "key": "SK|Khecheopalri Lake",
+     "line": "A still, forest-ringed lake sacred to Buddhists and Hindus in West Sikkim."
+    },
+    {
+     "key": "AS|Hayagriva Madhava Temple, Hajo",
+     "line": "A hilltop Vishnu shrine of 1583 that Buddhists revere too."
     }
    ]
   },
@@ -961,6 +978,25 @@
      "key": "JK|Martand Sun Temple",
      "line": "The ruins of Lalitaditya's 8th-century sun temple, with the Pir Panjal behind.",
      "season": "Apr\u2013Oct"
+    },
+    {
+     "key": "AS|Charaideo Moidams",
+     "line": "Grass-covered burial mounds of the Ahom kings \u2014 India's 43rd World Heritage Site (2024)."
+    },
+    {
+     "key": "GJ|Lothal",
+     "line": "Walk the brick dock of a Harappan port town, some 4,300 years old.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DL|Agrasen ki Baoli",
+     "line": "Step down 108 stairs into a cool stone well, a few minutes from Connaught Place.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "UP|Kalinjar Fort",
+     "line": "A Chandela hill fort on the Vindhyan edge, ringed by gates and rock-cut sculpture.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1081,6 +1117,10 @@
     {
      "key": "LA|Tso Kar",
      "line": "A salt lake at 4,530 m where black-necked cranes nest on the Rupshu plateau."
+    },
+    {
+     "key": "AR|Nuranang Falls",
+     "line": "A 100 m white torrent beside the road to Tawang, near Jang."
     }
    ]
   },
@@ -1268,6 +1308,10 @@
     {
      "key": "HP|Kangra Tea, Palampur",
      "line": "Walk the GI-tagged tea gardens below the Dhauladhar."
+    },
+    {
+     "key": "MH|Leopold Cafe",
+     "line": "An Irani cafe on Colaba Causeway, pouring since 1871."
     }
    ]
   },

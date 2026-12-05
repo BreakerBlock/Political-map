@@ -305,6 +305,27 @@
    "desc": "Four nights of Hindustani classical music beside Tansen's tomb at Hazira, a national festival since the 1950s",
    "wiki": "Tansen_Samaroh",
    "best": "Dec"
+  },
+  {
+   "name": "Bhojeshwar Temple, Bhojpur",
+   "cat": "religious",
+   "lat": 23.1003,
+   "lng": 77.5797,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Unfinished 11th-century Shiva temple of King Bhoja with a colossal lingam",
+   "wiki": "Bhojeshwar_Temple"
+  },
+  {
+   "name": "Jai Vilas Palace, Gwalior",
+   "cat": "arts",
+   "lat": 26.2047,
+   "lng": 78.1686,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Scindia palace of 1874, now largely the Jiwajirao Scindia Museum",
+   "wiki": "Jai_Vilas_Mahal",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

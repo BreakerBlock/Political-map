@@ -203,6 +203,36 @@
    "stateCode": "AR",
    "desc": "Arunachal Pradesh's state museum of tribal ethnography and archaeology",
    "wiki": "Jawaharlal_Nehru_Museum,_Itanagar"
+  },
+  {
+   "name": "Nuranang Falls",
+   "cat": "scenic",
+   "lat": 27.5895,
+   "lng": 91.9841,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "100 m two-tier waterfall near Jang on the road to Tawang",
+   "wiki": "Nuranang_Falls"
+  },
+  {
+   "name": "Ita Fort",
+   "cat": "history",
+   "lat": 27.0919,
+   "lng": 93.6319,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Ruined brick fort that gave Itanagar its name, attributed to the Chutia kings",
+   "wiki": "Ita_Fort"
+  },
+  {
+   "name": "Malinithan",
+   "cat": "history",
+   "lat": 27.6567,
+   "lng": 94.7058,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "13th\u201314th-century stone temple ruins of the Chutia kings, near Likabali",
+   "wiki": "Malinithan"
   }
  ]
 }

@@ -85,6 +85,16 @@
    "stateCode": "LD",
    "desc": "Oval coral island ~407 km west of Kochi, among the first settled",
    "wiki": "Amini,_India"
+  },
+  {
+   "name": "Pitti Island",
+   "cat": "fauna",
+   "lat": 10.7765,
+   "lng": 72.5465,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Uninhabited coral islet where sooty terns and brown noddies nest",
+   "wiki": "Pitti"
   }
  ]
 }

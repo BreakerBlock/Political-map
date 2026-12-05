@@ -213,6 +213,16 @@
    "desc": "Goan spirit distilled from cashew or coconut; cashew feni got GI registration in 2009",
    "wiki": "Feni_(liquor)",
    "best": "Feb\u2013May"
+  },
+  {
+   "name": "Se Cathedral",
+   "cat": "religious",
+   "lat": 15.5038,
+   "lng": 73.9123,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Old Goa's vast cathedral of St Catherine, built 1562\u20131619",
+   "wiki": "Se_Cathedral"
   }
  ]
 }

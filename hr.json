@@ -208,6 +208,26 @@
    "desc": "Excavated 8th\u201312th c. temple site, dubbed the 'Khajuraho of North India'",
    "wiki": "Bhima_Devi_Temple_Site_Museum",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gurdwara Nada Sahib",
+   "cat": "religious",
+   "lat": 30.694,
+   "lng": 76.88,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Gurdwara on the Ghaggar where Guru Gobind Singh halted after the Battle of Bhangani",
+   "wiki": "Nada_Sahib"
+  },
+  {
+   "name": "Rewari Railway Heritage Museum",
+   "cat": "arts",
+   "lat": 28.2086,
+   "lng": 76.6119,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "1893 steam loco shed, home of the 1855 Fairy Queen locomotive",
+   "wiki": "Rewari_Railway_Heritage_Museum"
   }
  ]
 }

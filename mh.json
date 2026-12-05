@@ -596,6 +596,16 @@
    "stateCode": "MH",
    "desc": "Nut-and-jaggery brittle named after Lonavala, sold to travellers on the Mumbai\u2013Pune line",
    "wiki": "Lonavala_chikki"
+  },
+  {
+   "name": "Leopold Cafe",
+   "cat": "cuisine",
+   "lat": 18.9227,
+   "lng": 72.8316,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Irani cafe on Colaba Causeway, serving since 1871",
+   "wiki": "Leopold_Cafe"
   }
  ]
 }

@@ -227,6 +227,36 @@
    "stateCode": "AS",
    "desc": "Rhino stronghold on the Brahmaputra's north bank, a national park since 1999",
    "wiki": "Orang_National_Park"
+  },
+  {
+   "name": "Charaideo Moidams",
+   "cat": "history",
+   "lat": 26.9419,
+   "lng": 94.8761,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Ahom royal burial mounds \u2014 UNESCO World Heritage Site since 2024",
+   "wiki": "Charaideo"
+  },
+  {
+   "name": "Hayagriva Madhava Temple, Hajo",
+   "cat": "religious",
+   "lat": 26.2427,
+   "lng": 91.5265,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Vishnu temple on Manikut hill (1583), revered by Hindus and Buddhists alike",
+   "wiki": "Hayagriva_Madhava_Temple"
+  },
+  {
+   "name": "Madan Kamdev",
+   "cat": "history",
+   "lat": 26.3197,
+   "lng": 91.7408,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Sculpted 9th\u201310th-century temple ruins in the hills north of Guwahati",
+   "wiki": "Madan_Kamdev"
   }
  ]
 }

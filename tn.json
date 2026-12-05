@@ -512,6 +512,16 @@
    "stateCode": "TN",
    "desc": "Town known for kadalai mittai, peanut-and-jaggery candy GI-tagged in 2020",
    "wiki": "Kovilpatti"
+  },
+  {
+   "name": "Kolukkumalai Tea Estate",
+   "cat": "cuisine",
+   "lat": 10.075,
+   "lng": 77.221,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Theni-district hill estate billed as home to the world's highest tea plantation",
+   "wiki": "Kolukkumalai"
   }
  ]
 }

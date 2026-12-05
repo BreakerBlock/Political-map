@@ -367,6 +367,49 @@
    "desc": "Diwali-eve lamp festival on the Saryu ghats of Ram ki Paidi \u2014 record-breaking diyas",
    "wiki": "Ram_ki_Paidi",
    "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "The Residency, Lucknow",
+   "cat": "history",
+   "lat": 26.8618,
+   "lng": 80.9257,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "British Resident's compound, left in ruins by the 1857 siege",
+   "wiki": "The_Residency,_Lucknow",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chunar Fort",
+   "cat": "history",
+   "lat": 25.1255,
+   "lng": 82.8747,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Fort on a rocky outcrop above a bend of the Ganges, near Varanasi",
+   "wiki": "Chunar_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kalinjar Fort",
+   "cat": "history",
+   "lat": 24.9997,
+   "lng": 80.4852,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Chandela hill fort of the 10th\u201312th centuries at the eastern end of the Vindhyas",
+   "wiki": "Kalinjar_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Govardhan Hill",
+   "cat": "religious",
+   "lat": 27.5105,
+   "lng": 77.4761,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Sacred 8 km ridge near Mathura, circled barefoot by pilgrims as Krishna's own form",
+   "wiki": "Govardhan_Hill"
   }
  ]
 }

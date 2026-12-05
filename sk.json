@@ -206,6 +206,26 @@
    "desc": "Festival honouring Khangchendzonga as guardian deity, with the Pangtoed warrior dance",
    "wiki": "Tsuklakhang_Palace",
    "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Enchey Monastery",
+   "cat": "religious",
+   "lat": 27.3358,
+   "lng": 88.6192,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Nyingma monastery on a ridge 3 km above Gangtok; masked Cham dances in Jan\u2013Feb",
+   "wiki": "Enchey_Monastery"
+  },
+  {
+   "name": "Khecheopalri Lake",
+   "cat": "religious",
+   "lat": 27.35,
+   "lng": 88.1886,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Forest-ringed lake at 1,700 m, sacred to Buddhists and Hindus",
+   "wiki": "Khecheopalri_Lake"
   }
  ]
 }

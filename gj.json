@@ -374,6 +374,17 @@
    "desc": "Three-day classical dance festival at the Modhera Sun Temple, held since 1992",
    "wiki": "Sun_Temple,_Modhera",
    "best": "Jan"
+  },
+  {
+   "name": "Lothal",
+   "cat": "history",
+   "lat": 22.5214,
+   "lng": 72.2494,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Harappan port town of c. 2300 BCE with what may be one of the world's earliest docks",
+   "wiki": "Lothal",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

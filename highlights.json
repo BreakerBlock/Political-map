@@ -5356,7 +5356,173 @@
    "desc": "'End of the Hills' \u2014 a viewpoint over deep gorges ~24 km from Shillong",
    "wiki": "East_Khasi_Hills_district",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Agrasen ki Baoli",
+   "cat": "history",
+   "lat": 28.6261,
+   "lng": 77.225,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "60 m-long stepwell of 108 steps on three levels, hidden near Connaught Place",
+   "wiki": "Agrasen_Ki_Baoli",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Purana Qila",
+   "cat": "history",
+   "lat": 28.6094,
+   "lng": 77.2442,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Old Fort of Humayun and Sher Shah Suri \u2014 18 m walls and three great arched gates",
+   "wiki": "Purana_Qila",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rashtrapati Bhavan",
+   "cat": "history",
+   "lat": 28.6144,
+   "lng": 77.1997,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Lutyens' 340-room presidential palace; its Amrit Udyan gardens open each Feb\u2013Mar",
+   "wiki": "Rashtrapati_Bhavan",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Se Cathedral",
+   "cat": "religious",
+   "lat": 15.5038,
+   "lng": 73.9123,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Old Goa's vast cathedral of St Catherine, built 1562\u20131619",
+   "wiki": "Se_Cathedral"
+  },
+  {
+   "name": "Enchey Monastery",
+   "cat": "religious",
+   "lat": 27.3358,
+   "lng": 88.6192,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Nyingma monastery on a ridge 3 km above Gangtok; masked Cham dances in Jan\u2013Feb",
+   "wiki": "Enchey_Monastery"
+  },
+  {
+   "name": "Khecheopalri Lake",
+   "cat": "religious",
+   "lat": 27.35,
+   "lng": 88.1886,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Forest-ringed lake at 1,700 m, sacred to Buddhists and Hindus",
+   "wiki": "Khecheopalri_Lake"
+  },
+  {
+   "name": "Nuranang Falls",
+   "cat": "scenic",
+   "lat": 27.5895,
+   "lng": 91.9841,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "100 m two-tier waterfall near Jang on the road to Tawang",
+   "wiki": "Nuranang_Falls"
+  },
+  {
+   "name": "Charaideo Moidams",
+   "cat": "history",
+   "lat": 26.9419,
+   "lng": 94.8761,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Ahom royal burial mounds \u2014 UNESCO World Heritage Site since 2024",
+   "wiki": "Charaideo"
+  },
+  {
+   "name": "Gurdwara Sri Tarn Taran Sahib",
+   "cat": "religious",
+   "lat": 31.4507,
+   "lng": 74.9251,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Founded by Guru Arjan Dev \u2014 the largest sarovar of any gurdwara",
+   "wiki": "Gurdwara_Sri_Tarn_Taran_Sahib"
+  },
+  {
+   "name": "Golghar",
+   "cat": "history",
+   "lat": 25.6203,
+   "lng": 85.1394,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Beehive-shaped British granary of 1786 by the Ganges, with stairs to the top",
+   "wiki": "Golghar"
+  },
+  {
+   "name": "Jal Mandir, Pawapuri",
+   "cat": "religious",
+   "lat": 25.0911,
+   "lng": 85.5386,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "White marble Jain temple in a lotus pond where Mahavira was cremated",
+   "wiki": "Jal_Mandir"
+  },
+  {
+   "name": "Kalinjar Fort",
+   "cat": "history",
+   "lat": 24.9997,
+   "lng": 80.4852,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Chandela hill fort of the 10th\u201312th centuries at the eastern end of the Vindhyas",
+   "wiki": "Kalinjar_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bhojeshwar Temple, Bhojpur",
+   "cat": "religious",
+   "lat": 23.1003,
+   "lng": 77.5797,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Unfinished 11th-century Shiva temple of King Bhoja with a colossal lingam",
+   "wiki": "Bhojeshwar_Temple"
+  },
+  {
+   "name": "Lothal",
+   "cat": "history",
+   "lat": 22.5214,
+   "lng": 72.2494,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Harappan port town of c. 2300 BCE with what may be one of the world's earliest docks",
+   "wiki": "Lothal",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kuruva Island",
+   "cat": "adventure",
+   "lat": 11.8217,
+   "lng": 76.0922,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "950-acre river delta of wooded, uninhabited islets in Wayanad, crossed by bamboo raft",
+   "wiki": "Kuruvadweep",
+   "best": "Dec\u2013May"
+  },
+  {
+   "name": "Leopold Cafe",
+   "cat": "cuisine",
+   "lat": 18.9227,
+   "lng": 72.8316,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Irani cafe on Colaba Causeway, serving since 1871",
+   "wiki": "Leopold_Cafe"
   }
  ],
- "total": 968
+ "total": 1002
 }

@@ -249,6 +249,26 @@
    "desc": "Shraddha rites for ancestors at Vishnupad Temple on the banks of the Phalgu",
    "wiki": "Vishnupad_Temple",
    "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Golghar",
+   "cat": "history",
+   "lat": 25.6203,
+   "lng": 85.1394,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Beehive-shaped British granary of 1786 by the Ganges, with stairs to the top",
+   "wiki": "Golghar"
+  },
+  {
+   "name": "Jal Mandir, Pawapuri",
+   "cat": "religious",
+   "lat": 25.0911,
+   "lng": 85.5386,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "White marble Jain temple in a lotus pond where Mahavira was cremated",
+   "wiki": "Jal_Mandir"
   }
  ]
 }

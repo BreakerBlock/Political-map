@@ -519,6 +519,17 @@
    "desc": "Ten-day chariot festival of the Kalpathy Viswanathaswamy temple, Palakkad",
    "wiki": "Kalpathi_Ratholsavam",
    "best": "Nov"
+  },
+  {
+   "name": "Kuruva Island",
+   "cat": "adventure",
+   "lat": 11.8217,
+   "lng": 76.0922,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "950-acre river delta of wooded, uninhabited islets in Wayanad, crossed by bamboo raft",
+   "wiki": "Kuruvadweep",
+   "best": "Dec\u2013May"
   }
  ]
 }

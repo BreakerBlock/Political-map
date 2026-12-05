@@ -204,6 +204,26 @@
    "stateCode": "JH",
    "desc": "Jharkhand's only bird sanctuary and a Ramsar site since 2025; winter migrants",
    "wiki": "Udhwa"
+  },
+  {
+   "name": "Lodh Falls",
+   "cat": "scenic",
+   "lat": 23.4806,
+   "lng": 84.0194,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "143 m tiered waterfall on the Burha River \u2014 Jharkhand's highest",
+   "wiki": "Lodh_Falls"
+  },
+  {
+   "name": "Palamu Forts",
+   "cat": "history",
+   "lat": 23.8946,
+   "lng": 84.2328,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Twin Chero forts by the Auranga River inside Betla NP; the hill fort dates to 1673",
+   "wiki": "Palamu_fort"
   }
  ]
 }

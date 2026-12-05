@@ -228,6 +228,26 @@
    "desc": "Thathera brass and copper utensil craft, UNESCO-listed in 2014",
    "wiki": "Thathera",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chhatbir Zoo",
+   "cat": "fauna",
+   "lat": 30.6036,
+   "lng": 76.7928,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Mahendra Chaudhary Zoological Park near Zirakpur, with a lion safari",
+   "wiki": "Mahendra_Chaudhary_Zoological_Park"
+  },
+  {
+   "name": "Gurdwara Sri Tarn Taran Sahib",
+   "cat": "religious",
+   "lat": 31.4507,
+   "lng": 74.9251,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Founded by Guru Arjan Dev \u2014 the largest sarovar of any gurdwara",
+   "wiki": "Gurdwara_Sri_Tarn_Taran_Sahib"
   }
  ]
 }

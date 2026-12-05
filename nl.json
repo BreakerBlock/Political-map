@@ -193,6 +193,16 @@
    "stateCode": "NL",
    "desc": "Bayav\u00fc Hill museum of Naga sculpture, traditional dress and artefacts, opened 1970",
    "wiki": "Nagaland_State_Museum"
+  },
+  {
+   "name": "Chizami Weaves",
+   "cat": "arts",
+   "lat": 25.6008,
+   "lng": 94.3939,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Phek-district village known for the Chizami weave of Naga textiles",
+   "wiki": "Chizami"
   }
  ]
 }
