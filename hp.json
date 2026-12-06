@@ -463,6 +463,58 @@
    "stateCode": "HP",
    "desc": "GI-tagged tea grown around Palampur and Dharamshala in the Kangra valley",
    "wiki": "Kangra_tea"
+  },
+  {
+   "name": "Saach Pass",
+   "cat": "adventure",
+   "lat": 33.006,
+   "lng": 76.24,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "4,414 m pass over the Pir Panjal linking the Chamba and Pangi valleys",
+   "wiki": "Saach_Pass",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Sangla Valley",
+   "cat": "scenic",
+   "lat": 31.42639,
+   "lng": 78.265,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Baspa valley town at 2,650 m in Kinnaur, near the Tibet border",
+   "wiki": "Sangla,_India"
+  },
+  {
+   "name": "Kalpa",
+   "cat": "scenic",
+   "lat": 31.53,
+   "lng": 78.25,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Kinnaur village at 2,960 m facing the Kinnaur Kailash range, amid apple orchards",
+   "wiki": "Kalpa,_Himachal_Pradesh"
+  },
+  {
+   "name": "Renuka Lake",
+   "cat": "religious",
+   "lat": 30.61,
+   "lng": 77.45833,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Himachal's largest lake, sacred to Renuka and a Ramsar site since 2005",
+   "wiki": "Renuka_Lake"
+  },
+  {
+   "name": "Renuka Ji Fair",
+   "cat": "festivals",
+   "lat": 30.61,
+   "lng": 77.45833,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Five-day fair at Renuka Lake from the eve of Prabodhini Ekadashi",
+   "wiki": "Renuka_Lake",
+   "best": "Nov"
   }
  ]
 }

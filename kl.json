@@ -530,6 +530,26 @@
    "desc": "950-acre river delta of wooded, uninhabited islets in Wayanad, crossed by bamboo raft",
    "wiki": "Kuruvadweep",
    "best": "Dec\u2013May"
+  },
+  {
+   "name": "Jatayu Earth's Center",
+   "cat": "scenic",
+   "lat": 8.865888,
+   "lng": 76.867306,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Rock-top park with what is called the world's largest bird sculpture, 200 ft long",
+   "wiki": "Jatayu_Earth's_Center_Nature_Park"
+  },
+  {
+   "name": "Mattancherry Palace",
+   "cat": "arts",
+   "lat": 9.9538,
+   "lng": 76.2579,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Portuguese-built palace of c. 1545 with Hindu temple-art murals",
+   "wiki": "Mattancherry_Palace"
   }
  ]
 }

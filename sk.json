@@ -226,6 +226,17 @@
    "stateCode": "SK",
    "desc": "Forest-ringed lake at 1,700 m, sacred to Buddhists and Hindus",
    "wiki": "Khecheopalri_Lake"
+  },
+  {
+   "name": "Saga Dawa, Gangtok",
+   "cat": "festivals",
+   "lat": 27.33,
+   "lng": 88.62,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Monks and devotees carry holy texts through Gangtok on Buddha's full moon",
+   "wiki": "Saga_Dawa",
+   "best": "Apr\u2013Jun"
   }
  ]
 }

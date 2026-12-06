@@ -395,6 +395,37 @@
    "stateCode": "WB",
    "desc": "Headquarters of the Ramakrishna Math and Mission, founded by Vivekananda in 1897",
    "wiki": "Belur_Math"
+  },
+  {
+   "name": "Jagaddhatri Puja, Chandannagar",
+   "cat": "festivals",
+   "lat": 22.87,
+   "lng": 88.38,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Chandannagar's lit-up Jagaddhatri pandals and Dashami-night procession",
+   "wiki": "Jagaddhatri_Puja",
+   "best": "Nov"
+  },
+  {
+   "name": "Rathayatra of Mahesh",
+   "cat": "festivals",
+   "lat": 22.7351,
+   "lng": 88.3543,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bengal's oldest chariot festival, held at Mahesh, Serampore since the 14th century",
+   "wiki": "Rathayatra_of_Mahesh"
+  },
+  {
+   "name": "College Street Coffee House",
+   "cat": "cuisine",
+   "lat": 22.57615,
+   "lng": 88.3617972,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata's adda institution in the old Albert Hall; Satyajit Ray was a regular",
+   "wiki": "College_Street_Coffee_House"
   }
  ]
 }

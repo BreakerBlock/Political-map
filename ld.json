@@ -95,6 +95,16 @@
    "stateCode": "LD",
    "desc": "Uninhabited coral islet where sooty terns and brown noddies nest",
    "wiki": "Pitti"
+  },
+  {
+   "name": "Chetlat Island",
+   "cat": "scenic",
+   "lat": 11.6905,
+   "lng": 72.707,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Northernmost of Lakshadweep's inhabited islands, and one of the smallest",
+   "wiki": "Chetlat_Island"
   }
  ]
 }

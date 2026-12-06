@@ -194,6 +194,26 @@
    "desc": "Meitei boat-race festival held only at the Bijoy Govinda moat in Sagolband",
    "wiki": "Heikru_Hidongba",
    "best": "Sep"
+  },
+  {
+   "name": "Vishnu Temple, Bishnupur",
+   "cat": "religious",
+   "lat": 24.62017,
+   "lng": 93.75985,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "15th-century brick temple to Vishnu built by King Kyamba",
+   "wiki": "Bishnupur,_Manipur"
+  },
+  {
+   "name": "Khangkhui Cave",
+   "cat": "adventure",
+   "lat": 25.06139,
+   "lng": 94.41389,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Limestone cave near Ukhrul where Stone Age habitation was found",
+   "wiki": "Khangkhui"
   }
  ]
 }

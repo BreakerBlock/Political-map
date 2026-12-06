@@ -164,6 +164,16 @@
    "stateCode": "PY",
    "desc": "Jesuit-built cathedral of Puducherry, completed and consecrated in 1791",
    "wiki": "Immaculate_Conception_Cathedral,_Pondicherry"
+  },
+  {
+   "name": "Our Lady of Angels Church",
+   "cat": "religious",
+   "lat": 11.93009,
+   "lng": 79.834582,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Greco-Roman style seafront church, first built in 1855",
+   "wiki": "Our_Lady_of_Angels_Church,_Puducherry"
   }
  ]
 }

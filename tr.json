@@ -173,6 +173,16 @@
    "desc": "Rite for Ker, the guardian deity, about two weeks after Kharchi Puja",
    "wiki": "Ker_puja",
    "best": "Jul\u2013Aug"
+  },
+  {
+   "name": "Boxanagar Ruins",
+   "cat": "history",
+   "lat": 23.616361,
+   "lng": 91.165639,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "6th\u20139th century Buddhist stupa, prayer hall and monastery in brick",
+   "wiki": "Boxanagar_Ruins"
   }
  ]
 }

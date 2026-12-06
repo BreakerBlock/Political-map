@@ -5522,7 +5522,183 @@
    "stateCode": "MH",
    "desc": "Irani cafe on Colaba Causeway, serving since 1871",
    "wiki": "Leopold_Cafe"
+  },
+  {
+   "name": "Saach Pass",
+   "cat": "adventure",
+   "lat": 33.006,
+   "lng": 76.24,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "4,414 m pass over the Pir Panjal linking the Chamba and Pangi valleys",
+   "wiki": "Saach_Pass",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Umling La",
+   "cat": "adventure",
+   "lat": 32.6931,
+   "lng": 79.2715,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "5,799 m pass; its 2017 BRO road was the world's highest motorable road",
+   "wiki": "Umling_La"
+  },
+  {
+   "name": "Zoji La",
+   "cat": "adventure",
+   "lat": 34.27889,
+   "lng": 75.47194,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Pass on the Srinagar\u2013Leh highway 15 km from Sonamarg, often shut by winter snow",
+   "wiki": "Zoji_La"
+  },
+  {
+   "name": "Sangla Valley",
+   "cat": "scenic",
+   "lat": 31.42639,
+   "lng": 78.265,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Baspa valley town at 2,650 m in Kinnaur, near the Tibet border",
+   "wiki": "Sangla,_India"
+  },
+  {
+   "name": "Kalpa",
+   "cat": "scenic",
+   "lat": 31.53,
+   "lng": 78.25,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Kinnaur village at 2,960 m facing the Kinnaur Kailash range, amid apple orchards",
+   "wiki": "Kalpa,_Himachal_Pradesh"
+  },
+  {
+   "name": "Renuka Lake",
+   "cat": "religious",
+   "lat": 30.61,
+   "lng": 77.45833,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Himachal's largest lake, sacred to Renuka and a Ramsar site since 2005",
+   "wiki": "Renuka_Lake"
+  },
+  {
+   "name": "Jatayu Earth's Center",
+   "cat": "scenic",
+   "lat": 8.865888,
+   "lng": 76.867306,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Rock-top park with what is called the world's largest bird sculpture, 200 ft long",
+   "wiki": "Jatayu_Earth's_Center_Nature_Park"
+  },
+  {
+   "name": "Shilpgram, Udaipur",
+   "cat": "arts",
+   "lat": 24.61229,
+   "lng": 73.661913,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "70-acre crafts village in the Aravallis; Shilpgram Festival 21\u201331 Dec",
+   "wiki": "Shilpgram,_Udaipur",
+   "best": "Dec"
+  },
+  {
+   "name": "Ramlila of Ramnagar",
+   "cat": "festivals",
+   "lat": 25.28,
+   "lng": 83.03,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Ramlila staged across Ramnagar for 31 evenings, begun c. 1830 by the Maharaja",
+   "wiki": "Ramnagar_Fort",
+   "best": "Oct"
+  },
+  {
+   "name": "Jagaddhatri Puja, Chandannagar",
+   "cat": "festivals",
+   "lat": 22.87,
+   "lng": 88.38,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Chandannagar's lit-up Jagaddhatri pandals and Dashami-night procession",
+   "wiki": "Jagaddhatri_Puja",
+   "best": "Nov"
+  },
+  {
+   "name": "Mattancherry Palace",
+   "cat": "arts",
+   "lat": 9.9538,
+   "lng": 76.2579,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Portuguese-built palace of c. 1545 with Hindu temple-art murals",
+   "wiki": "Mattancherry_Palace"
+  },
+  {
+   "name": "Mamallapuram Dance Festival",
+   "cat": "festivals",
+   "lat": 12.61639,
+   "lng": 80.19861,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Month-long classical dance festival staged against the Shore Temple",
+   "wiki": "Shore_Temple",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "College Street Coffee House",
+   "cat": "cuisine",
+   "lat": 22.57615,
+   "lng": 88.3617972,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata's adda institution in the old Albert Hall; Satyajit Ray was a regular",
+   "wiki": "College_Street_Coffee_House"
+  },
+  {
+   "name": "Chetlat Island",
+   "cat": "scenic",
+   "lat": 11.6905,
+   "lng": 72.707,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "Northernmost of Lakshadweep's inhabited islands, and one of the smallest",
+   "wiki": "Chetlat_Island"
+  },
+  {
+   "name": "Boxanagar Ruins",
+   "cat": "history",
+   "lat": 23.616361,
+   "lng": 91.165639,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "6th\u20139th century Buddhist stupa, prayer hall and monastery in brick",
+   "wiki": "Boxanagar_Ruins"
+  },
+  {
+   "name": "Khawnglung Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 23.12333,
+   "lng": 92.94667,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "35.75 km\u00b2 Lunglei sanctuary (2000) with hoolock gibbons, sambar and leopards",
+   "wiki": "Khawnglung_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Open Hand Monument",
+   "cat": "arts",
+   "lat": 30.758974,
+   "lng": 76.807348,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Le Corbusier's 26 m open hand, emblem of Chandigarh, completed in 1985",
+   "wiki": "Open_Hand_Monument"
   }
  ],
- "total": 1002
+ "total": 1032
 }

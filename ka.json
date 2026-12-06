@@ -622,6 +622,26 @@
    "desc": "Buffalo races through flooded paddy tracks of coastal Karnataka; Kadri is a historic venue",
    "wiki": "Kambala",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Kunda, Belagavi",
+   "cat": "cuisine",
+   "lat": 15.85,
+   "lng": 74.5,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Belagavi's caramelised sweet of milk or khova, sugar and cardamom",
+   "wiki": "Belgaum"
+  },
+  {
+   "name": "Karadantu, Gokak",
+   "cat": "cuisine",
+   "lat": 16.1667,
+   "lng": 74.8333,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Gokak sweet of edible gum, dry fruit and jaggery, reportedly first made in 1907",
+   "wiki": "Karadantu"
   }
  ]
 }

@@ -364,6 +364,15 @@
      "key": "KL|Kuruva Island",
      "line": "Pole a bamboo raft across the Kabini to a maze of wooded, uninhabited islets.",
      "season": "Dec\u2013May"
+    },
+    {
+     "key": "LA|Umling La",
+     "line": "Drive over a 5,799 m pass on a road the BRO built in 2017."
+    },
+    {
+     "key": "HP|Saach Pass",
+     "line": "Cross the 4,414 m Pir Panjal pass into remote Pangi, open only in summer.",
+     "season": "Jun\u2013Oct"
     }
    ]
   },
@@ -612,6 +621,21 @@
      "key": "SK|Pang Lhabsol, Gangtok",
      "line": "Masked warrior dances honour Khangchendzonga as guardian deity.",
      "season": "Aug\u2013Sep"
+    },
+    {
+     "key": "WB|Jagaddhatri Puja, Chandannagar",
+     "line": "See Chandannagar's lit-up Jagaddhatri pandals and its Dashami-night procession.",
+     "season": "Nov"
+    },
+    {
+     "key": "UP|Ramlila of Ramnagar",
+     "line": "Follow a Ramlila that moves across a whole town for 31 evenings, staged since c. 1830.",
+     "season": "Oct"
+    },
+    {
+     "key": "TN|Mamallapuram Dance Festival",
+     "line": "Watch classical dance at night with the Shore Temple as the backdrop.",
+     "season": "Dec\u2013Jan"
     }
    ]
   },
@@ -997,6 +1021,10 @@
      "key": "UP|Kalinjar Fort",
      "line": "A Chandela hill fort on the Vindhyan edge, ringed by gates and rock-cut sculpture.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TR|Boxanagar Ruins",
+     "line": "Walk a 6th\u20139th century Buddhist stupa and monastery in rural Tripura."
     }
    ]
   },
@@ -1121,6 +1149,14 @@
     {
      "key": "AR|Nuranang Falls",
      "line": "A 100 m white torrent beside the road to Tawang, near Jang."
+    },
+    {
+     "key": "HP|Kalpa",
+     "line": "Wake at 2,960 m facing the Kinnaur Kailash range above apple orchards."
+    },
+    {
+     "key": "KL|Jatayu Earth's Center",
+     "line": "Stand beside what is called the world's largest bird sculpture, on a Kollam rock."
     }
    ]
   },
@@ -1312,6 +1348,10 @@
     {
      "key": "MH|Leopold Cafe",
      "line": "An Irani cafe on Colaba Causeway, pouring since 1871."
+    },
+    {
+     "key": "WB|College Street Coffee House",
+     "line": "Linger over coffee and adda where Satyajit Ray was a regular, in the old Albert Hall."
     }
    ]
   },
@@ -1478,6 +1518,15 @@
     {
      "key": "NL|Nagaland State Museum",
      "line": "Meet the Naga tribes' carvings, dress and ornaments on Bayav\u00fc Hill."
+    },
+    {
+     "key": "RJ|Shilpgram, Udaipur",
+     "line": "Browse western India's crafts in a 70-acre village; its festival runs 21\u201331 Dec.",
+     "season": "Dec"
+    },
+    {
+     "key": "KL|Mattancherry Palace",
+     "line": "Study Kerala murals in a palace the Portuguese built for the Raja of Kochi c. 1545."
     }
    ]
   },

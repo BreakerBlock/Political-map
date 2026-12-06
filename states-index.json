@@ -9,13 +9,13 @@
   "name": "Ladakh",
   "lat": 34.3,
   "lng": 77.6,
-  "count": 26
+  "count": 28
  },
  "HP": {
   "name": "Himachal Pradesh",
   "lat": 31.8,
   "lng": 77.3,
-  "count": 43
+  "count": 48
  },
  "PB": {
   "name": "Punjab",
@@ -45,13 +45,13 @@
   "name": "Rajasthan",
   "lat": 26.6,
   "lng": 73.0,
-  "count": 52
+  "count": 53
  },
  "UP": {
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 39
+  "count": 40
  },
  "BR": {
   "name": "Bihar",
@@ -75,7 +75,7 @@
   "name": "Chhattisgarh",
   "lat": 21.5,
   "lng": 82.0,
-  "count": 19
+  "count": 20
  },
  "JH": {
   "name": "Jharkhand",
@@ -87,7 +87,7 @@
   "name": "West Bengal",
   "lat": 24.0,
   "lng": 87.9,
-  "count": 37
+  "count": 40
  },
  "OD": {
   "name": "Odisha",
@@ -99,7 +99,7 @@
   "name": "Maharashtra",
   "lat": 19.3,
   "lng": 76.2,
-  "count": 57
+  "count": 58
  },
  "TS": {
   "name": "Telangana",
@@ -117,25 +117,25 @@
   "name": "Karnataka",
   "lat": 14.8,
   "lng": 76.1,
-  "count": 59
+  "count": 61
  },
  "GA": {
   "name": "Goa",
   "lat": 15.4,
   "lng": 74.0,
-  "count": 21
+  "count": 22
  },
  "KL": {
   "name": "Kerala",
   "lat": 10.4,
   "lng": 76.4,
-  "count": 50
+  "count": 52
  },
  "TN": {
   "name": "Tamil Nadu",
   "lat": 11.0,
   "lng": 78.5,
-  "count": 49
+  "count": 52
  },
  "AS": {
   "name": "Assam",
@@ -165,25 +165,25 @@
   "name": "Manipur",
   "lat": 24.7,
   "lng": 93.9,
-  "count": 18
+  "count": 20
  },
  "MZ": {
   "name": "Mizoram",
   "lat": 23.3,
   "lng": 92.9,
-  "count": 16
+  "count": 17
  },
  "TR": {
   "name": "Tripura",
   "lat": 23.8,
   "lng": 91.7,
-  "count": 16
+  "count": 17
  },
  "SK": {
   "name": "Sikkim",
   "lat": 27.6,
   "lng": 88.5,
-  "count": 21
+  "count": 22
  },
  "AN": {
   "name": "Andaman & Nicobar",
@@ -195,19 +195,19 @@
   "name": "Lakshadweep",
   "lat": 10.6,
   "lng": 72.6,
-  "count": 9
+  "count": 10
  },
  "PY": {
   "name": "Puducherry",
   "lat": 11.9,
   "lng": 79.8,
-  "count": 15
+  "count": 16
  },
  "CH": {
   "name": "Chandigarh",
   "lat": 30.7,
   "lng": 76.8,
-  "count": 9
+  "count": 10
  },
  "DH": {
   "name": "Dadra & Nagar Haveli and Daman & Diu",

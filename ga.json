@@ -223,6 +223,17 @@
    "stateCode": "GA",
    "desc": "Old Goa's vast cathedral of St Catherine, built 1562\u20131619",
    "wiki": "Se_Cathedral"
+  },
+  {
+   "name": "Bonderam, Divar",
+   "cat": "festivals",
+   "lat": 15.525444,
+   "lng": 73.899972,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Divar Island's monsoon festival, held on the fourth Saturday of August",
+   "wiki": "Divar",
+   "best": "Aug"
   }
  ]
 }

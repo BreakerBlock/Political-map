@@ -410,6 +410,17 @@
    "stateCode": "UP",
    "desc": "Sacred 8 km ridge near Mathura, circled barefoot by pilgrims as Krishna's own form",
    "wiki": "Govardhan_Hill"
+  },
+  {
+   "name": "Ramlila of Ramnagar",
+   "cat": "festivals",
+   "lat": 25.28,
+   "lng": 83.03,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Ramlila staged across Ramnagar for 31 evenings, begun c. 1830 by the Maharaja",
+   "wiki": "Ramnagar_Fort",
+   "best": "Oct"
   }
  ]
 }

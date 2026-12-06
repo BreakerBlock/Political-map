@@ -279,6 +279,26 @@
    "desc": "Village-hopping spring festival as apricot trees bloom across Kargil and Leh",
    "wiki": "Garkon",
    "best": "Apr"
+  },
+  {
+   "name": "Umling La",
+   "cat": "adventure",
+   "lat": 32.6931,
+   "lng": 79.2715,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "5,799 m pass; its 2017 BRO road was the world's highest motorable road",
+   "wiki": "Umling_La"
+  },
+  {
+   "name": "Zoji La",
+   "cat": "adventure",
+   "lat": 34.27889,
+   "lng": 75.47194,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Pass on the Srinagar\u2013Leh highway 15 km from Sonamarg, often shut by winter snow",
+   "wiki": "Zoji_La"
   }
  ]
 }

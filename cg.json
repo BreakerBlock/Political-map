@@ -203,6 +203,17 @@
    "stateCode": "CG",
    "desc": "India's 56th tiger reserve (2024), 2,829 km\u00b2 of sal forest",
    "wiki": "Guru_Ghasidas_-_Tamor_Pingla_Tiger_Reserve"
+  },
+  {
+   "name": "Goncha Festival, Jagdalpur",
+   "cat": "festivals",
+   "lat": 19.18,
+   "lng": 81.92,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Bastar's Rath Yatra, when youths fire tupki bamboo guns loaded with goncha fruit",
+   "wiki": "Jagdalpur",
+   "best": "Jul"
   }
  ]
 }

@@ -98,6 +98,16 @@
    "desc": "Sector 21 bird sanctuary where parrots gather in the hundreds",
    "wiki": "Parrot_Bird_Sanctuary,_Chandigarh",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Open Hand Monument",
+   "cat": "arts",
+   "lat": 30.758974,
+   "lng": 76.807348,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Le Corbusier's 26 m open hand, emblem of Chandigarh, completed in 1985",
+   "wiki": "Open_Hand_Monument"
   }
  ]
 }

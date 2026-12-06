@@ -522,6 +522,37 @@
    "stateCode": "TN",
    "desc": "Theni-district hill estate billed as home to the world's highest tea plantation",
    "wiki": "Kolukkumalai"
+  },
+  {
+   "name": "Government Museum, Chennai",
+   "cat": "arts",
+   "lat": 13.0711,
+   "lng": 80.2569,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Founded in 1851 \u2014 India's second-oldest museum after Kolkata's Indian Museum",
+   "wiki": "Government_Museum,_Chennai"
+  },
+  {
+   "name": "Mamallapuram Dance Festival",
+   "cat": "festivals",
+   "lat": 12.61639,
+   "lng": 80.19861,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Month-long classical dance festival staged against the Shore Temple",
+   "wiki": "Shore_Temple",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Manapparai Murukku",
+   "cat": "cuisine",
+   "lat": 10.6089,
+   "lng": 78.4233,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Crisp twisted rice murukku of Manapparai, GI-tagged in 2023",
+   "wiki": "Manapparai_Murukku"
   }
  ]
 }

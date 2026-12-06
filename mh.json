@@ -606,6 +606,16 @@
    "stateCode": "MH",
    "desc": "Irani cafe on Colaba Causeway, serving since 1871",
    "wiki": "Leopold_Cafe"
+  },
+  {
+   "name": "Dr. Bhau Daji Lad Museum",
+   "cat": "arts",
+   "lat": 18.979472,
+   "lng": 72.834806,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's decorative-arts museum, opened in 1872 as the Victoria and Albert Museum",
+   "wiki": "Dr._Bhau_Daji_Lad_Museum"
   }
  ]
 }
