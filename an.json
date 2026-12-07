@@ -163,6 +163,26 @@
    "desc": "Large southern island of white beaches, waterfalls and surfing at Butler Bay",
    "wiki": "Little_Andaman",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Campbell Bay National Park",
+   "cat": "fauna",
+   "lat": 7.1128,
+   "lng": 93.7619,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Rainforest national park (1992) on Great Nicobar, part of its biosphere reserve",
+   "wiki": "Campbell_Bay_National_Park"
+  },
+  {
+   "name": "Indira Point",
+   "cat": "scenic",
+   "lat": 6.755,
+   "lng": 93.842,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "India\u2019s southernmost point, on Great Nicobar, with a lighthouse commissioned in 1972",
+   "wiki": "Indira_Point"
   }
  ]
 }

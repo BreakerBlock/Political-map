@@ -214,6 +214,16 @@
    "desc": "Bastar's Rath Yatra, when youths fire tupki bamboo guns loaded with goncha fruit",
    "wiki": "Jagdalpur",
    "best": "Jul"
+  },
+  {
+   "name": "Udanti Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 20.12,
+   "lng": 82.37,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Set up in 1983 to save the endangered wild water buffalo; part of the Udanti\u2013Sitanadi Tiger Reserve",
+   "wiki": "Udanti_Wildlife_Sanctuary"
   }
  ]
 }

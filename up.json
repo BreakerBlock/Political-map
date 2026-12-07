@@ -421,6 +421,16 @@
    "desc": "Ramlila staged across Ramnagar for 31 evenings, begun c. 1830 by the Maharaja",
    "wiki": "Ramnagar_Fort",
    "best": "Oct"
+  },
+  {
+   "name": "Okhla Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 28.565,
+   "lng": 77.303,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Yamuna wetland on the Delhi\u2013Noida border with 300+ bird species and big winter flocks",
+   "wiki": "Okhla_Sanctuary"
   }
  ]
 }

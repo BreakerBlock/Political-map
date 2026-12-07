@@ -426,6 +426,26 @@
    "stateCode": "WB",
    "desc": "Kolkata's adda institution in the old Albert Hall; Satyajit Ray was a regular",
    "wiki": "College_Street_Coffee_House"
+  },
+  {
+   "name": "Nahoum & Sons, New Market",
+   "cat": "cuisine",
+   "lat": 22.5603,
+   "lng": 88.353,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata\u2019s Jewish bakery since 1902 \u2014 plum cakes at Christmas, baklava and challah",
+   "wiki": "Nahoum_%26_Sons"
+  },
+  {
+   "name": "Sarpuria, Krishnanagar",
+   "cat": "cuisine",
+   "lat": 23.4,
+   "lng": 88.5,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Krishnanagar\u2019s layered sweet of chhana, kheer and clotted cream",
+   "wiki": "Sarpuria"
   }
  ]
 }

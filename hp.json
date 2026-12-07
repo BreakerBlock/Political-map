@@ -515,6 +515,37 @@
    "desc": "Five-day fair at Renuka Lake from the eve of Prabodhini Ekadashi",
    "wiki": "Renuka_Lake",
    "best": "Nov"
+  },
+  {
+   "name": "Bara-lacha La",
+   "cat": "adventure",
+   "lat": 32.7586,
+   "lng": 77.4203,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "High pass on the Leh\u2013Manali Highway where the Chandra and Bhaga rivers begin",
+   "wiki": "Bara-lacha_la"
+  },
+  {
+   "name": "Kunzum Pass",
+   "cat": "adventure",
+   "lat": 32.4158,
+   "lng": 77.6485,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Gateway between Lahaul and Spiti, with a 15 km trek to Chandra Taal; open in summer only",
+   "wiki": "Kunzum_Pass",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Narkanda Skiing",
+   "cat": "adventure",
+   "lat": 31.27,
+   "lng": 77.45,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "2,708 m hill station near Hatu Peak that turns into a ski resort in winter",
+   "wiki": "Narkanda"
   }
  ]
 }

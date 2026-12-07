@@ -385,6 +385,37 @@
    "desc": "Harappan port town of c. 2300 BCE with what may be one of the world's earliest docks",
    "wiki": "Lothal",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Thol Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 23.375,
+   "lng": 72.625,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Gaekwad-era lake (1912), a sanctuary since 1988 with ~150 bird species",
+   "wiki": "Thol_Lake",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Baroda Museum & Picture Gallery",
+   "cat": "arts",
+   "lat": 22.3118,
+   "lng": 73.1888,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Gaekwad museum (opened 1894) with the Akota Bronzes, an Egyptian mummy and a whale skeleton",
+   "wiki": "Baroda_Museum_%26_Picture_Gallery"
+  },
+  {
+   "name": "Bhavnagari Ganthiya",
+   "cat": "cuisine",
+   "lat": 21.76,
+   "lng": 72.15,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Bhavnagar\u2019s famous fried gram-flour farsan",
+   "wiki": "Ganthiya"
   }
  ]
 }

@@ -373,6 +373,23 @@
      "key": "HP|Saach Pass",
      "line": "Cross the 4,414 m Pir Panjal pass into remote Pangi, open only in summer.",
      "season": "Jun\u2013Oct"
+    },
+    {
+     "key": "LA|Chang La",
+     "line": "Cross the 5,360 m pass on the way to Pangong Tso."
+    },
+    {
+     "key": "HP|Kunzum Pass",
+     "line": "Top out at the gateway to Spiti, then hike on to Chandra Taal.",
+     "season": "Jun\u2013Oct"
+    },
+    {
+     "key": "HP|Narkanda Skiing",
+     "line": "Learn to ski on the snowy slopes near Hatu Peak."
+    },
+    {
+     "key": "MH|Naneghat Trek",
+     "line": "Climb the 2,000-year-old trade pass with Satavahana inscriptions carved in its cave."
     }
    ]
   },
@@ -776,6 +793,20 @@
     {
      "key": "AS|Orang National Park",
      "line": "The 'mini Kaziranga': one-horned rhinos on the Brahmaputra's north bank."
+    },
+    {
+     "key": "UK|Nanda Devi National Park",
+     "line": "Walk into the UNESCO-listed sanctuary below India\u2019s second-highest peak.",
+     "season": "May\u2013Oct"
+    },
+    {
+     "key": "AS|Dehing Patkai National Park",
+     "line": "Get lost in India\u2019s largest lowland rainforest, Assam\u2019s \u201cAmazon of the East\u201d."
+    },
+    {
+     "key": "SK|Varsey Rhododendron Sanctuary",
+     "line": "Walk 4 km from Hilley into forests ablaze with rhododendrons.",
+     "season": "Mar\u2013May"
     }
    ]
   },
@@ -1157,6 +1188,10 @@
     {
      "key": "KL|Jatayu Earth's Center",
      "line": "Stand beside what is called the world's largest bird sculpture, on a Kollam rock."
+    },
+    {
+     "key": "AN|Indira Point",
+     "line": "Stand at India\u2019s southernmost tip, on Great Nicobar."
     }
    ]
   },
@@ -1352,6 +1387,11 @@
     {
      "key": "WB|College Street Coffee House",
      "line": "Linger over coffee and adda where Satyajit Ray was a regular, in the old Albert Hall."
+    },
+    {
+     "key": "WB|Nahoum & Sons, New Market",
+     "line": "Queue for plum cake at Kolkata\u2019s 1902 Jewish bakery at Christmas.",
+     "season": "Dec"
     }
    ]
   },
@@ -1527,6 +1567,14 @@
     {
      "key": "KL|Mattancherry Palace",
      "line": "Study Kerala murals in a palace the Portuguese built for the Raja of Kochi c. 1545."
+    },
+    {
+     "key": "TS|Laad Bazaar",
+     "line": "Shop for glittering lac bangles in the shadow of the Charminar."
+    },
+    {
+     "key": "GJ|Baroda Museum & Picture Gallery",
+     "line": "See the Akota Bronzes and an Egyptian mummy in a Gaekwad treasure-house."
     }
    ]
   },

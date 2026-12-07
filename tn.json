@@ -553,6 +553,26 @@
    "stateCode": "TN",
    "desc": "Crisp twisted rice murukku of Manapparai, GI-tagged in 2023",
    "wiki": "Manapparai_Murukku"
+  },
+  {
+   "name": "Sathyamangalam Tiger Reserve",
+   "cat": "fauna",
+   "lat": 11.64,
+   "lng": 77.2261,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Tiger reserve since 2013 where tiger numbers rose from 25 (2011) to 80 (2018)",
+   "wiki": "Sathyamangalam_Tiger_Reserve"
+  },
+  {
+   "name": "Thoothukudi Macaroon",
+   "cat": "cuisine",
+   "lat": 8.8056,
+   "lng": 78.145,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Port-town bakery classic made with cashew instead of almond",
+   "wiki": "Thoothukudi_macaroon"
   }
  ]
 }

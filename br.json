@@ -269,6 +269,16 @@
    "stateCode": "BR",
    "desc": "White marble Jain temple in a lotus pond where Mahavira was cremated",
    "wiki": "Jal_Mandir"
+  },
+  {
+   "name": "Patna Museum",
+   "cat": "arts",
+   "lat": 25.6125,
+   "lng": 85.1331,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Museum (1917) holding the 3rd-century BCE Lohanipur torso",
+   "wiki": "Patna_Museum"
   }
  ]
 }

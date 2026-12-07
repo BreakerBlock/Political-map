@@ -1411,7 +1411,7 @@ function popupHTML(p,img,done){
     +`<div class="pop-title"><div class="pop-name">${esc(p.name)}</div><div class="pop-state">${PIN_SVG}${esc(p.state)}</div></div></div>`;
   const links=`<div class="pop-links">`
     +`<a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}" target="_blank" rel="noopener">${LINK_ICONS.dir}Directions</a>`
-    +(p.wiki?`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki)}" target="_blank" rel="noopener">${LINK_ICONS.wiki}Wikipedia</a>`:'')
+    +(p.wiki?`<a href="https://en.wikipedia.org/wiki/${wikiEnc(p.wiki)}" target="_blank" rel="noopener">${LINK_ICONS.wiki}Wikipedia</a>`:'')
     +`<a href="${editMailto(p)}" title="Email a correction to BharatYatra">${LINK_ICONS.edit}Suggest edit</a></div>`;
   const best=p.best?`<div class="pop-best" title="Best time to visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Best time <b>${esc(p.best)}</b></div>`:'';
   return `${hero}<div class="pop-body"><div class="pop-desc">${esc(p.desc)}</div>${best}${gettingThereHTML(p)}${links}${tripBtnHTML(p)}</div>`;
@@ -1429,12 +1429,14 @@ const WM_WEB=/\.(jpe?g|png|gif|webp|svg)$/i;
 const sumCache={};let sumActive=0;const sumQueue=[];
 function sumSlot(){return new Promise(r=>{if(sumActive<4){sumActive++;r()}else sumQueue.push(r)})}
 function sumDone(){const n=sumQueue.shift();if(n)n();else sumActive--}
+/* Some titles are stored already percent-encoded (Humayun%27s_Tomb); decode first so they aren't double-encoded */
+function wikiEnc(t){t=String(t);try{t=decodeURIComponent(t)}catch(e){}return encodeURIComponent(t.replace(/ /g,'_'))}
 async function wikiSummary(title){
   const c=sumCache[title];if(c&&(c.ok||Date.now()-c.t<60000))return c.p;
   const p=(async()=>{
     await sumSlot();
     try{
-      const url='https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(title.replace(/ /g,'_'));
+      const url='https://en.wikipedia.org/api/rest_v1/page/summary/'+wikiEnc(title);
       for(let a=0;a<2;a++){
         const r=await fetch(url);
         if(r.status===429&&a===0){const ra=parseFloat(r.headers.get('Retry-After'))||0;await new Promise(z=>setTimeout(z,Math.min(4000,Math.max(800,ra*1000))));continue}
@@ -2782,7 +2784,7 @@ function gettingThereHTML(p){
   else if(n.island)h+=`<div class="pg-row"><span class="pg-ic none">${SVG_TRAIN}</span><span class="pg-t"><small>Railway</small>No rail link — fly or take a ship</span></div>`;
   const t=nearToyTrain(p);
   if(t){const story=toyDeckHas(t);
-    h+=`<${story?'button type="button" onclick="openToyStory(\''+t.id+'\')"':'a href="https://en.wikipedia.org/wiki/'+encodeURIComponent(t.wiki)+'" target="_blank" rel="noopener"'} class="pg-row toy" title="${esc(t.name)}${t.status?' — '+esc(t.status):''}"><span class="pg-ic toy">${SVG_TOY}</span><span class="pg-t"><small>Heritage toy train nearby<span class="pg-badge toy">${/World Heritage/.test(t.unesco)?'UNESCO':'Heritage'}</span></small><b>${esc(t.name)}</b><em>${esc(t.from)} → ${esc(t.to)} · ${esc(toyFacts(t))}${t.status?' · check service':''}</em></span><span class="pg-km">${story?'Story ›':'Wiki ↗'}</span></${story?'button':'a'}>`}
+    h+=`<${story?'button type="button" onclick="openToyStory(\''+t.id+'\')"':'a href="https://en.wikipedia.org/wiki/'+wikiEnc(t.wiki)+'" target="_blank" rel="noopener"'} class="pg-row toy" title="${esc(t.name)}${t.status?' — '+esc(t.status):''}"><span class="pg-ic toy">${SVG_TOY}</span><span class="pg-t"><small>Heritage toy train nearby<span class="pg-badge toy">${/World Heritage/.test(t.unesco)?'UNESCO':'Heritage'}</span></small><b>${esc(t.name)}</b><em>${esc(t.from)} → ${esc(t.to)} · ${esc(toyFacts(t))}${t.status?' · check service':''}</em></span><span class="pg-km">${story?'Story ›':'Wiki ↗'}</span></${story?'button':'a'}>`}
   for(const g of nearGreatTrains(p))
     h+=`<button type="button" onclick="openGreatTrain(${g.i})" class="pg-row gt" title="${esc(g.s.title)} — open the Great train journeys story"><span class="pg-ic gt">${SVG_TRAIN}</span><span class="pg-t"><small>Famous train${g.d?' nearby':' here'}</small><b>${esc(g.s.title)}</b><em>${esc(g.s.line)}</em></span><span class="pg-km">Story ›</span></button>`;
   return h+'</div>';
@@ -2885,7 +2887,7 @@ function toyMarkers(){
       const story=toyDeckHas(t);
       m.bindPopup(`<div class="hub-pop"><div class="hp-k">Heritage mountain railway</div><div class="hp-n">${esc(t.name)}</div><div class="hp-c">${esc(t.from)} → ${esc(t.to)}</div><div><span class="hp-b toy">${esc(t.unesco)}</span></div><div class="hp-d">${esc(toyFacts(t))}${t.status?'<br>'+esc(t.status):''}</div>`
         +(story?`<a class="hp-s" href="#" onclick="event.preventDefault();openToyStory('${t.id}')">▶ Story</a>`:'')
-        +`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(t.wiki)}" target="_blank" rel="noopener">About the line ↗</a><div class="hp-note">Check Indian Railways / IRCTC for current services.</div></div>`,{maxWidth:250});
+        +`<a href="https://en.wikipedia.org/wiki/${wikiEnc(t.wiki)}" target="_blank" rel="noopener">About the line ↗</a><div class="hp-note">Check Indian Railways / IRCTC for current services.</div></div>`,{maxWidth:250});
       out.push({h:{major:true},m});
     });
   }

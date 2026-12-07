@@ -616,6 +616,46 @@
    "stateCode": "MH",
    "desc": "Mumbai's decorative-arts museum, opened in 1872 as the Victoria and Albert Museum",
    "wiki": "Dr._Bhau_Daji_Lad_Museum"
+  },
+  {
+   "name": "Chandoli National Park",
+   "cat": "fauna",
+   "lat": 17.1917,
+   "lng": 73.775,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Southern half of the Sahyadri Tiger Reserve, part of the Western Ghats World Heritage Site",
+   "wiki": "Chandoli_National_Park"
+  },
+  {
+   "name": "Naneghat Trek",
+   "cat": "adventure",
+   "lat": 19.2919,
+   "lng": 73.676,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Ancient Konkan\u2013Junnar trade pass with 2nd\u20131st century BCE Satavahana inscriptions",
+   "wiki": "Naneghat"
+  },
+  {
+   "name": "Prabalgad Fort Trek",
+   "cat": "adventure",
+   "lat": 18.9734,
+   "lng": 73.2243,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort between Matheran and Panvel, taken by Shivaji from the Mughals in 1657",
+   "wiki": "Prabalgad"
+  },
+  {
+   "name": "Sawantwadi Lacquerware",
+   "cat": "arts",
+   "lat": 16.0,
+   "lng": 73.75,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Lacquered woodcraft made here since the late 17th century, alongside hand-painted Ganjifa cards",
+   "wiki": "Sawantwadi"
   }
  ]
 }

@@ -185,6 +185,17 @@
    "desc": "35.75 km\u00b2 Lunglei sanctuary (2000) with hoolock gibbons, sambar and leopards",
    "wiki": "Khawnglung_Wildlife_Sanctuary",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ngengpui Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 22.4308,
+   "lng": 92.7747,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Remote 110 km\u00b2 forest sanctuary in Lawngtlai district, set up in 1991",
+   "wiki": "Ngengpui_Wildlife_Sanctuary",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

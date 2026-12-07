@@ -266,6 +266,16 @@
    "desc": "Bakery founded in 1953 at Moazzam Jahi Market, known for its fruit biscuits",
    "wiki": "Karachi_Bakery",
    "best": "All year"
+  },
+  {
+   "name": "Laad Bazaar",
+   "cat": "arts",
+   "lat": 17.3619,
+   "lng": 78.4728,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Qutb Shahi-era bazaar beside the Charminar, famous for glittering lac bangles",
+   "wiki": "Laad_Bazaar"
   }
  ]
 }

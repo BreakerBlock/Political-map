@@ -299,6 +299,16 @@
    "stateCode": "LA",
    "desc": "Pass on the Srinagar\u2013Leh highway 15 km from Sonamarg, often shut by winter snow",
    "wiki": "Zoji_La"
+  },
+  {
+   "name": "Chang La",
+   "cat": "adventure",
+   "lat": 34.047,
+   "lng": 77.9305,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "5,360 m pass on the road from Leh to Pangong Tso",
+   "wiki": "Chang_La"
   }
  ]
 }

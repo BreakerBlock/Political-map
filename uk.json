@@ -463,6 +463,27 @@
    "desc": "Makar Sankranti fair at the Bagnath Temple, where the Saryu meets the Gomti",
    "wiki": "Uttarayani_Mela",
    "best": "Jan"
+  },
+  {
+   "name": "Nanda Devi National Park",
+   "cat": "fauna",
+   "lat": 30.4186,
+   "lng": 79.8497,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "UNESCO-listed (1988) wilderness in the sanctuary ringed by peaks around Nanda Devi",
+   "wiki": "Nanda_Devi_National_Park",
+   "best": "May\u2013Oct"
+  },
+  {
+   "name": "Robber's Cave, Dehradun",
+   "cat": "adventure",
+   "lat": 30.3754,
+   "lng": 78.0598,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "A ~600 m river cave near Dehradun that you wade through",
+   "wiki": "Robber%27s_Cave,_India"
   }
  ]
 }

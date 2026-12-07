@@ -315,6 +315,16 @@
    "stateCode": "OD",
    "desc": "Gaur, leopard, sloth bear and dhole in the hills above Hirakud",
    "wiki": "Debrigarh_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Odisha State Museum",
+   "cat": "arts",
+   "lat": 20.2562,
+   "lng": 85.8415,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Palm-leaf manuscripts, patta paintings and temple sculpture; founded in 1932",
+   "wiki": "Odisha_State_Museum"
   }
  ]
 }

@@ -257,6 +257,46 @@
    "stateCode": "AS",
    "desc": "Sculpted 9th\u201310th-century temple ruins in the hills north of Guwahati",
    "wiki": "Madan_Kamdev"
+  },
+  {
+   "name": "Dehing Patkai National Park",
+   "cat": "fauna",
+   "lat": 27.331,
+   "lng": 95.526,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "India\u2019s largest stretch of lowland rainforest, upgraded to a national park in 2021",
+   "wiki": "Dehing_Patkai_National_Park"
+  },
+  {
+   "name": "Srimanta Sankaradeva Kalakshetra",
+   "cat": "arts",
+   "lat": 26.1306,
+   "lng": 91.8224,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Guwahati cultural complex with a museum, open-air theatre and artists\u2019 village",
+   "wiki": "Srimanta_Sankaradeva_Kalakshetra"
+  },
+  {
+   "name": "Assam State Museum",
+   "cat": "arts",
+   "lat": 26.1853,
+   "lng": 91.7519,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Museum (1940) of Assam\u2019s sculpture, inscriptions and folk art",
+   "wiki": "Assam_State_Museum"
+  },
+  {
+   "name": "Tezpur Litchi",
+   "cat": "cuisine",
+   "lat": 26.6283,
+   "lng": 92.7997,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "GI-tagged litchis of Tezpur (2014\u201315)",
+   "wiki": "Lychee"
   }
  ]
 }

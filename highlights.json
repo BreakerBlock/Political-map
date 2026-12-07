@@ -5698,7 +5698,171 @@
    "stateCode": "CH",
    "desc": "Le Corbusier's 26 m open hand, emblem of Chandigarh, completed in 1985",
    "wiki": "Open_Hand_Monument"
+  },
+  {
+   "name": "Nanda Devi National Park",
+   "cat": "fauna",
+   "lat": 30.4186,
+   "lng": 79.8497,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "UNESCO-listed (1988) wilderness in the sanctuary ringed by peaks around Nanda Devi",
+   "wiki": "Nanda_Devi_National_Park",
+   "best": "May\u2013Oct"
+  },
+  {
+   "name": "Dehing Patkai National Park",
+   "cat": "fauna",
+   "lat": 27.331,
+   "lng": 95.526,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "India\u2019s largest stretch of lowland rainforest, upgraded to a national park in 2021",
+   "wiki": "Dehing_Patkai_National_Park"
+  },
+  {
+   "name": "Varsey Rhododendron Sanctuary",
+   "cat": "fauna",
+   "lat": 27.1942,
+   "lng": 88.1183,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Rhododendron forests of the Singalila Range, reached by a 4 km trail from Hilley",
+   "wiki": "Varsey_Rhododendron_Sanctuary",
+   "best": "Mar\u2013May"
+  },
+  {
+   "name": "Sathyamangalam Tiger Reserve",
+   "cat": "fauna",
+   "lat": 11.64,
+   "lng": 77.2261,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Tiger reserve since 2013 where tiger numbers rose from 25 (2011) to 80 (2018)",
+   "wiki": "Sathyamangalam_Tiger_Reserve"
+  },
+  {
+   "name": "Thol Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 23.375,
+   "lng": 72.625,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Gaekwad-era lake (1912), a sanctuary since 1988 with ~150 bird species",
+   "wiki": "Thol_Lake",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Indira Point",
+   "cat": "scenic",
+   "lat": 6.755,
+   "lng": 93.842,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "India\u2019s southernmost point, on Great Nicobar, with a lighthouse commissioned in 1972",
+   "wiki": "Indira_Point"
+  },
+  {
+   "name": "Chang La",
+   "cat": "adventure",
+   "lat": 34.047,
+   "lng": 77.9305,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "5,360 m pass on the road from Leh to Pangong Tso",
+   "wiki": "Chang_La"
+  },
+  {
+   "name": "Kunzum Pass",
+   "cat": "adventure",
+   "lat": 32.4158,
+   "lng": 77.6485,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Gateway between Lahaul and Spiti, with a 15 km trek to Chandra Taal; open in summer only",
+   "wiki": "Kunzum_Pass",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Narkanda Skiing",
+   "cat": "adventure",
+   "lat": 31.27,
+   "lng": 77.45,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "2,708 m hill station near Hatu Peak that turns into a ski resort in winter",
+   "wiki": "Narkanda"
+  },
+  {
+   "name": "Robber's Cave, Dehradun",
+   "cat": "adventure",
+   "lat": 30.3754,
+   "lng": 78.0598,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "A ~600 m river cave near Dehradun that you wade through",
+   "wiki": "Robber%27s_Cave,_India"
+  },
+  {
+   "name": "Naneghat Trek",
+   "cat": "adventure",
+   "lat": 19.2919,
+   "lng": 73.676,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Ancient Konkan\u2013Junnar trade pass with 2nd\u20131st century BCE Satavahana inscriptions",
+   "wiki": "Naneghat"
+  },
+  {
+   "name": "Laad Bazaar",
+   "cat": "arts",
+   "lat": 17.3619,
+   "lng": 78.4728,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Qutb Shahi-era bazaar beside the Charminar, famous for glittering lac bangles",
+   "wiki": "Laad_Bazaar"
+  },
+  {
+   "name": "Baroda Museum & Picture Gallery",
+   "cat": "arts",
+   "lat": 22.3118,
+   "lng": 73.1888,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Gaekwad museum (opened 1894) with the Akota Bronzes, an Egyptian mummy and a whale skeleton",
+   "wiki": "Baroda_Museum_%26_Picture_Gallery"
+  },
+  {
+   "name": "Patna Museum",
+   "cat": "arts",
+   "lat": 25.6125,
+   "lng": 85.1331,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Museum (1917) holding the 3rd-century BCE Lohanipur torso",
+   "wiki": "Patna_Museum"
+  },
+  {
+   "name": "Nahoum & Sons, New Market",
+   "cat": "cuisine",
+   "lat": 22.5603,
+   "lng": 88.353,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata\u2019s Jewish bakery since 1902 \u2014 plum cakes at Christmas, baklava and challah",
+   "wiki": "Nahoum_%26_Sons"
+  },
+  {
+   "name": "Sarpuria, Krishnanagar",
+   "cat": "cuisine",
+   "lat": 23.4,
+   "lng": 88.5,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Krishnanagar\u2019s layered sweet of chhana, kheer and clotted cream",
+   "wiki": "Sarpuria"
   }
  ],
- "total": 1032
+ "total": 1062
 }
