@@ -289,6 +289,17 @@
    "desc": "Lutyens' 340-room presidential palace; its Amrit Udyan gardens open each Feb\u2013Mar",
    "wiki": "Rashtrapati_Bhavan",
    "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Khari Baoli Spice Market",
+   "cat": "cuisine",
+   "lat": 28.6588,
+   "lng": 77.2211,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Asia's largest wholesale spice market, trading since the 17th century",
+   "wiki": "Khari_Baoli",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

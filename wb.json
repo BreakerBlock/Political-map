@@ -446,6 +446,17 @@
    "stateCode": "WB",
    "desc": "Krishnanagar\u2019s layered sweet of chhana, kheer and clotted cream",
    "wiki": "Sarpuria"
+  },
+  {
+   "name": "Tangra Chinatown",
+   "cat": "cuisine",
+   "lat": 22.5624,
+   "lng": 88.3864,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata's Hakka Chinese quarter of old tanneries, home of Indian-Chinese food",
+   "wiki": "Tangra,_Kolkata",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

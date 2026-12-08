@@ -573,6 +573,49 @@
    "stateCode": "TN",
    "desc": "Port-town bakery classic made with cashew instead of almond",
    "wiki": "Thoothukudi_macaroon"
+  },
+  {
+   "name": "Bhavani Jamakkalam",
+   "cat": "arts",
+   "lat": 11.45,
+   "lng": 77.68,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged cotton carpets from the 'Carpet City' at the Kaveri\u2013Bhavani confluence",
+   "wiki": "Bhavani_Jamakkalam"
+  },
+  {
+   "name": "Mahamaham, Kumbakonam",
+   "cat": "festivals",
+   "lat": 10.9558,
+   "lng": 79.3817,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Twelve-yearly holy dip in the Mahamaham tank \u2014 last 2016, next 2028",
+   "wiki": "Mahamaham",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Doddabetta",
+   "cat": "scenic",
+   "lat": 11.4024,
+   "lng": 76.7367,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Highest peak of the Nilgiris (2,637 m), 9 km from Ooty",
+   "wiki": "Doddabetta",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Natyanjali, Chidambaram",
+   "cat": "festivals",
+   "lat": 11.3994,
+   "lng": 79.6933,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Classical dancers' offering to Nataraja at the Chidambaram temple on Maha Shivaratri",
+   "wiki": "Natyanjali",
+   "best": "Feb\u2013Mar"
   }
  ]
 }

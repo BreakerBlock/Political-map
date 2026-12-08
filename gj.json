@@ -416,6 +416,28 @@
    "stateCode": "GJ",
    "desc": "Bhavnagar\u2019s famous fried gram-flour farsan",
    "wiki": "Ganthiya"
+  },
+  {
+   "name": "Madhavpur Ghed Fair",
+   "cat": "festivals",
+   "lat": 21.2993,
+   "lng": 70.0251,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Five-day seaside fair from Ram Navami celebrating Krishna's wedding to Rukmini",
+   "wiki": "Madhavpur_Ghed",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Shamlaji Fair",
+   "cat": "festivals",
+   "lat": 23.6881,
+   "lng": 73.3869,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Kartik Purnima fair at the Shamlaji shrine on the Meshvo river",
+   "wiki": "Shamlaji_fair",
+   "best": "Nov"
   }
  ]
 }

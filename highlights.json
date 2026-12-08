@@ -5862,7 +5862,202 @@
    "stateCode": "WB",
    "desc": "Krishnanagar\u2019s layered sweet of chhana, kheer and clotted cream",
    "wiki": "Sarpuria"
+  },
+  {
+   "name": "Khari Baoli Spice Market",
+   "cat": "cuisine",
+   "lat": 28.6588,
+   "lng": 77.2211,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Asia's largest wholesale spice market, trading since the 17th century",
+   "wiki": "Khari_Baoli",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tangra Chinatown",
+   "cat": "cuisine",
+   "lat": 22.5624,
+   "lng": 88.3864,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Kolkata's Hakka Chinese quarter of old tanneries, home of Indian-Chinese food",
+   "wiki": "Tangra,_Kolkata",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ganga Aarti, Dashashwamedh Ghat",
+   "cat": "religious",
+   "lat": 25.3072,
+   "lng": 83.0103,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Fire-lit Ganga Aarti every evening, starting soon after sunset",
+   "wiki": "Dashashwamedh_Ghat",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chanshal Pass",
+   "cat": "adventure",
+   "lat": 31.1971,
+   "lng": 77.9887,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "3,749 m pass linking Rohru with remote Dodra Kwar",
+   "wiki": "Chanshal_Pass",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Sangetsar Tso",
+   "cat": "scenic",
+   "lat": 27.72,
+   "lng": 91.82,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "3,708 m lake 35 km north of Tawang, on the road to Bum La",
+   "wiki": "Sangetsar_Tso",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Arattupuzha Pooram",
+   "cat": "festivals",
+   "lat": 10.4184,
+   "lng": 76.23,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kerala's oldest pooram, the 'Devamela', with 200+ temple percussionists",
+   "wiki": "Arattupuzha_Pooram",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Thewa Jewellery, Pratapgarh",
+   "cat": "arts",
+   "lat": 24.03,
+   "lng": 74.78,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Intricate sheet gold fused onto molten glass, a Pratapgarh speciality",
+   "wiki": "Thewa"
+  },
+  {
+   "name": "Balaramapuram Handlooms",
+   "cat": "arts",
+   "lat": 8.383,
+   "lng": 77.083,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kasavu-bordered mundu and saris woven since Balarama Varma's reign",
+   "wiki": "Balaramapuram_Handlooms"
+  },
+  {
+   "name": "Jagannath Temple, Agartala",
+   "cat": "religious",
+   "lat": 23.8363,
+   "lng": 91.2799,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "19th-century temple with an orange Tripura-style spire, by Ujjayanta Palace",
+   "wiki": "Agartala_Jagannath_Mandir",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Saharanpur Wood Carving",
+   "cat": "arts",
+   "lat": 29.9639,
+   "lng": 77.5458,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "The 'Wood Carving City', known for hand-carved wooden artefacts",
+   "wiki": "Saharanpur"
+  },
+  {
+   "name": "Har Ki Pauri",
+   "cat": "religious",
+   "lat": 29.9567,
+   "lng": 78.1708,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Haridwar's sacred ghat, lit by the Ganga Aarti at every sunset",
+   "wiki": "Har_Ki_Pauri",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mahamaham, Kumbakonam",
+   "cat": "festivals",
+   "lat": 10.9558,
+   "lng": 79.3817,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Twelve-yearly holy dip in the Mahamaham tank \u2014 last 2016, next 2028",
+   "wiki": "Mahamaham",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Doddabetta",
+   "cat": "scenic",
+   "lat": 11.4024,
+   "lng": 76.7367,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Highest peak of the Nilgiris (2,637 m), 9 km from Ooty",
+   "wiki": "Doddabetta",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Amboli Ghat",
+   "cat": "scenic",
+   "lat": 15.9556,
+   "lng": 73.9925,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Rain-drenched Sahyadri pass on the Kolhapur\u2013Sawantwadi road",
+   "wiki": "Amboli_Ghat",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Natyanjali, Chidambaram",
+   "cat": "festivals",
+   "lat": 11.3994,
+   "lng": 79.6933,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Classical dancers' offering to Nataraja at the Chidambaram temple on Maha Shivaratri",
+   "wiki": "Natyanjali",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Munsiari",
+   "cat": "adventure",
+   "lat": 30.0674,
+   "lng": 80.2386,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "2,200 m Kumaon trekking base on the trail to Milam Glacier",
+   "wiki": "Munsiari",
+   "best": "Apr\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Madhavpur Ghed Fair",
+   "cat": "festivals",
+   "lat": 21.2993,
+   "lng": 70.0251,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Five-day seaside fair from Ram Navami celebrating Krishna's wedding to Rukmini",
+   "wiki": "Madhavpur_Ghed",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Samiti Lake",
+   "cat": "adventure",
+   "lat": 27.5616,
+   "lng": 88.1873,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "4,200 m glacial lake below Pandim on the Goecha La trek",
+   "wiki": "Samiti_Lake",
+   "best": "Mar\u2013May, Oct\u2013Nov"
   }
  ],
- "total": 1062
+ "total": 1090
 }

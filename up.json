@@ -431,6 +431,27 @@
    "stateCode": "UP",
    "desc": "Yamuna wetland on the Delhi\u2013Noida border with 300+ bird species and big winter flocks",
    "wiki": "Okhla_Sanctuary"
+  },
+  {
+   "name": "Ganga Aarti, Dashashwamedh Ghat",
+   "cat": "religious",
+   "lat": 25.3072,
+   "lng": 83.0103,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Fire-lit Ganga Aarti every evening, starting soon after sunset",
+   "wiki": "Dashashwamedh_Ghat",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Saharanpur Wood Carving",
+   "cat": "arts",
+   "lat": 29.9639,
+   "lng": 77.5458,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "The 'Wood Carving City', known for hand-carved wooden artefacts",
+   "wiki": "Saharanpur"
   }
  ]
 }

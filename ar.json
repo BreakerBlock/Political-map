@@ -233,6 +233,17 @@
    "stateCode": "AR",
    "desc": "13th\u201314th-century stone temple ruins of the Chutia kings, near Likabali",
    "wiki": "Malinithan"
+  },
+  {
+   "name": "Sangetsar Tso",
+   "cat": "scenic",
+   "lat": 27.72,
+   "lng": 91.82,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "3,708 m lake 35 km north of Tawang, on the road to Bum La",
+   "wiki": "Sangetsar_Tso",
+   "best": "Apr\u2013Oct"
   }
  ]
 }

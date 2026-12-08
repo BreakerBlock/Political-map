@@ -183,6 +183,17 @@
    "stateCode": "AN",
    "desc": "India\u2019s southernmost point, on Great Nicobar, with a lighthouse commissioned in 1972",
    "wiki": "Indira_Point"
+  },
+  {
+   "name": "Chatham Saw Mill",
+   "cat": "history",
+   "lat": 11.688,
+   "lng": 92.724,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Saw mill set up by the British in 1883 on Chatham Island, Port Blair",
+   "wiki": "Chatham_Saw_Mill",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

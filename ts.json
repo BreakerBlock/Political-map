@@ -276,6 +276,16 @@
    "stateCode": "TS",
    "desc": "Qutb Shahi-era bazaar beside the Charminar, famous for glittering lac bangles",
    "wiki": "Laad_Bazaar"
+  },
+  {
+   "name": "Gadwal Saris",
+   "cat": "arts",
+   "lat": 16.23,
+   "lng": 77.8,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "GI-tagged cotton saris with silk borders and zari pallus",
+   "wiki": "Gadwal_sari"
   }
  ]
 }

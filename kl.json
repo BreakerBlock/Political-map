@@ -550,6 +550,38 @@
    "stateCode": "KL",
    "desc": "Portuguese-built palace of c. 1545 with Hindu temple-art murals",
    "wiki": "Mattancherry_Palace"
+  },
+  {
+   "name": "Arattupuzha Pooram",
+   "cat": "festivals",
+   "lat": 10.4184,
+   "lng": 76.23,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kerala's oldest pooram, the 'Devamela', with 200+ temple percussionists",
+   "wiki": "Arattupuzha_Pooram",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Balaramapuram Handlooms",
+   "cat": "arts",
+   "lat": 8.383,
+   "lng": 77.083,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kasavu-bordered mundu and saris woven since Balarama Varma's reign",
+   "wiki": "Balaramapuram_Handlooms"
+  },
+  {
+   "name": "Ponmudi",
+   "cat": "scenic",
+   "lat": 8.7603,
+   "lng": 77.1167,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "1,100 m hill station in the hills of Thiruvananthapuram district",
+   "wiki": "Ponmudi",
+   "best": "Sep\u2013Mar"
   }
  ]
 }

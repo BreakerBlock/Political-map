@@ -248,6 +248,17 @@
    "desc": "Rhododendron forests of the Singalila Range, reached by a 4 km trail from Hilley",
    "wiki": "Varsey_Rhododendron_Sanctuary",
    "best": "Mar\u2013May"
+  },
+  {
+   "name": "Samiti Lake",
+   "cat": "adventure",
+   "lat": 27.5616,
+   "lng": 88.1873,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "4,200 m glacial lake below Pandim on the Goecha La trek",
+   "wiki": "Samiti_Lake",
+   "best": "Mar\u2013May, Oct\u2013Nov"
   }
  ]
 }

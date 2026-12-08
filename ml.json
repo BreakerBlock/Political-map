@@ -215,6 +215,28 @@
    "stateCode": "ML",
    "desc": "Horseshoe-shaped lake of 1894 with gardens, a wooden bridge and boating",
    "wiki": "Ward's_Lake_(Shillong)"
+  },
+  {
+   "name": "Nartiang Durga Temple",
+   "cat": "religious",
+   "lat": 25.567,
+   "lng": 92.209,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Shakti Peetha at the old summer capital of the Jaintia kings",
+   "wiki": "Nartiang_Durga_Temple",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Siju Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.3378,
+   "lng": 90.6864,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Meghalaya's oldest sanctuary (1979), in the Garo Hills near Siju Cave",
+   "wiki": "Siju_Wildlife_Sanctuary",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

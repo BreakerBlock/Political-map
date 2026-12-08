@@ -183,6 +183,28 @@
    "stateCode": "TR",
    "desc": "6th\u20139th century Buddhist stupa, prayer hall and monastery in brick",
    "wiki": "Boxanagar_Ruins"
+  },
+  {
+   "name": "Clouded Leopard National Park",
+   "cat": "fauna",
+   "lat": 23.6682,
+   "lng": 91.3225,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Small park (2007) inside Sepahijala, 28 km from Agartala",
+   "wiki": "Clouded_Leopard_National_Park",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jagannath Temple, Agartala",
+   "cat": "religious",
+   "lat": 23.8363,
+   "lng": 91.2799,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "19th-century temple with an orange Tripura-style spire, by Ujjayanta Palace",
+   "wiki": "Agartala_Jagannath_Mandir",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

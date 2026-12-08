@@ -484,6 +484,28 @@
    "stateCode": "UK",
    "desc": "A ~600 m river cave near Dehradun that you wade through",
    "wiki": "Robber%27s_Cave,_India"
+  },
+  {
+   "name": "Har Ki Pauri",
+   "cat": "religious",
+   "lat": 29.9567,
+   "lng": 78.1708,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Haridwar's sacred ghat, lit by the Ganga Aarti at every sunset",
+   "wiki": "Har_Ki_Pauri",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Munsiari",
+   "cat": "adventure",
+   "lat": 30.0674,
+   "lng": 80.2386,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "2,200 m Kumaon trekking base on the trail to Milam Glacier",
+   "wiki": "Munsiari",
+   "best": "Apr\u2013Jun, Sep\u2013Nov"
   }
  ]
 }

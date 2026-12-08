@@ -546,6 +546,17 @@
    "stateCode": "HP",
    "desc": "2,708 m hill station near Hatu Peak that turns into a ski resort in winter",
    "wiki": "Narkanda"
+  },
+  {
+   "name": "Chanshal Pass",
+   "cat": "adventure",
+   "lat": 31.1971,
+   "lng": 77.9887,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "3,749 m pass linking Rohru with remote Dodra Kwar",
+   "wiki": "Chanshal_Pass",
+   "best": "Jun\u2013Oct"
   }
  ]
 }

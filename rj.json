@@ -560,6 +560,16 @@
    "desc": "70-acre crafts village in the Aravallis; Shilpgram Festival 21\u201331 Dec",
    "wiki": "Shilpgram,_Udaipur",
    "best": "Dec"
+  },
+  {
+   "name": "Thewa Jewellery, Pratapgarh",
+   "cat": "arts",
+   "lat": 24.03,
+   "lng": 74.78,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Intricate sheet gold fused onto molten glass, a Pratapgarh speciality",
+   "wiki": "Thewa"
   }
  ]
 }

@@ -390,6 +390,14 @@
     {
      "key": "MH|Naneghat Trek",
      "line": "Climb the 2,000-year-old trade pass with Satavahana inscriptions carved in its cave."
+    },
+    {
+     "key": "SK|Samiti Lake",
+     "line": "Camp by a 4,200 m glacial lake on the way to Goecha La."
+    },
+    {
+     "key": "UK|Munsiari",
+     "line": "Set out from Munsiari for the long trail up to Milam Glacier."
     }
    ]
   },
@@ -653,6 +661,21 @@
      "key": "TN|Mamallapuram Dance Festival",
      "line": "Watch classical dance at night with the Shore Temple as the backdrop.",
      "season": "Dec\u2013Jan"
+    },
+    {
+     "key": "KL|Arattupuzha Pooram",
+     "line": "Hear 200+ drummers at Kerala's oldest pooram, the 'Devamela'.",
+     "season": "Mar\u2013Apr"
+    },
+    {
+     "key": "TN|Natyanjali, Chidambaram",
+     "line": "See classical dancers perform for Nataraja through Maha Shivaratri night.",
+     "season": "Feb\u2013Mar"
+    },
+    {
+     "key": "GJ|Madhavpur Ghed Fair",
+     "line": "Join the seaside fair that re-enacts Krishna's wedding to Rukmini.",
+     "season": "Mar\u2013Apr"
     }
    ]
   },
@@ -933,6 +956,15 @@
     {
      "key": "AS|Hayagriva Madhava Temple, Hajo",
      "line": "A hilltop Vishnu shrine of 1583 that Buddhists revere too."
+    },
+    {
+     "key": "UP|Ganga Aarti, Dashashwamedh Ghat",
+     "line": "Watch priests swing blazing lamps to the Ganga as the sun goes down.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "UK|Har Ki Pauri",
+     "line": "Join the sunset Ganga Aarti on Haridwar's most sacred ghat."
     }
    ]
   },
@@ -1192,6 +1224,11 @@
     {
      "key": "AN|Indira Point",
      "line": "Stand at India\u2019s southernmost tip, on Great Nicobar."
+    },
+    {
+     "key": "AR|Sangetsar Tso",
+     "line": "Drive the Bum La road to a high-altitude lake at 3,708 m.",
+     "season": "Apr\u2013Oct"
     }
    ]
   },
@@ -1392,6 +1429,14 @@
      "key": "WB|Nahoum & Sons, New Market",
      "line": "Queue for plum cake at Kolkata\u2019s 1902 Jewish bakery at Christmas.",
      "season": "Dec"
+    },
+    {
+     "key": "DL|Khari Baoli Spice Market",
+     "line": "Wander sacks of chillies, cardamom and dried fruit in Asia's largest spice market."
+    },
+    {
+     "key": "WB|Tangra Chinatown",
+     "line": "Eat Indian-Chinese food in Kolkata's Hakka Chinese tannery quarter."
     }
    ]
   },
@@ -1575,6 +1620,14 @@
     {
      "key": "GJ|Baroda Museum & Picture Gallery",
      "line": "See the Akota Bronzes and an Egyptian mummy in a Gaekwad treasure-house."
+    },
+    {
+     "key": "RJ|Thewa Jewellery, Pratapgarh",
+     "line": "See sheet gold worked into scenes and fused onto glowing glass."
+    },
+    {
+     "key": "TN|Bhavani Jamakkalam",
+     "line": "Watch jamakkalam carpets come off the looms of the 'Carpet City'."
     }
    ]
   },

@@ -656,6 +656,28 @@
    "stateCode": "MH",
    "desc": "Lacquered woodcraft made here since the late 17th century, alongside hand-painted Ganjifa cards",
    "wiki": "Sawantwadi"
+  },
+  {
+   "name": "Crawford Market",
+   "cat": "cuisine",
+   "lat": 18.9474,
+   "lng": 72.8347,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "1869 market hall of fruit, spices and dry goods \u2014 India's first building lit by electricity",
+   "wiki": "Crawford_Market",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Amboli Ghat",
+   "cat": "scenic",
+   "lat": 15.9556,
+   "lng": 73.9925,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Rain-drenched Sahyadri pass on the Kolhapur\u2013Sawantwadi road",
+   "wiki": "Amboli_Ghat",
+   "best": "Jun\u2013Sep"
   }
  ]
 }
