@@ -100,7 +100,7 @@ header h1 span{color:var(--accent)}
 .state-filter select:focus{border-color:var(--accent)}
 
 /* ── Search ── */
-.search-wrap{padding:8px 14px;border-bottom:1px solid var(--border-light);position:relative}
+.search-wrap{padding:8px 14px;border-bottom:1px solid var(--border-light);position:relative;z-index:30}
 .search-wrap input{width:100%;padding:8px 12px 8px 34px;border-radius:8px;border:1px solid var(--border);background:var(--parchment);color:var(--ink);font-family:inherit;font-size:0.8rem;outline:none}
 .search-wrap input::placeholder{color:var(--ink-light)}
 .search-wrap input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(181,69,42,0.08)}
@@ -691,6 +691,51 @@ button.pg-row{width:100%;border:0;font:inherit;text-align:left;cursor:pointer;ma
 @media(prefers-reduced-motion:reduce){.st-bg img.ok{animation:none}.st-card>*{transition:opacity .2s}.btn-hl::after{animation:none}.sp-hero img{transition:opacity .3s}.sp-pulse i{animation:none}}
 button,a,.place-card,.cat-btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 
+
+/* ── Near a city: suggestions under the search box, radius bar, distance on cards ── */
+.city-sugg{position:absolute;left:14px;right:14px;top:calc(100% - 4px);z-index:1500;list-style:none;margin:0;padding:6px;background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:0 14px 34px rgba(44,24,16,0.22);max-height:min(360px,60vh);overflow-y:auto;overscroll-behavior:contain;animation:fadeDown .16s ease both}
+.city-sugg[hidden]{display:none}
+.city-sugg .cs-h{font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-light);padding:6px 8px 4px}
+.city-sugg li[role=option]{display:flex;align-items:center;gap:10px;padding:8px;border-radius:9px;cursor:pointer}
+.city-sugg li[role=option].on,.city-sugg li[role=option]:hover{background:var(--parchment)}
+.cs-ic{width:30px;height:30px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--accent) 12%,#fff);color:var(--accent)}
+.cs-ic svg{width:15px;height:15px}
+.cs-ic.me{background:#E6F0EC;color:#1F6E55}
+.cs-t{min-width:0;flex:1;display:flex;flex-direction:column;line-height:1.25}
+.cs-t b{font-size:.84rem;color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-t b mark{background:none;color:var(--accent)}
+.cs-t small{font-size:.68rem;color:var(--ink-dim)}
+.cs-n{font-size:.66rem;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,#fff);border-radius:10px;padding:2px 8px;white-space:nowrap}
+.near-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 14px;border-bottom:1px solid var(--border-light);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 8%,var(--surface)),var(--surface));animation:fadeDown .22s ease both}
+.near-bar[hidden]{display:none}
+.nb-t{display:flex;align-items:center;gap:7px;min-width:0;flex:1 1 140px;font-size:.8rem;color:var(--ink)}
+.nb-t svg{width:15px;height:15px;color:var(--accent);flex-shrink:0}
+.nb-t span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nb-t small{display:block;font-size:.66rem;color:var(--ink-dim)}
+.nb-r{display:flex;background:var(--parchment);border:1px solid var(--border);border-radius:16px;padding:2px}
+.nb-r button{border:none;background:none;font-family:inherit;font-size:.7rem;font-weight:600;color:var(--ink-dim);padding:4px 8px;border-radius:13px;cursor:pointer}
+.nb-r button.on{background:var(--accent);color:#fff}
+.nb-x{border:none;background:none;color:var(--ink-dim);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:15px;line-height:1}
+.nb-x:hover{background:var(--parchment);color:var(--accent)}
+.pc-near{display:flex;align-items:center;gap:4px;margin-top:3px;font-size:.68rem;font-weight:600;color:var(--accent)}
+.pc-near svg{width:11px;height:11px}
+.pop-acts{display:flex;gap:6px;margin-top:10px}
+.pop-acts .pop-trip{margin-top:0;flex:1}
+.pop-near{display:inline-flex;align-items:center;gap:5px;padding:9px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--surface);color:var(--ink);font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.pop-near:hover{border-color:var(--accent);color:var(--accent)}
+.pop-near svg{width:13px;height:13px}
+.near-c{border-radius:50%}
+.near-dot{width:18px;height:18px;border-radius:50%;background:#FFF6E6;border:4px solid var(--accent);box-shadow:0 0 0 4px rgba(255,246,230,.55),0 2px 8px rgba(0,0,0,.45)}
+.near-dot.me{border-color:#1F8A65;background:#fff}
+.near-tip{background:rgba(28,16,10,.82)!important;color:#FFF3DC!important;border:none!important;border-radius:12px!important;font-weight:600;font-size:12px;padding:3px 10px!important;box-shadow:0 2px 8px rgba(0,0,0,.35)!important}
+.near-tip::before{display:none}
+@media(max-width:760px){
+  body.cs-open header{z-index:1250}
+  header .city-sugg{position:fixed;left:8px;right:8px;top:auto;max-height:55vh}
+  .near-bar{padding:7px 12px;gap:6px}
+  .nb-t{flex-basis:100%}
+  .nb-r{margin-right:auto}
+}
 @media(max-width:760px){
   body{height:100dvh}
   .main-wrap{flex-direction:column}
@@ -1067,8 +1112,10 @@ body.dz-open .leaflet-control-container{visibility:hidden}
     </div>
     <div class="search-wrap" id="searchWrap">
       <svg class="s-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>
-      <input type="text" id="searchInput" placeholder="Search places, states…" oninput="render()">
+      <input type="text" id="searchInput" placeholder="Search places, states, cities…" oninput="render();citySuggest()" onfocus="citySuggest()" onkeydown="cityKey(event)" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="citySugg">
+      <ul class="city-sugg" id="citySugg" role="listbox" aria-label="Cities" hidden></ul>
     </div>
+    <div class="near-bar" id="nearBar" hidden></div>
     <div class="place-count" id="placeCount" onclick="togglePlaceList()">
       <div class="view-tabs" role="tablist" aria-label="Sidebar view">
         <button class="vt on" id="tabPlaces" role="tab" aria-selected="true" onclick="event.stopPropagation();showView('places')" title="Places matching your filters">Places <b id="placeCountN">0</b></button>
@@ -1155,6 +1202,7 @@ let allPlaces=[];        // currently loaded (highlights + expanded states)
 let loadedStates={};     // {SC: [places]}
 let highlightPlaces=[];
 let selectedState='';
+let near=null,nearR=100;   // "Near a city" mode: {name,lat,lng,state?,me?} and radius in km
 let totalPlaces=0;
 const imgCache={};
 
@@ -1370,6 +1418,7 @@ function populateStateSelect(){
 
 async function onStateSelect(sc){
   if(typeof fly!=='undefined'&&fly)endFlyover({stay:true});
+  if(near&&sc)clearNear(true);
   selectedState=sc;syncStateStoryBtn();
   if(sc){
     await loadStateData(sc);
@@ -1414,7 +1463,7 @@ function popupHTML(p,img,done){
     +(p.wiki?`<a href="https://en.wikipedia.org/wiki/${wikiEnc(p.wiki)}" target="_blank" rel="noopener">${LINK_ICONS.wiki}Wikipedia</a>`:'')
     +`<a href="${editMailto(p)}" title="Email a correction to BharatYatra">${LINK_ICONS.edit}Suggest edit</a></div>`;
   const best=p.best?`<div class="pop-best" title="Best time to visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Best time <b>${esc(p.best)}</b></div>`:'';
-  return `${hero}<div class="pop-body"><div class="pop-desc">${esc(p.desc)}</div>${best}${gettingThereHTML(p)}${links}${tripBtnHTML(p)}</div>`;
+  return `${hero}<div class="pop-body"><div class="pop-desc">${esc(p.desc)}</div>${best}${gettingThereHTML(p)}${links}<div class="pop-acts">${tripBtnHTML(p)}<button class="pop-near" data-near="${encodeURIComponent(placeKey(p))}" title="Show places near ${esc(p.name)}">${NEAR_SVG}Nearby</button></div></div>`;
 }
 /* ── Wikipedia photos ──
    Why images used to fail on desktop: the code rewrote every thumbnail URL to an arbitrary width
@@ -1506,9 +1555,12 @@ function render(){
   const listEl=document.getElementById('placeList');listEl.innerHTML='';
   const q=(document.getElementById('searchInput').value||'').toLowerCase();
 
-  let pool=selectedState?allPlaces.filter(p=>p.stateCode===selectedState):allPlaces;
+  let pool=near?allPlaces:selectedState?allPlaces.filter(p=>p.stateCode===selectedState):allPlaces;
+  const nd=new Map();
+  if(near)pool=pool.filter(p=>{const d=km(near,p);if(d>nearR)return false;nd.set(p,d);return true});
   const visible=pool.filter(p=>activeCats.has(p.cat)&&(!q||p.name.toLowerCase().includes(q)||p.state.toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)));
-  visible.sort((a,b)=>{const d=Object.keys(CATS).indexOf(a.cat)-Object.keys(CATS).indexOf(b.cat);return d||a.name.localeCompare(b.name)});
+  if(near)visible.sort((a,b)=>nd.get(a)-nd.get(b));
+  else visible.sort((a,b)=>{const d=Object.keys(CATS).indexOf(a.cat)-Object.keys(CATS).indexOf(b.cat);return d||a.name.localeCompare(b.name)});
 
   const markers=[];
   visible.forEach(p=>{
@@ -1528,7 +1580,7 @@ function render(){
     const card=document.createElement('div');
     card.className='place-card';card.style.setProperty('--c',c.color);card.style.animationDelay=Math.min(listEl.childElementCount,12)*18+'ms';
     const k=placeKey(p);card.dataset.key=k;
-    card.innerHTML=`<div class="pc-swatch" style="background:${c.color}">${ICONS[p.cat]||ICONS.scenic}</div><div class="pc-text"><h3>${esc(p.name)}</h3><div class="pc-meta"><span class="pc-cat">${c.label}</span><i></i><span>${esc(p.state)}</span>${p.best?`<i></i><span class="pc-best" title="Best time to visit">${esc(p.best)}</span>`:''}</div><p>${esc(p.desc)}</p>${cardHubsHTML(p)}</div><button class="pc-add" aria-label="Add to trip"></button>`;
+    card.innerHTML=`<div class="pc-swatch" style="background:${c.color}">${ICONS[p.cat]||ICONS.scenic}</div><div class="pc-text"><h3>${esc(p.name)}</h3><div class="pc-meta"><span class="pc-cat">${c.label}</span><i></i><span>${esc(p.state)}</span>${p.best?`<i></i><span class="pc-best" title="Best time to visit">${esc(p.best)}</span>`:''}</div>${near?`<div class="pc-near" title="Straight-line distance from ${esc(near.name)}">${PIN_SVG}${nd.get(p)<1?'Under 1 km':'~'+fmtKm(nd.get(p))} from ${esc(near.me?'you':near.name)}</div>`:''}<p>${esc(p.desc)}</p>${cardHubsHTML(p)}</div><button class="pc-add" aria-label="Add to trip"></button>`;
     card.onclick=()=>focusPlace(p);
     card.querySelector('.pc-add').onclick=e=>{e.stopPropagation();toggleTrip(k)};
     listEl.appendChild(card);
@@ -1540,6 +1592,7 @@ function render(){
   if(reopen&&markerByKey[reopen])showMarker(markerByKey[reopen]);
 
   document.getElementById('placeCountN').textContent=visible.length;
+  if(near)syncNearBar(visible.length);
   document.getElementById('totalBadge').textContent=totalPlaces&&visible.length<totalPlaces?`of ${totalPlaces}`:'';
   renderCatBtns();
 }
@@ -1621,10 +1674,157 @@ function placeSearch(){
   const w=document.getElementById('searchWrap'),hdr=document.querySelector('header'),inHdr=w.parentElement===hdr;
   if(isMobile()&&!inHdr)hdr.insertBefore(w,hdr.querySelector('.btn-hl'));
   else if(!isMobile()&&inHdr)document.querySelector('.sidebar').insertBefore(w,document.getElementById('placeCount'));
-  document.getElementById('searchInput').placeholder=isMobile()?'Search…':'Search places, states…';
+  document.getElementById('searchInput').placeholder=isMobile()?'Search…':'Search places, states, cities…';
 }
 placeSearch();
 window.addEventListener('resize',()=>setTimeout(()=>{placeSearch();map.invalidateSize();if(!isMobile())closeCatPanel()},100));
+
+/* ══════ NEAR A CITY ══════
+   Type a city in the search box (or tap "Places near me", or "Nearby" in a popup) to list
+   every place within 25–200 km, nearest first, with a radius ring on the map.
+   City points: the curated label cities, then each railhead's city (station position), then
+   each airport's city — all real, verified coordinates already used on the map.
+   Distances are straight-line, shown as "~". */
+const NEAR_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/></svg>';
+const NEAR_RADII=[25,50,100,200];
+try{const r=+localStorage.getItem('by_nearR');if(NEAR_RADII.includes(r))nearR=r}catch(e){}
+const CITY_ALIAS={bangalore:'Bengaluru',bombay:'Mumbai',calcutta:'Kolkata',madras:'Chennai',mysore:'Mysuru',mangalore:'Mangaluru',trivandrum:'Thiruvananthapuram',cochin:'Kochi',ernakulam:'Kochi',pondicherry:'Puducherry',pondy:'Puducherry',allahabad:'Prayagraj',benares:'Varanasi',banaras:'Varanasi',kashi:'Varanasi',poona:'Pune',baroda:'Vadodara',simla:'Shimla',vizag:'Visakhapatnam',goa:'Panaji',panjim:'Panaji',delhi:'New Delhi',gurgaon:'Gurugram',calicut:'Kozhikode',trichy:'Tiruchirappalli',tuticorin:'Thoothukudi',ooty:'Udhagamandalam',belgaum:'Belagavi',hubli:'Hubballi',gauhati:'Guwahati',cawnpore:'Kanpur'};
+const normC=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+let cityGazMemo=null,cityGazN=-1;
+function cityGaz(){
+  const n=stations.length+airports.length+allPlaces.length;
+  if(cityGazMemo&&cityGazN===n)return cityGazMemo;
+  const m=new Map();
+  const add=(name,lat,lng)=>{name=String(name||'').trim();const k=normC(name);if(!k||m.has(k)||!isFinite(lat)||!isFinite(lng))return;m.set(k,{name,lat,lng,k})};
+  [...CITIES_T1,...CITIES_T2].forEach(c=>add(c[0],c[1],c[2]));
+  stations.filter(s=>s.major).forEach(s=>add(s.city,s.lat,s.lng));
+  stations.forEach(s=>add(s.city,s.lat,s.lng));
+  airports.forEach(a=>add(a.city,a.lat,a.lng));
+  const list=[...m.values()];
+  // the state is the one most places within 40 km belong to (or none, if no place is that close)
+  for(const c of list){
+    const tally={};let any=0;
+    for(const p of allPlaces){if(Math.abs(p.lat-c.lat)>0.5||Math.abs(p.lng-c.lng)>0.6)continue;if(km(c,p)<=40){tally[p.state]=(tally[p.state]||0)+1;any++}}
+    c.state=any?Object.entries(tally).sort((a,b)=>b[1]-a[1])[0][0]:'';
+  }
+  cityGazN=n;return cityGazMemo=list;
+}
+const countNear=(c,r)=>{let n=0;for(const p of allPlaces)if(activeCats.has(p.cat)&&Math.abs(p.lat-c.lat)<r/100&&km(c,p)<=r)n++;return n};
+let csItems=[],csOn=-1;
+function cityMatches(q){
+  const nq=normC(q);if(nq.length<2)return [];
+  const gaz=cityGaz(),alias=CITY_ALIAS[nq];
+  const scored=[];
+  for(const c of gaz){
+    let s=0;
+    if(c.k===nq)s=100;
+    else if(alias&&normC(alias)===c.k)s=95;
+    else if(c.k.startsWith(nq))s=80;
+    else if(c.k.split(' ').some(w=>w.startsWith(nq)))s=60;
+    else if(nq.length>=3&&c.k.includes(nq))s=40;
+    else if(Object.entries(CITY_ALIAS).some(([a,v])=>a.startsWith(nq)&&normC(v)===c.k))s=70;
+    if(s)scored.push([s,c]);
+  }
+  scored.forEach(x=>x.push(countNear(x[1],nearR)));
+  scored.sort((a,b)=>b[0]-a[0]||b[2]-a[2]||a[1].name.localeCompare(b[1].name));
+  return scored.slice(0,6).map(x=>({c:x[1],n:x[2]}));
+}
+function hiName(name,q){const i=normC(name).indexOf(normC(q));return i<0||name.length!==normC(name).length?esc(name):esc(name.slice(0,i))+'<mark>'+esc(name.slice(i,i+q.trim().length))+'</mark>'+esc(name.slice(i+q.trim().length))}
+function citySuggest(){
+  const inp=document.getElementById('searchInput'),ul=document.getElementById('citySugg');
+  if(document.activeElement!==inp){closeCitySugg();return}
+  const q=inp.value;
+  const ms=cityMatches(q);
+  csItems=[];let h='';
+  if(ms.length){
+    h+=`<li class="cs-h" role="presentation">Explore near a city · ${nearR} km</li>`;
+    ms.forEach(({c,n})=>{csItems.push({city:c});h+=`<li role="option" id="cs${csItems.length-1}" data-i="${csItems.length-1}"><span class="cs-ic">${PIN_SVG}</span><span class="cs-t"><b>${hiName(c.name,q)}</b><small>${esc(c.state||'India')}</small></span><span class="cs-n">${n} place${n===1?'':'s'}</span></li>`});
+  }
+  if(!normC(q)&&'geolocation' in navigator){
+    csItems.push({me:true});
+    h+=`<li class="cs-h" role="presentation">Explore nearby</li><li role="option" id="cs${csItems.length-1}" data-i="${csItems.length-1}"><span class="cs-ic me">${NEAR_SVG}</span><span class="cs-t"><b>Places near me</b><small>Uses your location, once</small></span></li>`;
+  }
+  if(!csItems.length){closeCitySugg();return}
+  ul.innerHTML=h;csOn=-1;
+  if(ul.parentElement.parentElement.tagName==='HEADER'){ul.style.top=(inp.getBoundingClientRect().bottom+6)+'px'}else ul.style.top='';
+  ul.hidden=false;inp.setAttribute('aria-expanded','true');document.body.classList.add('cs-open');
+}
+function closeCitySugg(){const ul=document.getElementById('citySugg');if(!ul)return;ul.hidden=true;csOn=-1;document.body.classList.remove('cs-open');const inp=document.getElementById('searchInput');inp.setAttribute('aria-expanded','false');inp.removeAttribute('aria-activedescendant')}
+function cityKey(e){
+  const ul=document.getElementById('citySugg');
+  if(e.key==='Escape'){if(!ul.hidden){closeCitySugg();e.stopPropagation()}return}
+  if(ul.hidden||!csItems.length)return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();csOn=(csOn+(e.key==='ArrowDown'?1:-1)+csItems.length)%csItems.length;
+    ul.querySelectorAll('li[role=option]').forEach(li=>li.classList.toggle('on',+li.dataset.i===csOn));
+    const li=ul.querySelector('li.on');if(li){li.scrollIntoView({block:'nearest'});e.target.setAttribute('aria-activedescendant',li.id)}
+  }else if(e.key==='Enter'){
+    const it=csItems[csOn>=0?csOn:0];
+    // Enter picks a city only when one is highlighted or the text names it exactly
+    if(csOn>=0||(it.city&&(it.city.k===normC(e.target.value)||normC(CITY_ALIAS[normC(e.target.value)]||'')===it.city.k))){e.preventDefault();pickCityItem(it)}
+  }
+}
+function pickCityItem(it){
+  closeCitySugg();
+  const inp=document.getElementById('searchInput');
+  if(it.me){nearMe();return}
+  inp.value='';inp.blur();
+  setNear({name:it.city.name,lat:it.city.lat,lng:it.city.lng,state:it.city.state});
+}
+document.addEventListener('pointerdown',e=>{
+  const li=e.target.closest&&e.target.closest('#citySugg li[role=option]');
+  if(li){e.preventDefault();pickCityItem(csItems[+li.dataset.i]);return}
+  if(!e.target.closest||!e.target.closest('#searchWrap'))closeCitySugg();
+},true);
+function nearMe(){
+  const inp=document.getElementById('searchInput');inp.blur();
+  navigator.geolocation.getCurrentPosition(pos=>{
+    const lat=pos.coords.latitude,lng=pos.coords.longitude;
+    if(!L.latLngBounds(INDIA_BOUNDS).pad(0.05).contains([lat,lng])){alert('Your location looks to be outside India — try searching for a city instead.');return}
+    inp.value='';setNear({name:'Your location',lat,lng,me:true});
+  },()=>alert('Couldn’t get your location. You can search for a city instead.'),{enableHighAccuracy:false,timeout:12000,maximumAge:600000});
+}
+const nearLayer=L.layerGroup().addTo(map);
+function setNear(c,opts){
+  if(typeof fly!=='undefined'&&fly)endFlyover({stay:true});
+  near=c;
+  if(selectedState){selectedState='';document.getElementById('stateSelect').value='';syncStateStoryBtn()}
+  map.closePopup();
+  if(typeof showView==='function'&&document.body.classList.contains('trip-view'))showView('places');
+  drawNear(true);
+  render();
+  if(isMobile()){document.body.classList.add('list-open');setTimeout(()=>map.invalidateSize(),50)}
+  document.getElementById('placeList').scrollTop=0;
+}
+function drawNear(fit){
+  nearLayer.clearLayers();if(!near)return;
+  const ring=L.circle([near.lat,near.lng],{radius:nearR*1000,color:'#FFE3B0',weight:2,opacity:.9,dashArray:'6 6',fillColor:'#FFD58A',fillOpacity:.07,interactive:false,className:'near-c'}).addTo(nearLayer);
+  const dot=L.marker([near.lat,near.lng],{icon:L.divIcon({className:'',html:`<div class="near-dot${near.me?' me':''}"></div>`,iconSize:[18,18],iconAnchor:[9,9]}),interactive:false,keyboard:false,zIndexOffset:-500}).addTo(nearLayer);
+  // label cities already carry their name on the map; others get a small tag
+  if(near.me||![...CITIES_T1,...CITIES_T2].some(c=>c[0]===near.name))dot.bindTooltip(near.me?'You are here':esc(near.name),{permanent:true,direction:'top',offset:[0,-10],className:'near-tip'});
+  if(fit)setTimeout(()=>map.fitBounds(ring.getBounds(),{padding:isMobile()?[10,10]:[30,30],animate:true}),isMobile()?80:0);
+}
+function syncNearBar(n){
+  const b=document.getElementById('nearBar');
+  if(!near){b.hidden=true;b.innerHTML='';return}
+  b.hidden=false;
+  b.innerHTML=`<div class="nb-t">${NEAR_SVG}<span><b>${n}</b> place${n===1?'':'s'} near <b>${esc(near.name)}</b><small>Within ${nearR} km, nearest first${near.state&&!near.me?' · '+esc(near.state):''}</small></span></div>`
+   +`<div class="nb-r" role="group" aria-label="Distance">${NEAR_RADII.map(r=>`<button class="${r===nearR?'on':''}" aria-pressed="${r===nearR}" onclick="setNearR(${r})">${r} km</button>`).join('')}</div>`
+   +`<button class="nb-x" onclick="clearNear()" title="Show all of India" aria-label="Clear the nearby filter">✕</button>`;
+}
+function setNearR(r){nearR=r;try{localStorage.setItem('by_nearR',r)}catch(e){}drawNear(true);render()}
+function clearNear(keepView){
+  near=null;nearLayer.clearLayers();syncNearBar(0);
+  if(!keepView)showAllIndia(true);
+  render();
+}
+// "Nearby" in a place popup: places around that place
+document.getElementById('map').addEventListener('click',e=>{
+  const b=e.target.closest('.pop-near');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  const k=decodeURIComponent(b.dataset.near),p=allPlaces.find(x=>placeKey(x)===k);
+  if(p)setNear({name:p.name,lat:p.lat,lng:p.lng,state:p.state});
+},true);
 
 function suggestPlace(){
   const cats=Object.keys(CATS).join(' / ');
