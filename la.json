@@ -309,6 +309,17 @@
    "stateCode": "LA",
    "desc": "5,360 m pass on the road from Leh to Pangong Tso",
    "wiki": "Chang_La"
+  },
+  {
+   "name": "Phyang Tsedup, Phyang Monastery",
+   "cat": "festivals",
+   "lat": 34.1864,
+   "lng": 77.4894,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Gang-Sngon Tsedup festival at a monastery founded in 1515",
+   "wiki": "Phyang_Monastery",
+   "best": "Tibetan month 1, days 17\u201319"
   }
  ]
 }

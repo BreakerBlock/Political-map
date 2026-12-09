@@ -203,6 +203,17 @@
    "stateCode": "NL",
    "desc": "Phek-district village known for the Chizami weave of Naga textiles",
    "wiki": "Chizami"
+  },
+  {
+   "name": "Fakim Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.8255,
+   "lng": 94.9544,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Kiphire sanctuary (1983) with hoolock gibbons, hornbills and Blyth's tragopan",
+   "wiki": "Fakim_Wildlife_Sanctuary",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

@@ -270,6 +270,50 @@
    "desc": "3,500 m Pir Panjal lake, a 36 km hike from Aharbal; frozen Nov\u2013Jul",
    "wiki": "Kausar_Nag",
    "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Vishansar Lake Trek",
+   "cat": "adventure",
+   "lat": 34.3881,
+   "lng": 75.1188,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Alpine lake at 3,710 m near Sonamarg, frozen from December to April",
+   "wiki": "Vishansar_Lake",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Harmukh",
+   "cat": "adventure",
+   "lat": 34.4039,
+   "lng": 74.9019,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "5,300 m peak first climbed in 1899, with Gangabal Lake at its foot",
+   "wiki": "Harmukh",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "SPS Museum, Srinagar",
+   "cat": "arts",
+   "lat": 34.0668,
+   "lng": 74.8131,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Opened 1898; over 80,000 objects, begun from Maharaja Pratap Singh's treasury",
+   "wiki": "SPS_Museum",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Dogra Art Museum, Jammu",
+   "cat": "arts",
+   "lat": 32.73,
+   "lng": 74.87,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Opened 1954; famed for Basohli Pahari miniatures among 7,216 objects",
+   "wiki": "Dogra_Art_Museum,_Jammu",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

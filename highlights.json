@@ -6057,7 +6057,183 @@
    "desc": "4,200 m glacial lake below Pandim on the Goecha La trek",
    "wiki": "Samiti_Lake",
    "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "Makaibari Tea Estate, Kurseong",
+   "cat": "cuisine",
+   "lat": 26.8555,
+   "lng": 88.2677,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Darjeeling tea garden founded in 1859; first certified organic estate (1988)",
+   "wiki": "Makaibari_Tea_Estate",
+   "best": "Mar\u2013May"
+  },
+  {
+   "name": "Glenburn Tea Estate, Darjeeling",
+   "cat": "cuisine",
+   "lat": 27.0835,
+   "lng": 88.3362,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1859 tea estate above the Rangeet river, with heritage bungalow stays",
+   "wiki": "Glenburn_Tea_Estate",
+   "best": "Mar\u2013May"
+  },
+  {
+   "name": "Sassoon Docks Fish Market, Mumbai",
+   "cat": "cuisine",
+   "lat": 18.9116,
+   "lng": 72.8261,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Bombay's first wet dock (1875), now one of the city's largest fish markets",
+   "wiki": "Sassoon_Docks",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Trisul",
+   "cat": "adventure",
+   "lat": 30.3128,
+   "lng": 79.7772,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "7,120 m peak first climbed by Tom Longstaff's party on 12 June 1907",
+   "wiki": "Trisul",
+   "best": "May\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Harmukh",
+   "cat": "adventure",
+   "lat": 34.4039,
+   "lng": 74.9019,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "5,300 m peak first climbed in 1899, with Gangabal Lake at its foot",
+   "wiki": "Harmukh",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Vishansar Lake Trek",
+   "cat": "adventure",
+   "lat": 34.3881,
+   "lng": 75.1188,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Alpine lake at 3,710 m near Sonamarg, frozen from December to April",
+   "wiki": "Vishansar_Lake",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Mount Iso (Temp\u00fc) Trek",
+   "cat": "adventure",
+   "lat": 25.5307,
+   "lng": 94.0849,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's highest peak (2,994 m), climbed from Viswema via Dz\u00fckou Valley",
+   "wiki": "Mount_Temp\u00fc",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Phyang Tsedup, Phyang Monastery",
+   "cat": "festivals",
+   "lat": 34.1864,
+   "lng": 77.4894,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Gang-Sngon Tsedup festival at a monastery founded in 1515",
+   "wiki": "Phyang_Monastery",
+   "best": "Tibetan month 1, days 17\u201319"
+  },
+  {
+   "name": "Khandoba Yatra, Jejuri",
+   "cat": "festivals",
+   "lat": 18.2722,
+   "lng": 74.1603,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hilltop Khandoba temple; festivals at Champa Shashthi and the Chaitra full moon",
+   "wiki": "Khandoba_Temple,_Jejuri",
+   "best": "Chaitra full moon"
+  },
+  {
+   "name": "SPS Museum, Srinagar",
+   "cat": "arts",
+   "lat": 34.0668,
+   "lng": 74.8131,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Opened 1898; over 80,000 objects, begun from Maharaja Pratap Singh's treasury",
+   "wiki": "SPS_Museum",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Minicoy Lighthouse",
+   "cat": "history",
+   "lat": 8.2693,
+   "lng": 73.026,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "49.5 m lighthouse lit in 1885 on Lakshadweep's southernmost island",
+   "wiki": "Minicoy_Island_Lighthouse",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Ujra Mosque, Kavaratti",
+   "cat": "religious",
+   "lat": 10.5739,
+   "lng": 72.6393,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "17th-century mosque whose ceiling is said to be carved from one piece of driftwood",
+   "wiki": "Mohidden_Mosque,_Lakshadweep",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Fakim Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.8255,
+   "lng": 94.9544,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Kiphire sanctuary (1983) with hoolock gibbons, hornbills and Blyth's tragopan",
+   "wiki": "Fakim_Wildlife_Sanctuary",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Lunglei",
+   "cat": "scenic",
+   "lat": 22.88,
+   "lng": 92.73,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Ridge-top town ringed by hills; its name means \"Bridge of Stone\"",
+   "wiki": "Lunglei",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Betlingchhip Peak",
+   "cat": "adventure",
+   "lat": 23.8098,
+   "lng": 92.261,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Tripura's highest point (930 m), crowning the Jampui Hills",
+   "wiki": "Betlingchhip",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kandoori Festival, Nagore Dargah",
+   "cat": "festivals",
+   "lat": 10.818,
+   "lng": 79.858,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "14-day urs of saint Shahul Hamid at the dargah's ~40 m minarets",
+   "wiki": "Nagore_Dargah",
+   "best": "Jumada II (Islamic calendar)"
   }
  ],
- "total": 1090
+ "total": 1121
 }

@@ -224,6 +224,28 @@
    "stateCode": "CG",
    "desc": "Set up in 1983 to save the endangered wild water buffalo; part of the Udanti\u2013Sitanadi Tiger Reserve",
    "wiki": "Udanti_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Mahant Ghasidas Museum, Raipur",
+   "cat": "arts",
+   "lat": 21.243,
+   "lng": 81.645,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Museum founded 1875; its 1953 building opened by President Rajendra Prasad",
+   "wiki": "Mahant_Ghasidas_Memorial_Museum,_Raipur",
+   "best": "All year"
+  },
+  {
+   "name": "Indira Kala Sangeet Vishwavidyalaya, Khairagarh",
+   "cat": "arts",
+   "lat": 21.4207,
+   "lng": 80.9786,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Asia's first music university (1956), in Khairagarh's former royal palace",
+   "wiki": "Indira_Kala_Sangeet_Vishwavidyalaya",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

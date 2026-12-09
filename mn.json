@@ -214,6 +214,17 @@
    "stateCode": "MN",
    "desc": "Limestone cave near Ukhrul where Stone Age habitation was found",
    "wiki": "Khangkhui"
+  },
+  {
+   "name": "Mount Iso (Temp\u00fc) Trek",
+   "cat": "adventure",
+   "lat": 25.5307,
+   "lng": 94.0849,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's highest peak (2,994 m), climbed from Viswema via Dz\u00fckou Valley",
+   "wiki": "Mount_Temp\u00fc",
+   "best": "Oct\u2013May"
   }
  ]
 }

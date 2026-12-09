@@ -398,6 +398,18 @@
     {
      "key": "UK|Munsiari",
      "line": "Set out from Munsiari for the long trail up to Milam Glacier."
+    },
+    {
+     "key": "JK|Vishansar Lake Trek",
+     "line": "Camp beside a 3,710 m alpine lake on the trail from Sonamarg."
+    },
+    {
+     "key": "MN|Mount Iso (Temp\u00fc) Trek",
+     "line": "Climb Manipur's highest peak from Viswema, through the Dz\u00fckou Valley."
+    },
+    {
+     "key": "HR|Karoh Peak Hike, Morni",
+     "line": "Hike to Haryana's highest point in the Sivaliks above Morni."
     }
    ]
   },
@@ -676,6 +688,18 @@
      "key": "GJ|Madhavpur Ghed Fair",
      "line": "Join the seaside fair that re-enacts Krishna's wedding to Rukmini.",
      "season": "Mar\u2013Apr"
+    },
+    {
+     "key": "LA|Phyang Tsedup, Phyang Monastery",
+     "line": "Catch the Gang-Sngon Tsedup festival at a Ladakhi monastery founded in 1515."
+    },
+    {
+     "key": "MH|Khandoba Yatra, Jejuri",
+     "line": "Climb to Jejuri's hilltop Khandoba temple for its Chaitra full-moon festival."
+    },
+    {
+     "key": "RJ|Kolayat Fair, Kapil Sarovar",
+     "line": "Join the Kartik full-moon dip at Kapil Sarovar, with a camel fair beside it."
     }
    ]
   },
@@ -830,6 +854,10 @@
      "key": "SK|Varsey Rhododendron Sanctuary",
      "line": "Walk 4 km from Hilley into forests ablaze with rhododendrons.",
      "season": "Mar\u2013May"
+    },
+    {
+     "key": "NL|Fakim Wildlife Sanctuary",
+     "line": "Look for hoolock gibbons and Blyth's tragopan in Nagaland's Kiphire hills."
     }
    ]
   },
@@ -1088,6 +1116,10 @@
     {
      "key": "TR|Boxanagar Ruins",
      "line": "Walk a 6th\u20139th century Buddhist stupa and monastery in rural Tripura."
+    },
+    {
+     "key": "LD|Minicoy Lighthouse",
+     "line": "See the 49.5 m lighthouse lit in 1885 on Minicoy, Lakshadweep's southernmost island."
     }
    ]
   },
@@ -1437,6 +1469,14 @@
     {
      "key": "WB|Tangra Chinatown",
      "line": "Eat Indian-Chinese food in Kolkata's Hakka Chinese tannery quarter."
+    },
+    {
+     "key": "WB|Makaibari Tea Estate, Kurseong",
+     "line": "Taste first-flush Darjeeling at the garden that went fully organic in 1988."
+    },
+    {
+     "key": "MH|Sassoon Docks Fish Market, Mumbai",
+     "line": "Watch the dawn catch land at Bombay's first wet dock, built in 1875."
     }
    ]
   },
@@ -1628,6 +1668,14 @@
     {
      "key": "TN|Bhavani Jamakkalam",
      "line": "Watch jamakkalam carpets come off the looms of the 'Carpet City'."
+    },
+    {
+     "key": "JK|SPS Museum, Srinagar",
+     "line": "Browse Kashmir's treasures in a museum opened in 1898."
+    },
+    {
+     "key": "CG|Indira Kala Sangeet Vishwavidyalaya, Khairagarh",
+     "line": "Visit Asia's first music university, housed in a royal palace."
     }
    ]
   },

@@ -678,6 +678,39 @@
    "desc": "Rain-drenched Sahyadri pass on the Kolhapur\u2013Sawantwadi road",
    "wiki": "Amboli_Ghat",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Sassoon Docks Fish Market, Mumbai",
+   "cat": "cuisine",
+   "lat": 18.9116,
+   "lng": 72.8261,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Bombay's first wet dock (1875), now one of the city's largest fish markets",
+   "wiki": "Sassoon_Docks",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Mahatma Phule Mandai, Pune",
+   "cat": "cuisine",
+   "lat": 18.5129,
+   "lng": 73.8563,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "1880s Reay Market, now Pune's biggest vegetable market with ~526 stalls",
+   "wiki": "Mahathma_Phule_Mandai",
+   "best": "All year"
+  },
+  {
+   "name": "Khandoba Yatra, Jejuri",
+   "cat": "festivals",
+   "lat": 18.2722,
+   "lng": 74.1603,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hilltop Khandoba temple; festivals at Champa Shashthi and the Chaitra full moon",
+   "wiki": "Khandoba_Temple,_Jejuri",
+   "best": "Chaitra full moon"
   }
  ]
 }

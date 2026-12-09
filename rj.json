@@ -570,6 +570,28 @@
    "stateCode": "RJ",
    "desc": "Intricate sheet gold fused onto molten glass, a Pratapgarh speciality",
    "wiki": "Thewa"
+  },
+  {
+   "name": "Ramdevra Fair",
+   "cat": "festivals",
+   "lat": 27.01,
+   "lng": 71.92,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Baba Ramdev fair (Bhado Sudi 2\u201310) drawing pilgrims from many states",
+   "wiki": "Ramdevra",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Kolayat Fair, Kapil Sarovar",
+   "cat": "festivals",
+   "lat": 27.8333,
+   "lng": 72.95,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Kartik full-moon dip in Kapil Sarovar, with a camel fair",
+   "wiki": "Kolayat",
+   "best": "Oct\u2013Nov"
   }
  ]
 }

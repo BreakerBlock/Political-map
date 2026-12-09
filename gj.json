@@ -438,6 +438,17 @@
    "desc": "Kartik Purnima fair at the Shamlaji shrine on the Meshvo river",
    "wiki": "Shamlaji_fair",
    "best": "Nov"
+  },
+  {
+   "name": "Unjha Spice Market",
+   "cat": "cuisine",
+   "lat": 23.8,
+   "lng": 72.4,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Known as Asia's biggest cumin and spice market; APMC set up in 1954",
+   "wiki": "Unjha",
+   "best": "Feb\u2013Apr"
   }
  ]
 }

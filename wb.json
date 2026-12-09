@@ -457,6 +457,28 @@
    "desc": "Kolkata's Hakka Chinese quarter of old tanneries, home of Indian-Chinese food",
    "wiki": "Tangra,_Kolkata",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Makaibari Tea Estate, Kurseong",
+   "cat": "cuisine",
+   "lat": 26.8555,
+   "lng": 88.2677,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Darjeeling tea garden founded in 1859; first certified organic estate (1988)",
+   "wiki": "Makaibari_Tea_Estate",
+   "best": "Mar\u2013May"
+  },
+  {
+   "name": "Glenburn Tea Estate, Darjeeling",
+   "cat": "cuisine",
+   "lat": 27.0835,
+   "lng": 88.3362,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1859 tea estate above the Rangeet river, with heritage bungalow stays",
+   "wiki": "Glenburn_Tea_Estate",
+   "best": "Mar\u2013May"
   }
  ]
 }

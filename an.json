@@ -194,6 +194,17 @@
    "desc": "Saw mill set up by the British in 1883 on Chatham Island, Port Blair",
    "wiki": "Chatham_Saw_Mill",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Mount Thullier, Great Nicobar",
+   "cat": "adventure",
+   "lat": 7.1511,
+   "lng": 93.8264,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Highest point of the Nicobar Islands (642 m), on Great Nicobar",
+   "wiki": "Mount_Thullier",
+   "best": "Dec\u2013Apr"
   }
  ]
 }

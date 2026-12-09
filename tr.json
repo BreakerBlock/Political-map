@@ -205,6 +205,17 @@
    "desc": "19th-century temple with an orange Tripura-style spire, by Ujjayanta Palace",
    "wiki": "Agartala_Jagannath_Mandir",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Betlingchhip Peak",
+   "cat": "adventure",
+   "lat": 23.8098,
+   "lng": 92.261,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Tripura's highest point (930 m), crowning the Jampui Hills",
+   "wiki": "Betlingchhip",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

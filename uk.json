@@ -506,6 +506,17 @@
    "desc": "2,200 m Kumaon trekking base on the trail to Milam Glacier",
    "wiki": "Munsiari",
    "best": "Apr\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Trisul",
+   "cat": "adventure",
+   "lat": 30.3128,
+   "lng": 79.7772,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "7,120 m peak first climbed by Tom Longstaff's party on 12 June 1907",
+   "wiki": "Trisul",
+   "best": "May\u2013Jun, Sep\u2013Oct"
   }
  ]
 }

@@ -196,6 +196,17 @@
    "desc": "Remote 110 km\u00b2 forest sanctuary in Lawngtlai district, set up in 1991",
    "wiki": "Ngengpui_Wildlife_Sanctuary",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Lunglei",
+   "cat": "scenic",
+   "lat": 22.88,
+   "lng": 92.73,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Ridge-top town ringed by hills; its name means \"Bridge of Stone\"",
+   "wiki": "Lunglei",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

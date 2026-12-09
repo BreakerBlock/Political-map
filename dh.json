@@ -143,6 +143,17 @@
    "desc": "Portuguese fort on the Damanganga's right bank, its gate flanked by two giant figures",
    "wiki": "Fort_S\u00e3o_Jer\u00f3nimo",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dadra & Nagar Haveli Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 20.177,
+   "lng": 73.037,
+   "state": "Dadra & Nagar Haveli and Daman & Diu",
+   "stateCode": "DH",
+   "desc": "97 km\u00b2 sanctuary with Satmalia Deer Park and Vasona Lion Safari",
+   "wiki": "Dadra_and_Nagar_Haveli_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

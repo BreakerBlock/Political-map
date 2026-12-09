@@ -228,6 +228,39 @@
    "stateCode": "HR",
    "desc": "1893 steam loco shed, home of the 1855 Fairy Queen locomotive",
    "wiki": "Rewari_Railway_Heritage_Museum"
+  },
+  {
+   "name": "Karoh Peak Hike, Morni",
+   "cat": "adventure",
+   "lat": 30.7436,
+   "lng": 77.0769,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Haryana's highest point (1,467 m), in the Sivaliks near Morni Hills",
+   "wiki": "Karoh_Peak",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dhosi Hill",
+   "cat": "adventure",
+   "lat": 28.0611,
+   "lng": 76.0319,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Extinct Aravalli volcano with stone stairs and an 8\u20139 km parikrama",
+   "wiki": "Dhosi_Hill",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dharohar Museum, Kurukshetra",
+   "cat": "arts",
+   "lat": 29.9657,
+   "lng": 76.837,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "23 galleries of Haryana heritage: folk instruments, manuscripts, ornaments",
+   "wiki": "Dharohar_Museum",
+   "best": "All year"
   }
  ]
 }

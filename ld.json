@@ -105,6 +105,28 @@
    "stateCode": "LD",
    "desc": "Northernmost of Lakshadweep's inhabited islands, and one of the smallest",
    "wiki": "Chetlat_Island"
+  },
+  {
+   "name": "Minicoy Lighthouse",
+   "cat": "history",
+   "lat": 8.2693,
+   "lng": 73.026,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "49.5 m lighthouse lit in 1885 on Lakshadweep's southernmost island",
+   "wiki": "Minicoy_Island_Lighthouse",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Ujra Mosque, Kavaratti",
+   "cat": "religious",
+   "lat": 10.5739,
+   "lng": 72.6393,
+   "state": "Lakshadweep",
+   "stateCode": "LD",
+   "desc": "17th-century mosque whose ceiling is said to be carved from one piece of driftwood",
+   "wiki": "Mohidden_Mosque,_Lakshadweep",
+   "best": "Oct\u2013May"
   }
  ]
 }
