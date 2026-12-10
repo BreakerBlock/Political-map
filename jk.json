@@ -314,6 +314,17 @@
    "desc": "Opened 1954; famed for Basohli Pahari miniatures among 7,216 objects",
    "wiki": "Dogra_Art_Museum,_Jammu",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Raghunath Temple, Jammu",
+   "cat": "religious",
+   "lat": 32.7304,
+   "lng": 74.8623,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Rama temple complex of seven shrines with gold-plated spires, built by the Dogra rulers",
+   "wiki": "Raghunath_Temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

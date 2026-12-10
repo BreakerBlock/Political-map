@@ -6233,7 +6233,205 @@
    "desc": "14-day urs of saint Shahul Hamid at the dargah's ~40 m minarets",
    "wiki": "Nagore_Dargah",
    "best": "Jumada II (Islamic calendar)"
+  },
+  {
+   "name": "Mahalakshmi Temple, Kolhapur",
+   "cat": "religious",
+   "lat": 16.7,
+   "lng": 74.2333,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Chalukya-era temple to Goddess Mahalakshmi, in the heart of Kolhapur",
+   "wiki": "Mahalakshmi_Temple,_Kolhapur",
+   "best": "Sep\u2013Oct (Navratri)"
+  },
+  {
+   "name": "Grishneshwar Temple",
+   "cat": "religious",
+   "lat": 20.025,
+   "lng": 75.1699,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Jyotirlinga temple near Ellora, rebuilt in 1729 by Gautama Bai Holkar",
+   "wiki": "Grishneshwar_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nageshvara Jyotirlinga",
+   "cat": "religious",
+   "lat": 22.3359,
+   "lng": 69.0869,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Jyotirlinga temple of Shiva on the Saurashtra coast near Dwarka",
+   "wiki": "Nageshvara_Jyotirlinga",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ambaji Temple",
+   "cat": "religious",
+   "lat": 24.33,
+   "lng": 72.85,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Shakti Peetha with no idol, only the sacred Viso Yantra, under a gold-clad spire",
+   "wiki": "Ambaji_Mata_Temple",
+   "best": "Sep (Bhadarvi Poonam fair)"
+  },
+  {
+   "name": "Khatu Shyam Temple",
+   "cat": "religious",
+   "lat": 27.3645,
+   "lng": 75.4033,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "White Makrana-marble temple to Barbarika, worshipped as Khatu Shyam",
+   "wiki": "Khatu_Shyam_Temple",
+   "best": "Feb\u2013Mar (Falgun Mela)"
+  },
+  {
+   "name": "Chamundeshwari Temple, Chamundi Hills",
+   "cat": "religious",
+   "lat": 12.2725,
+   "lng": 76.6706,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hilltop shrine of Mysuru's goddess; 1,000 steps (1659) pass a giant granite Nandi",
+   "wiki": "Chamundeshwari_Temple",
+   "best": "Sep\u2013Oct (Dasara)"
+  },
+  {
+   "name": "Dharmasthala Manjunatha Temple",
+   "cat": "religious",
+   "lat": 12.9601,
+   "lng": 75.3784,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Shiva temple with Madhwa priests, run by a Jain family",
+   "wiki": "Dharmasthala_Temple",
+   "best": "Nov\u2013Dec (Laksha Deepotsava)"
+  },
+  {
+   "name": "Sringeri Sharada Peetham",
+   "cat": "religious",
+   "lat": 13.4165,
+   "lng": 75.252,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Monastery said to be founded by Adi Shankara, with the Vidyashankara Temple (1338)",
+   "wiki": "Sringeri_Sharada_Peetham",
+   "best": "Sep\u2013Oct (Navaratri)"
+  },
+  {
+   "name": "Tiruchendur Murugan Temple",
+   "cat": "religious",
+   "lat": 8.4958,
+   "lng": 78.1292,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Seashore Murugan temple with a 48 m (157 ft) nine-tier gopuram",
+   "wiki": "Subramaniya_Swamy_Temple,_Tiruchendur",
+   "best": "Oct\u2013Nov (Soorasamharam)"
+  },
+  {
+   "name": "Thanumalayan Temple, Suchindram",
+   "cat": "religious",
+   "lat": 8.1547,
+   "lng": 77.4653,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rare Trimurti linga temple with musical pillars and a 22 ft monolithic Hanuman",
+   "wiki": "Thanumalayan_Temple",
+   "best": "Dec\u2013Jan (Margazhi festival)"
+  },
+  {
+   "name": "Jwalamukhi Temple",
+   "cat": "religious",
+   "lat": 31.8752,
+   "lng": 76.3243,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Jwala Devi shrine over a rock fissure with an eternal natural flame",
+   "wiki": "Jwalamukhi_temple,_Himachal_Pradesh",
+   "best": "Mar\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Raghunath Temple, Jammu",
+   "cat": "religious",
+   "lat": 32.7304,
+   "lng": 74.8623,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Rama temple complex of seven shrines with gold-plated spires, built by the Dogra rulers",
+   "wiki": "Raghunath_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tarapith",
+   "cat": "religious",
+   "lat": 24.1133,
+   "lng": 87.797,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Tantric Shakti Peetha of Maa Tara beside a cremation ground linked to Bamakhepa",
+   "wiki": "Tarapith_Temple",
+   "best": "Oct\u2013Nov (Kali Puja)"
+  },
+  {
+   "name": "Wayanad Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 11.646,
+   "lng": 76.364,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "344 km\u00b2 sanctuary (1973) with elephants, tigers, gaur and dholes; safaris at Muthanga",
+   "wiki": "Wayanad_Wildlife_Sanctuary",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Jhalana Leopard Reserve, Jaipur",
+   "cat": "fauna",
+   "lat": 26.885,
+   "lng": 75.85,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Leopard safaris in a forest reserve inside Jaipur city, opened in 2017",
+   "wiki": "Jhalana_Amagarh_leopard_conservation_reserve",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Koonthankulam Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 8.581,
+   "lng": 77.7612,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Village wetland sanctuary (1994) where migratory water birds arrive from December",
+   "wiki": "Koonthankulam_Bird_Sanctuary",
+   "best": "Dec\u2013Jun"
+  },
+  {
+   "name": "Ratapani Tiger Reserve",
+   "cat": "fauna",
+   "lat": 22.918,
+   "lng": 77.722,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "1,271 km\u00b2 forest near Bhopal, made a tiger reserve in December 2024",
+   "wiki": "Ratapani_Tiger_Reserve",
+   "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "LMB, Johari Bazaar, Jaipur",
+   "cat": "cuisine",
+   "lat": 26.9196,
+   "lng": 75.8256,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Johari Bazaar sweet shop with roots in 1727, known for its thali, ghewar and kulfi",
+   "wiki": "LMB_Hotel",
+   "best": "Oct\u2013Mar"
   }
  ],
- "total": 1121
+ "total": 1148
 }

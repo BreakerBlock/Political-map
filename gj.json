@@ -449,6 +449,28 @@
    "desc": "Known as Asia's biggest cumin and spice market; APMC set up in 1954",
    "wiki": "Unjha",
    "best": "Feb\u2013Apr"
+  },
+  {
+   "name": "Nageshvara Jyotirlinga",
+   "cat": "religious",
+   "lat": 22.3359,
+   "lng": 69.0869,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Jyotirlinga temple of Shiva on the Saurashtra coast near Dwarka",
+   "wiki": "Nageshvara_Jyotirlinga",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ambaji Temple",
+   "cat": "religious",
+   "lat": 24.33,
+   "lng": 72.85,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Shakti Peetha with no idol, only the sacred Viso Yantra, under a gold-clad spire",
+   "wiki": "Ambaji_Mata_Temple",
+   "best": "Sep (Bhadarvi Poonam fair)"
   }
  ]
 }

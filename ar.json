@@ -244,6 +244,17 @@
    "desc": "3,708 m lake 35 km north of Tawang, on the road to Bum La",
    "wiki": "Sangetsar_Tso",
    "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Mouling National Park",
+   "cat": "fauna",
+   "lat": 28.583,
+   "lng": 94.867,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "483 km\u00b2 Siang park (1986) with takin, goral, serow and red panda",
+   "wiki": "Mouling_National_Park",
+   "best": "Oct\u2013Apr"
   }
  ]
 }

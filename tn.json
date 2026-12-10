@@ -627,6 +627,39 @@
    "desc": "14-day urs of saint Shahul Hamid at the dargah's ~40 m minarets",
    "wiki": "Nagore_Dargah",
    "best": "Jumada II (Islamic calendar)"
+  },
+  {
+   "name": "Tiruchendur Murugan Temple",
+   "cat": "religious",
+   "lat": 8.4958,
+   "lng": 78.1292,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Seashore Murugan temple with a 48 m (157 ft) nine-tier gopuram",
+   "wiki": "Subramaniya_Swamy_Temple,_Tiruchendur",
+   "best": "Oct\u2013Nov (Soorasamharam)"
+  },
+  {
+   "name": "Thanumalayan Temple, Suchindram",
+   "cat": "religious",
+   "lat": 8.1547,
+   "lng": 77.4653,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rare Trimurti linga temple with musical pillars and a 22 ft monolithic Hanuman",
+   "wiki": "Thanumalayan_Temple",
+   "best": "Dec\u2013Jan (Margazhi festival)"
+  },
+  {
+   "name": "Koonthankulam Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 8.581,
+   "lng": 77.7612,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Village wetland sanctuary (1994) where migratory water birds arrive from December",
+   "wiki": "Koonthankulam_Bird_Sanctuary",
+   "best": "Dec\u2013Jun"
   }
  ]
 }

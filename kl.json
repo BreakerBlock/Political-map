@@ -582,6 +582,17 @@
    "desc": "1,100 m hill station in the hills of Thiruvananthapuram district",
    "wiki": "Ponmudi",
    "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Wayanad Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 11.646,
+   "lng": 76.364,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "344 km\u00b2 sanctuary (1973) with elephants, tigers, gaur and dholes; safaris at Muthanga",
+   "wiki": "Wayanad_Wildlife_Sanctuary",
+   "best": "Oct\u2013May"
   }
  ]
 }

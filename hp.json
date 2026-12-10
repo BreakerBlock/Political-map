@@ -557,6 +557,28 @@
    "desc": "3,749 m pass linking Rohru with remote Dodra Kwar",
    "wiki": "Chanshal_Pass",
    "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Jwalamukhi Temple",
+   "cat": "religious",
+   "lat": 31.8752,
+   "lng": 76.3243,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Jwala Devi shrine over a rock fissure with an eternal natural flame",
+   "wiki": "Jwalamukhi_temple,_Himachal_Pradesh",
+   "best": "Mar\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Naina Devi Temple, Bilaspur",
+   "cat": "religious",
+   "lat": 31.306,
+   "lng": 76.5364,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Hilltop Shakti Peetha above Gobind Sagar, reached by steps or ropeway",
+   "wiki": "Naina_Devi",
+   "best": "Jul\u2013Aug (Sawan), Navratri"
   }
  ]
 }

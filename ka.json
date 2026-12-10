@@ -642,6 +642,39 @@
    "stateCode": "KA",
    "desc": "Gokak sweet of edible gum, dry fruit and jaggery, reportedly first made in 1907",
    "wiki": "Karadantu"
+  },
+  {
+   "name": "Chamundeshwari Temple, Chamundi Hills",
+   "cat": "religious",
+   "lat": 12.2725,
+   "lng": 76.6706,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hilltop shrine of Mysuru's goddess; 1,000 steps (1659) pass a giant granite Nandi",
+   "wiki": "Chamundeshwari_Temple",
+   "best": "Sep\u2013Oct (Dasara)"
+  },
+  {
+   "name": "Dharmasthala Manjunatha Temple",
+   "cat": "religious",
+   "lat": 12.9601,
+   "lng": 75.3784,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Shiva temple with Madhwa priests, run by a Jain family",
+   "wiki": "Dharmasthala_Temple",
+   "best": "Nov\u2013Dec (Laksha Deepotsava)"
+  },
+  {
+   "name": "Sringeri Sharada Peetham",
+   "cat": "religious",
+   "lat": 13.4165,
+   "lng": 75.252,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Monastery said to be founded by Adi Shankara, with the Vidyashankara Temple (1338)",
+   "wiki": "Sringeri_Sharada_Peetham",
+   "best": "Sep\u2013Oct (Navaratri)"
   }
  ]
 }

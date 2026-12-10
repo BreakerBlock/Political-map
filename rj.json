@@ -592,6 +592,50 @@
    "desc": "Kartik full-moon dip in Kapil Sarovar, with a camel fair",
    "wiki": "Kolayat",
    "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Khatu Shyam Temple",
+   "cat": "religious",
+   "lat": 27.3645,
+   "lng": 75.4033,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "White Makrana-marble temple to Barbarika, worshipped as Khatu Shyam",
+   "wiki": "Khatu_Shyam_Temple",
+   "best": "Feb\u2013Mar (Falgun Mela)"
+  },
+  {
+   "name": "Kumbhalgarh Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.134,
+   "lng": 73.563,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "610 km\u00b2 Aravalli sanctuary (1971) with leopards, wolves, sloth bears and hyenas",
+   "wiki": "Kumbhalgarh_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jhalana Leopard Reserve, Jaipur",
+   "cat": "fauna",
+   "lat": 26.885,
+   "lng": 75.85,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Leopard safaris in a forest reserve inside Jaipur city, opened in 2017",
+   "wiki": "Jhalana_Amagarh_leopard_conservation_reserve",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "LMB, Johari Bazaar, Jaipur",
+   "cat": "cuisine",
+   "lat": 26.9196,
+   "lng": 75.8256,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Johari Bazaar sweet shop with roots in 1727, known for its thali, ghewar and kulfi",
+   "wiki": "LMB_Hotel",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

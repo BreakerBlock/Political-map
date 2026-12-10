@@ -301,6 +301,17 @@
    "stateCode": "AP",
    "desc": "GI-tagged handloom saris famed for their fine weave",
    "wiki": "Venkatagiri_sari"
+  },
+  {
+   "name": "Ahobilam",
+   "cat": "religious",
+   "lat": 15.1333,
+   "lng": 78.7167,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Forest pilgrimage in the Nallamala hills with nine Narasimha shrines",
+   "wiki": "Ahobilam",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

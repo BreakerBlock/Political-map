@@ -286,6 +286,17 @@
    "stateCode": "TS",
    "desc": "GI-tagged cotton saris with silk borders and zari pallus",
    "wiki": "Gadwal_sari"
+  },
+  {
+   "name": "Chilkur Balaji Temple",
+   "cat": "religious",
+   "lat": 17.3505,
+   "lng": 78.2861,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "The 'Visa Balaji' temple by Osman Sagar: no donation box, no VIP darshan",
+   "wiki": "Chilkur_Balaji_Temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

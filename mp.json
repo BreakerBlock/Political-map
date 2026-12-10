@@ -326,6 +326,17 @@
    "desc": "Scindia palace of 1874, now largely the Jiwajirao Scindia Museum",
    "wiki": "Jai_Vilas_Mahal",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ratapani Tiger Reserve",
+   "cat": "fauna",
+   "lat": 22.918,
+   "lng": 77.722,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "1,271 km\u00b2 forest near Bhopal, made a tiger reserve in December 2024",
+   "wiki": "Ratapani_Tiger_Reserve",
+   "best": "Oct\u2013Jun"
   }
  ]
 }

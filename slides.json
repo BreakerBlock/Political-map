@@ -858,6 +858,22 @@
     {
      "key": "NL|Fakim Wildlife Sanctuary",
      "line": "Look for hoolock gibbons and Blyth's tragopan in Nagaland's Kiphire hills."
+    },
+    {
+     "key": "KL|Wayanad Wildlife Sanctuary",
+     "line": "Jeep through Muthanga's forest, home to elephants, gaur and tigers."
+    },
+    {
+     "key": "RJ|Jhalana Leopard Reserve, Jaipur",
+     "line": "Look for leopards on a safari inside Jaipur city at Jhalana."
+    },
+    {
+     "key": "TN|Koonthankulam Bird Sanctuary",
+     "line": "Visit a village wetland where thousands of migratory water birds arrive each December."
+    },
+    {
+     "key": "MP|Ratapani Tiger Reserve",
+     "line": "Track tigers in Ratapani, near Bhopal, a tiger reserve since December 2024."
     }
    ]
   },
@@ -993,6 +1009,38 @@
     {
      "key": "UK|Har Ki Pauri",
      "line": "Join the sunset Ganga Aarti on Haridwar's most sacred ghat."
+    },
+    {
+     "key": "MH|Mahalakshmi Temple, Kolhapur",
+     "line": "See Kolhapur's goddess temple lit up for Navratri."
+    },
+    {
+     "key": "MH|Grishneshwar Temple",
+     "line": "Pair the Ellora caves with Grishneshwar, one of the 12 Jyotirlingas, close by."
+    },
+    {
+     "key": "GJ|Ambaji Temple",
+     "line": "Walk with the pilgrim crowds to Ambaji for the Bhadarvi Poonam fair."
+    },
+    {
+     "key": "RJ|Khatu Shyam Temple",
+     "line": "Join the Falgun Mela crowds at Khatu Shyam in Shekhawati."
+    },
+    {
+     "key": "KA|Chamundeshwari Temple, Chamundi Hills",
+     "line": "Climb the 1,000 steps up Chamundi Hill, past the giant Nandi."
+    },
+    {
+     "key": "KA|Sringeri Sharada Peetham",
+     "line": "See the Vidyashankara Temple of 1338 on the Tunga at Sringeri."
+    },
+    {
+     "key": "TN|Tiruchendur Murugan Temple",
+     "line": "Watch Soorasamharam play out on the beach at Tiruchendur."
+    },
+    {
+     "key": "HP|Jwalamukhi Temple",
+     "line": "See the eternal flames that burn from the rock at Jwalamukhi."
     }
    ]
   },
@@ -1477,6 +1525,14 @@
     {
      "key": "MH|Sassoon Docks Fish Market, Mumbai",
      "line": "Watch the dawn catch land at Bombay's first wet dock, built in 1875."
+    },
+    {
+     "key": "RJ|LMB, Johari Bazaar, Jaipur",
+     "line": "Order a Rajasthani thali and ghewar at LMB in Jaipur's Johari Bazaar."
+    },
+    {
+     "key": "MH|Caf\u00e9 Mondegar, Colaba",
+     "line": "Sit under Mario Miranda's murals at Caf\u00e9 Mondegar."
     }
    ]
   },

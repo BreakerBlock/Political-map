@@ -711,6 +711,61 @@
    "desc": "Hilltop Khandoba temple; festivals at Champa Shashthi and the Chaitra full moon",
    "wiki": "Khandoba_Temple,_Jejuri",
    "best": "Chaitra full moon"
+  },
+  {
+   "name": "Mahalakshmi Temple, Kolhapur",
+   "cat": "religious",
+   "lat": 16.7,
+   "lng": 74.2333,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Chalukya-era temple to Goddess Mahalakshmi, in the heart of Kolhapur",
+   "wiki": "Mahalakshmi_Temple,_Kolhapur",
+   "best": "Sep\u2013Oct (Navratri)"
+  },
+  {
+   "name": "Grishneshwar Temple",
+   "cat": "religious",
+   "lat": 20.025,
+   "lng": 75.1699,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Jyotirlinga temple near Ellora, rebuilt in 1729 by Gautama Bai Holkar",
+   "wiki": "Grishneshwar_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bor Tiger Reserve",
+   "cat": "fauna",
+   "lat": 20.9775,
+   "lng": 78.6758,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Compact forest near Nagpur, India's 47th tiger reserve (2014); tigers, leopards, gaur",
+   "wiki": "Bor_Wildlife_Sanctuary",
+   "best": "Feb\u2013May"
+  },
+  {
+   "name": "Karnala Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 18.9086,
+   "lng": 73.1025,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Maharashtra's first bird sanctuary, near Panvel, with 222+ bird species recorded",
+   "wiki": "Karnala_Bird_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Caf\u00e9 Mondegar, Colaba",
+   "cat": "cuisine",
+   "lat": 18.9242,
+   "lng": 72.8321,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Colaba Causeway caf\u00e9 opened in 1932, its walls covered in Mario Miranda cartoons",
+   "wiki": "Cafe_Mondegar",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

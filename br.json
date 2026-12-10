@@ -290,6 +290,17 @@
    "desc": "Town near Patna famous for its ghee-made motichoor laddu",
    "wiki": "Maner",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kaimur Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.05,
+   "lng": 83.5,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Bihar's largest sanctuary (1979, 1,505 km\u00b2) on the Kaimur plateau; leopards, sloth bears",
+   "wiki": "Kaimur_Wildlife_Sanctuary",
+   "best": "Jul\u2013Feb"
   }
  ]
 }
