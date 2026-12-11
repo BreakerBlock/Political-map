@@ -766,6 +766,181 @@
    "desc": "Colaba Causeway caf\u00e9 opened in 1932, its walls covered in Mario Miranda cartoons",
    "wiki": "Cafe_Mondegar",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Britannia & Co., Ballard Estate",
+   "cat": "cuisine",
+   "lat": 18.9362,
+   "lng": 72.8383,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Irani caf\u00e9 in Ballard Estate's Edwardian quarter, famed for its berry pulao",
+   "wiki": "Ballard_Estate"
+  },
+  {
+   "name": "Pratapgad",
+   "cat": "history",
+   "lat": 17.9362,
+   "lng": 73.5776,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort built in 1656 under Shivaji; site of the 1659 Battle of Pratapgad",
+   "wiki": "Pratapgad",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Shivneri Fort",
+   "cat": "history",
+   "lat": 19.199,
+   "lng": 73.8595,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort above Junnar, birthplace of Chhatrapati Shivaji; UNESCO-listed in 2025",
+   "wiki": "Shivneri_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Panhala Fort",
+   "cat": "history",
+   "lat": 16.8089,
+   "lng": 74.1092,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort near Kolhapur built 1178\u20131209, tied to the Battle of Pavan Khind",
+   "wiki": "Panhala_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Vijaydurg Fort",
+   "cat": "history",
+   "lat": 16.5607,
+   "lng": 73.3334,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Oldest fort on the Sindhudurg coast, the 'Eastern Gibraltar' of the Maratha navy",
+   "wiki": "Vijaydurg_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kanheri Caves",
+   "cat": "history",
+   "lat": 19.2083,
+   "lng": 72.9064,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "About 109 Buddhist rock-cut caves in Sanjay Gandhi National Park, 1st\u201310th c. CE",
+   "wiki": "Kanheri_Caves",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Bhaja Caves",
+   "cat": "history",
+   "lat": 18.7278,
+   "lng": 73.4819,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "22 rock-cut caves from about the 2nd century BC, with an early chaitya hall",
+   "wiki": "Bhaja_Caves",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Daulatabad Fort",
+   "cat": "history",
+   "lat": 19.9427,
+   "lng": 75.2132,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hilltop citadel of Devagiri, Yadava capital and briefly a Delhi Sultanate capital",
+   "wiki": "Daulatabad_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bibi Ka Maqbara",
+   "cat": "history",
+   "lat": 19.9015,
+   "lng": 75.3202,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "17th-c. Mughal tomb Azam Shah built for his mother, likened to the Taj Mahal",
+   "wiki": "Bibi_Ka_Maqbara",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tulja Bhavani Temple, Tuljapur",
+   "cat": "religious",
+   "lat": 18.0114,
+   "lng": 76.1256,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "12th-c. temple to the goddess Bhavani, one of the Shakti Pithas",
+   "wiki": "Tulja_Bhavani_Temple",
+   "best": "Sep\u2013Oct (Navratri)"
+  },
+  {
+   "name": "Aundha Nagnath Temple",
+   "cat": "religious",
+   "lat": 19.5371,
+   "lng": 77.0415,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Shiva temple in Hingoli district, held to be one of the 12 Jyotirlingas",
+   "wiki": "Aundha_Nagnath_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Velas Turtle Festival",
+   "cat": "fauna",
+   "lat": 17.9585,
+   "lng": 73.0498,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Konkan beach village whose turtle festival celebrates olive ridley hatchlings",
+   "wiki": "Velas,_Maharashtra",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Bhandardara",
+   "cat": "scenic",
+   "lat": 19.5292,
+   "lng": 73.7514,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Wilson Dam and Arthur Lake on the Pravara; Umbrella Falls in the monsoon",
+   "wiki": "Bhandardara",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Malshej Ghat",
+   "cat": "scenic",
+   "lat": 19.3406,
+   "lng": 73.7746,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Western Ghats pass of monsoon waterfalls, known for birds including flamingos",
+   "wiki": "Malshej_Ghat",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Tamhini Ghat",
+   "cat": "scenic",
+   "lat": 18.4493,
+   "lng": 73.4227,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Sahyadri pass of waterfalls, lakes and woods between Mulshi and the Konkan",
+   "wiki": "Tamhini_Ghat",
+   "best": "Jul\u2013Dec"
+  },
+  {
+   "name": "Ganpatipule",
+   "cat": "religious",
+   "lat": 17.1448,
+   "lng": 73.2666,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Konkan beach town and pilgrimage site of the Swayambhu Ganpati temple",
+   "wiki": "Ganpatipule",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

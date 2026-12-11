@@ -325,6 +325,17 @@
    "desc": "Rama temple complex of seven shrines with gold-plated spires, built by the Dogra rulers",
    "wiki": "Raghunath_Temple",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sanasar",
+   "cat": "adventure",
+   "lat": 33.125,
+   "lng": 75.26,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadow at about 2,050 m, the Jammu region's hub for adventure sports",
+   "wiki": "Sanasar",
+   "best": "Apr\u2013Jun"
   }
  ]
 }

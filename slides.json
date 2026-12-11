@@ -410,6 +410,10 @@
     {
      "key": "HR|Karoh Peak Hike, Morni",
      "line": "Hike to Haryana's highest point in the Sivaliks above Morni."
+    },
+    {
+     "key": "AR|Bum La Pass",
+     "line": "Drive up from Tawang to Bum La on the India\u2013Tibet border."
     }
    ]
   },
@@ -700,6 +704,30 @@
     {
      "key": "RJ|Kolayat Fair, Kapil Sarovar",
      "line": "Join the Kartik full-moon dip at Kapil Sarovar, with a camel fair beside it."
+    },
+    {
+     "key": "KA|Mahamastakabhisheka, Shravanabelagola",
+     "line": "Watch Gommateshwara anointed with milk and saffron, every 12 years."
+    },
+    {
+     "key": "KA|Kadalekai Parishe, Basavanagudi",
+     "line": "Snack through Bengaluru's groundnut fair at the Bull Temple."
+    },
+    {
+     "key": "WB|Rash Mela, Cooch Behar",
+     "line": "Join the Rash Mela around Cooch Behar's Madan Mohan temple."
+    },
+    {
+     "key": "SK|Bumchu, Tashiding",
+     "line": "See the sacred vase opened at Tashiding for the Bumchu festival."
+    },
+    {
+     "key": "KL|Kodungallur Bharani",
+     "line": "Watch oracles race round the Kodungallur temple at Bharani."
+    },
+    {
+     "key": "RJ|Chandrabhaga Fair, Jhalrapatan",
+     "line": "Join pilgrims and cattle traders at the Chandrabhaga Fair, Jhalrapatan."
     }
    ]
   },
@@ -874,6 +902,10 @@
     {
      "key": "MP|Ratapani Tiger Reserve",
      "line": "Track tigers in Ratapani, near Bhopal, a tiger reserve since December 2024."
+    },
+    {
+     "key": "MH|Velas Turtle Festival",
+     "line": "Watch olive ridley hatchlings race to the sea at Velas."
     }
    ]
   },
@@ -1168,6 +1200,18 @@
     {
      "key": "LD|Minicoy Lighthouse",
      "line": "See the 49.5 m lighthouse lit in 1885 on Minicoy, Lakshadweep's southernmost island."
+    },
+    {
+     "key": "MH|Pratapgad",
+     "line": "Climb Pratapgad, scene of Shivaji's 1659 victory."
+    },
+    {
+     "key": "MH|Shivneri Fort",
+     "line": "Visit Shivneri, the hill fort where Shivaji was born."
+    },
+    {
+     "key": "MH|Kanheri Caves",
+     "line": "Explore 100-plus Buddhist caves inside a Mumbai national park."
     }
    ]
   },
@@ -1533,6 +1577,14 @@
     {
      "key": "MH|Caf\u00e9 Mondegar, Colaba",
      "line": "Sit under Mario Miranda's murals at Caf\u00e9 Mondegar."
+    },
+    {
+     "key": "MH|Britannia & Co., Ballard Estate",
+     "line": "Order berry pulao at Britannia, an old Irani caf\u00e9 in Ballard Estate."
+    },
+    {
+     "key": "GA|Mapusa Friday Market",
+     "line": "Shop the Friday market at Mapusa for spices, fish and Moira bananas."
     }
    ]
   },
@@ -1732,6 +1784,10 @@
     {
      "key": "CG|Indira Kala Sangeet Vishwavidyalaya, Khairagarh",
      "line": "Visit Asia's first music university, housed in a royal palace."
+    },
+    {
+     "key": "KA|Navalgund Durries",
+     "line": "See Navalgund's GI-tagged cotton durries woven on home looms."
     }
    ]
   },

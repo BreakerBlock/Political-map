@@ -255,6 +255,17 @@
    "desc": "483 km\u00b2 Siang park (1986) with takin, goral, serow and red panda",
    "wiki": "Mouling_National_Park",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Bum La Pass",
+   "cat": "adventure",
+   "lat": 27.7237,
+   "lng": 91.8916,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "High India\u2013Tibet border pass above Tawang, a 1962 battle site; Army permit needed",
+   "wiki": "Bum_La_Pass",
+   "best": "Apr\u2013Jun"
   }
  ]
 }

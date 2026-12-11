@@ -6431,7 +6431,280 @@
    "desc": "Johari Bazaar sweet shop with roots in 1727, known for its thali, ghewar and kulfi",
    "wiki": "LMB_Hotel",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Britannia & Co., Ballard Estate",
+   "cat": "cuisine",
+   "lat": 18.9362,
+   "lng": 72.8383,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Irani caf\u00e9 in Ballard Estate's Edwardian quarter, famed for its berry pulao",
+   "wiki": "Ballard_Estate"
+  },
+  {
+   "name": "Pratapgad",
+   "cat": "history",
+   "lat": 17.9362,
+   "lng": 73.5776,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort built in 1656 under Shivaji; site of the 1659 Battle of Pratapgad",
+   "wiki": "Pratapgad",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Shivneri Fort",
+   "cat": "history",
+   "lat": 19.199,
+   "lng": 73.8595,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort above Junnar, birthplace of Chhatrapati Shivaji; UNESCO-listed in 2025",
+   "wiki": "Shivneri_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Panhala Fort",
+   "cat": "history",
+   "lat": 16.8089,
+   "lng": 74.1092,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort near Kolhapur built 1178\u20131209, tied to the Battle of Pavan Khind",
+   "wiki": "Panhala_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Vijaydurg Fort",
+   "cat": "history",
+   "lat": 16.5607,
+   "lng": 73.3334,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Oldest fort on the Sindhudurg coast, the 'Eastern Gibraltar' of the Maratha navy",
+   "wiki": "Vijaydurg_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kanheri Caves",
+   "cat": "history",
+   "lat": 19.2083,
+   "lng": 72.9064,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "About 109 Buddhist rock-cut caves in Sanjay Gandhi National Park, 1st\u201310th c. CE",
+   "wiki": "Kanheri_Caves",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Daulatabad Fort",
+   "cat": "history",
+   "lat": 19.9427,
+   "lng": 75.2132,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hilltop citadel of Devagiri, Yadava capital and briefly a Delhi Sultanate capital",
+   "wiki": "Daulatabad_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bibi Ka Maqbara",
+   "cat": "history",
+   "lat": 19.9015,
+   "lng": 75.3202,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "17th-c. Mughal tomb Azam Shah built for his mother, likened to the Taj Mahal",
+   "wiki": "Bibi_Ka_Maqbara",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tulja Bhavani Temple, Tuljapur",
+   "cat": "religious",
+   "lat": 18.0114,
+   "lng": 76.1256,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "12th-c. temple to the goddess Bhavani, one of the Shakti Pithas",
+   "wiki": "Tulja_Bhavani_Temple",
+   "best": "Sep\u2013Oct (Navratri)"
+  },
+  {
+   "name": "Velas Turtle Festival",
+   "cat": "fauna",
+   "lat": 17.9585,
+   "lng": 73.0498,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Konkan beach village whose turtle festival celebrates olive ridley hatchlings",
+   "wiki": "Velas,_Maharashtra",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Bhandardara",
+   "cat": "scenic",
+   "lat": 19.5292,
+   "lng": 73.7514,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Wilson Dam and Arthur Lake on the Pravara; Umbrella Falls in the monsoon",
+   "wiki": "Bhandardara",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Malshej Ghat",
+   "cat": "scenic",
+   "lat": 19.3406,
+   "lng": 73.7746,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Western Ghats pass of monsoon waterfalls, known for birds including flamingos",
+   "wiki": "Malshej_Ghat",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Ganpatipule",
+   "cat": "religious",
+   "lat": 17.1448,
+   "lng": 73.2666,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Konkan beach town and pilgrimage site of the Swayambhu Ganpati temple",
+   "wiki": "Ganpatipule",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mapusa Friday Market",
+   "cat": "cuisine",
+   "lat": 15.6,
+   "lng": 73.82,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Weekly Friday bazaar of farm produce, spices, fish and local Moira bananas",
+   "wiki": "Mapusa",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Navalgund Durries",
+   "cat": "arts",
+   "lat": 15.57,
+   "lng": 75.37,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "GI-tagged cotton durries woven by women on home looms",
+   "wiki": "Navalgund_durries",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mahamastakabhisheka, Shravanabelagola",
+   "cat": "festivals",
+   "lat": 12.854,
+   "lng": 76.4847,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Gommateshwara anointed with milk, saffron and sugarcane juice every 12 years \u2014 last 2018, next 2030",
+   "wiki": "Mahamastakabhisheka"
+  },
+  {
+   "name": "Kadalekai Parishe, Basavanagudi",
+   "cat": "festivals",
+   "lat": 12.9421,
+   "lng": 77.5681,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Groundnut fair at the Bull Temple \u2014 farmers offer their first crop to Nandi",
+   "wiki": "Kadalekai_Parishe",
+   "best": "Nov"
+  },
+  {
+   "name": "Bum La Pass",
+   "cat": "adventure",
+   "lat": 27.7237,
+   "lng": 91.8916,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "High India\u2013Tibet border pass above Tawang, a 1962 battle site; Army permit needed",
+   "wiki": "Bum_La_Pass",
+   "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Rash Mela, Cooch Behar",
+   "cat": "festivals",
+   "lat": 26.3204,
+   "lng": 89.4454,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Fair held since the 1880s around the Madan Mohan temple at Rash Purnima",
+   "wiki": "Cooch_Behar_Rash_Mela",
+   "best": "Nov"
+  },
+  {
+   "name": "Bumchu, Tashiding",
+   "cat": "festivals",
+   "lat": 27.3083,
+   "lng": 88.2981,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "A sacred vase is opened at Tashiding; its water level foretells the year ahead",
+   "wiki": "Bhumchu",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Kodungallur Bharani",
+   "cat": "festivals",
+   "lat": 10.2268,
+   "lng": 76.1984,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Oracles (velichappads) race round the Bhagavathy temple in the Kavu Theendal rite",
+   "wiki": "Kodungallur_Bharani_festival",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Aayi Mandapam, Bharathi Park",
+   "cat": "history",
+   "lat": 11.9318,
+   "lng": 79.8331,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "White Napoleon III-era monument in Bharathi Park, marking the town's water supply",
+   "wiki": "Aayi_Mandapam",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chandrabhaga Fair, Jhalrapatan",
+   "cat": "festivals",
+   "lat": 24.5294,
+   "lng": 76.1778,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Kartik fair on the Chandrabhaga river \u2014 holy dips and a big livestock market",
+   "wiki": "Sitaleshwar_Temple",
+   "best": "Nov"
+  },
+  {
+   "name": "Suraj Tal",
+   "cat": "scenic",
+   "lat": 32.7628,
+   "lng": 77.3978,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lake at 4,883 m below Bara-lacha La, the source of the Bhaga River",
+   "wiki": "Suraj_Tal",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Mukteshwar",
+   "cat": "scenic",
+   "lat": 29.4722,
+   "lng": 79.6479,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Kumaon village at 2,171 m with the Mukteshwar Dham temple and Himalayan views",
+   "wiki": "Mukteshwar",
+   "best": "Oct\u2013Jun"
   }
  ],
- "total": 1148
+ "total": 1178
 }

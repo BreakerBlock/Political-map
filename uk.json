@@ -517,6 +517,17 @@
    "desc": "7,120 m peak first climbed by Tom Longstaff's party on 12 June 1907",
    "wiki": "Trisul",
    "best": "May\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Mukteshwar",
+   "cat": "scenic",
+   "lat": 29.4722,
+   "lng": 79.6479,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Kumaon village at 2,171 m with the Mukteshwar Dham temple and Himalayan views",
+   "wiki": "Mukteshwar",
+   "best": "Oct\u2013Jun"
   }
  ]
 }

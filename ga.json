@@ -234,6 +234,17 @@
    "desc": "Divar Island's monsoon festival, held on the fourth Saturday of August",
    "wiki": "Divar",
    "best": "Aug"
+  },
+  {
+   "name": "Mapusa Friday Market",
+   "cat": "cuisine",
+   "lat": 15.6,
+   "lng": 73.82,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Weekly Friday bazaar of farm produce, spices, fish and local Moira bananas",
+   "wiki": "Mapusa",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

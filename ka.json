@@ -675,6 +675,38 @@
    "desc": "Monastery said to be founded by Adi Shankara, with the Vidyashankara Temple (1338)",
    "wiki": "Sringeri_Sharada_Peetham",
    "best": "Sep\u2013Oct (Navaratri)"
+  },
+  {
+   "name": "Navalgund Durries",
+   "cat": "arts",
+   "lat": 15.57,
+   "lng": 75.37,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "GI-tagged cotton durries woven by women on home looms",
+   "wiki": "Navalgund_durries",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mahamastakabhisheka, Shravanabelagola",
+   "cat": "festivals",
+   "lat": 12.854,
+   "lng": 76.4847,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Gommateshwara anointed with milk, saffron and sugarcane juice every 12 years \u2014 last 2018, next 2030",
+   "wiki": "Mahamastakabhisheka"
+  },
+  {
+   "name": "Kadalekai Parishe, Basavanagudi",
+   "cat": "festivals",
+   "lat": 12.9421,
+   "lng": 77.5681,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Groundnut fair at the Bull Temple \u2014 farmers offer their first crop to Nandi",
+   "wiki": "Kadalekai_Parishe",
+   "best": "Nov"
   }
  ]
 }

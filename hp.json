@@ -579,6 +579,28 @@
    "desc": "Hilltop Shakti Peetha above Gobind Sagar, reached by steps or ropeway",
    "wiki": "Naina_Devi",
    "best": "Jul\u2013Aug (Sawan), Navratri"
+  },
+  {
+   "name": "Shinku La",
+   "cat": "adventure",
+   "lat": 32.9089,
+   "lng": 77.1997,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "5,091 m pass linking Lahaul with Zanskar in Ladakh",
+   "wiki": "Shinku_La",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Suraj Tal",
+   "cat": "scenic",
+   "lat": 32.7628,
+   "lng": 77.3978,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lake at 4,883 m below Bara-lacha La, the source of the Bhaga River",
+   "wiki": "Suraj_Tal",
+   "best": "Jun\u2013Sep"
   }
  ]
 }
