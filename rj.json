@@ -647,6 +647,39 @@
    "desc": "Kartik fair on the Chandrabhaga river \u2014 holy dips and a big livestock market",
    "wiki": "Sitaleshwar_Temple",
    "best": "Nov"
+  },
+  {
+   "name": "Sanganeri Block Printing, Sanganer",
+   "cat": "arts",
+   "lat": 26.8221,
+   "lng": 75.7419,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Centuries-old hand block prints, and handmade paper made here since 1728",
+   "wiki": "Sanganer",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gagron Fort",
+   "cat": "history",
+   "lat": 24.6279,
+   "lng": 76.183,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Water fort where the Ahu and Kali Sindh meet; UNESCO Hill Forts of Rajasthan",
+   "wiki": "Gagron_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Osian Temples",
+   "cat": "history",
+   "lat": 26.7167,
+   "lng": 72.9167,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Desert town with 18 Hindu and Jain temples of the 8th\u201312th centuries",
+   "wiki": "Osian,_Rajasthan",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

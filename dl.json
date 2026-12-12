@@ -300,6 +300,17 @@
    "desc": "Asia's largest wholesale spice market, trading since the 17th century",
    "wiki": "Khari_Baoli",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "INA Market",
+   "cat": "cuisine",
+   "lat": 28.5763,
+   "lng": 77.212,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Delhi market near the embassies, known for imported foods and spices",
+   "wiki": "INA_Colony",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

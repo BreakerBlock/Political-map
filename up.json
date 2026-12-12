@@ -452,6 +452,39 @@
    "stateCode": "UP",
    "desc": "The 'Wood Carving City', known for hand-carved wooden artefacts",
    "wiki": "Saharanpur"
+  },
+  {
+   "name": "Kannauj Attar",
+   "cat": "arts",
+   "lat": 27.07,
+   "lng": 79.92,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "India's perfume capital: GI-tagged attars distilled in copper deg-and-bhapka stills",
+   "wiki": "Kannauj_Perfume",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nauchandi Mela, Meerut",
+   "cat": "festivals",
+   "lat": 28.9667,
+   "lng": 77.7174,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Month-long fair around the Chandi Devi temple, held each Chaitra since the 1670s",
+   "wiki": "Nauchandi_Mela",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Sandila Laddu",
+   "cat": "cuisine",
+   "lat": 27.0694,
+   "lng": 80.5142,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Town famous for laddus sold to passengers at its railway station",
+   "wiki": "Sandila",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

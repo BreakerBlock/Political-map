@@ -501,6 +501,17 @@
    "desc": "Fair held since the 1880s around the Madan Mohan temple at Rash Purnima",
    "wiki": "Cooch_Behar_Rash_Mela",
    "best": "Nov"
+  },
+  {
+   "name": "Malda Mangoes",
+   "cat": "cuisine",
+   "lat": 25.0119,
+   "lng": 88.1433,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "India's 'Mango City', home of the GI-tagged Fazli mango",
+   "wiki": "Malda_Fazli_Mango",
+   "best": "May\u2013Jul"
   }
  ]
 }

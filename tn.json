@@ -660,6 +660,39 @@
    "desc": "Village wetland sanctuary (1994) where migratory water birds arrive from December",
    "wiki": "Koonthankulam_Bird_Sanctuary",
    "best": "Dec\u2013Jun"
+  },
+  {
+   "name": "Tyagaraja Aradhana, Thiruvaiyaru",
+   "cat": "festivals",
+   "lat": 10.88,
+   "lng": 79.1,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Carnatic musicians sing Tyagaraja's Pancharatna Kritis together at his samadhi",
+   "wiki": "Tyagaraja_Aradhana",
+   "best": "Jan\u2013Feb"
+  },
+  {
+   "name": "Gingee Fort",
+   "cat": "history",
+   "lat": 12.2501,
+   "lng": 79.3948,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Three-hill citadel, UNESCO-listed in 2025 with the Maratha Military Landscapes",
+   "wiki": "Gingee_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Fort Dansborg, Tharangambadi",
+   "cat": "history",
+   "lat": 11.03,
+   "lng": 79.84,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Danish seaside fort built in 1620 under a treaty with the Thanjavur Nayak",
+   "wiki": "Fort_Dansborg",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

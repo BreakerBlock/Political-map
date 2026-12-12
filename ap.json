@@ -312,6 +312,50 @@
    "desc": "Forest pilgrimage in the Nallamala hills with nine Narasimha shrines",
    "wiki": "Ahobilam",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Uppada Jamdani Saris",
+   "cat": "arts",
+   "lat": 17.0833,
+   "lng": 82.3333,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged handwoven Jamdani saris from the Godavari coast near Kakinada",
+   "wiki": "Uppada_Jamdani_sari",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dharmavaram Silk Saris",
+   "cat": "arts",
+   "lat": 14.43,
+   "lng": 77.72,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged hand-woven mulberry-silk saris with rich zari borders",
+   "wiki": "Dharmavaram_silk_sari",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Mangalagiri Handlooms",
+   "cat": "arts",
+   "lat": 16.43,
+   "lng": 80.55,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-registered pit-loom fabrics with zari borders, a ~500-year weaving tradition",
+   "wiki": "Mangalagiri_sarees_and_fabrics",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Banganapalle Mangoes",
+   "cat": "cuisine",
+   "lat": 15.3167,
+   "lng": 78.2333,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged mango (2017) and the state fruit of Andhra Pradesh",
+   "wiki": "Banganapalle_(mango)",
+   "best": "Apr\u2013Jun"
   }
  ]
 }

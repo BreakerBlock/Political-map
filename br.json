@@ -301,6 +301,28 @@
    "desc": "Bihar's largest sanctuary (1979, 1,505 km\u00b2) on the Kaimur plateau; leopards, sloth bears",
    "wiki": "Kaimur_Wildlife_Sanctuary",
    "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Kesaria Stupa",
+   "cat": "history",
+   "lat": 26.3341,
+   "lng": 84.8548,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Brick stupa about 32 m tall, begun under Ashoka c. 250 BCE",
+   "wiki": "Kesaria_Stupa",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rohtasgarh Fort",
+   "cat": "history",
+   "lat": 24.6233,
+   "lng": 83.9155,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Plateau fort taken by Sher Shah Suri in 1539, later Man Singh's base",
+   "wiki": "Rohtas_Fort,_India",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

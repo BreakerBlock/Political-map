@@ -941,6 +941,17 @@
    "desc": "Konkan beach town and pilgrimage site of the Swayambhu Ganpati temple",
    "wiki": "Ganpatipule",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Karla Caves",
+   "cat": "history",
+   "lat": 18.7852,
+   "lng": 73.4706,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Great Chaitya of c. 50\u201370 CE, the largest rock-cut chaitya in India",
+   "wiki": "Karla_Caves",
+   "best": "Jun\u2013Feb"
   }
  ]
 }

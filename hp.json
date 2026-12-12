@@ -601,6 +601,28 @@
    "desc": "Lake at 4,883 m below Bara-lacha La, the source of the Bhaga River",
    "wiki": "Suraj_Tal",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Barot Valley",
+   "cat": "adventure",
+   "lat": 32.0364,
+   "lng": 76.8475,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Uhl river valley of trout streams and treks, reached once only by a funicular trolley",
+   "wiki": "Barot,_Himachal_Pradesh",
+   "best": "Apr\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Kufri",
+   "cat": "adventure",
+   "lat": 31.0979,
+   "lng": 77.2678,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Hill resort above Shimla whose slopes turn into a ski track in winter",
+   "wiki": "Kufri,_India",
+   "best": "Dec\u2013Feb"
   }
  ]
 }

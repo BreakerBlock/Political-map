@@ -604,6 +604,28 @@
    "desc": "Oracles (velichappads) race round the Bhagavathy temple in the Kavu Theendal rite",
    "wiki": "Kodungallur_Bharani_festival",
    "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Payyanur Pavithra Ring",
+   "cat": "arts",
+   "lat": 12.1076,
+   "lng": 75.1944,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Sacred ring of the Payyanur Subrahmanya Swami Temple, once grass, now gold",
+   "wiki": "Payyannur_Pavithra_ring",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nenmara Vallangi Vela",
+   "cat": "festivals",
+   "lat": 10.5934,
+   "lng": 76.6006,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Three-day temple festival with one of Kerala's biggest fireworks shows",
+   "wiki": "Nenmara_Vallanghy_Vela",
+   "best": "Apr"
   }
  ]
 }

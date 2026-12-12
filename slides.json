@@ -414,6 +414,14 @@
     {
      "key": "AR|Bum La Pass",
      "line": "Drive up from Tawang to Bum La on the India\u2013Tibet border."
+    },
+    {
+     "key": "HP|Barot Valley",
+     "line": "Hike the trout streams of the Uhl valley at Barot."
+    },
+    {
+     "key": "HP|Kufri",
+     "line": "Try skiing on Kufri's winter slopes above Shimla."
     }
    ]
   },
@@ -728,6 +736,18 @@
     {
      "key": "RJ|Chandrabhaga Fair, Jhalrapatan",
      "line": "Join pilgrims and cattle traders at the Chandrabhaga Fair, Jhalrapatan."
+    },
+    {
+     "key": "TN|Tyagaraja Aradhana, Thiruvaiyaru",
+     "line": "Hear hundreds of musicians sing the Pancharatna Kritis at Thiruvaiyaru."
+    },
+    {
+     "key": "KL|Nenmara Vallangi Vela",
+     "line": "Stay up for the fireworks of the Nenmara Vallangi Vela."
+    },
+    {
+     "key": "UP|Nauchandi Mela, Meerut",
+     "line": "Stroll Meerut's month-long Nauchandi Mela after dark."
     }
    ]
   },
@@ -1212,6 +1232,18 @@
     {
      "key": "MH|Kanheri Caves",
      "line": "Explore 100-plus Buddhist caves inside a Mumbai national park."
+    },
+    {
+     "key": "MH|Karla Caves",
+     "line": "Step inside the Great Chaitya at Karla, India's largest rock-cut chaitya."
+    },
+    {
+     "key": "KA|Chennakeshava Temple, Somanathapura",
+     "line": "Circle the star-shaped Hoysala temple at Somanathapura."
+    },
+    {
+     "key": "TN|Gingee Fort",
+     "line": "Climb the three-hill citadel of Gingee Fort, UNESCO-listed in 2025."
     }
    ]
   },
@@ -1585,6 +1617,14 @@
     {
      "key": "GA|Mapusa Friday Market",
      "line": "Shop the Friday market at Mapusa for spices, fish and Moira bananas."
+    },
+    {
+     "key": "AP|Banganapalle Mangoes",
+     "line": "Taste the Banganapalle, Andhra's state fruit, at the height of summer."
+    },
+    {
+     "key": "WB|Malda Mangoes",
+     "line": "Eat a Fazli mango in Malda, India's 'Mango City'."
     }
    ]
   },
@@ -1788,6 +1828,14 @@
     {
      "key": "KA|Navalgund Durries",
      "line": "See Navalgund's GI-tagged cotton durries woven on home looms."
+    },
+    {
+     "key": "UP|Kannauj Attar",
+     "line": "Smell attars distilled in copper stills in Kannauj, India's perfume capital."
+    },
+    {
+     "key": "RJ|Sanganeri Block Printing, Sanganer",
+     "line": "Watch hand-block printers and paper makers at work in Sanganer."
     }
    ]
   },

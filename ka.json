@@ -707,6 +707,50 @@
    "desc": "Groundnut fair at the Bull Temple \u2014 farmers offer their first crop to Nandi",
    "wiki": "Kadalekai_Parishe",
    "best": "Nov"
+  },
+  {
+   "name": "Russell Market, Shivajinagar",
+   "cat": "cuisine",
+   "lat": 12.985,
+   "lng": 77.6059,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Bengaluru's 1927 market hall, opened in 1933 and named after T. B. Russell",
+   "wiki": "Russell_Market",
+   "best": "All year"
+  },
+  {
+   "name": "Chitradurga Fort",
+   "cat": "history",
+   "lat": 14.2152,
+   "lng": 76.3953,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hill fort of the Chitradurga Nayakas, built up from the 11th to 18th centuries",
+   "wiki": "Chitradurga_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Durga Temple, Aihole",
+   "cat": "history",
+   "lat": 16.0207,
+   "lng": 75.8819,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Early Chalukya temple of the 7th\u20138th c. with a rare apsidal plan",
+   "wiki": "Durga_temple,_Aihole",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Chennakeshava Temple, Somanathapura",
+   "cat": "history",
+   "lat": 12.2757,
+   "lng": 76.8817,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Star-shaped Hoysala temple of 1258 CE, UNESCO-listed in 2023",
+   "wiki": "Chennakeshava_Temple,_Somanathapura",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

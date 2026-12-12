@@ -337,6 +337,28 @@
    "desc": "1,271 km\u00b2 forest near Bhopal, made a tiger reserve in December 2024",
    "wiki": "Ratapani_Tiger_Reserve",
    "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Morena Gajak",
+   "cat": "cuisine",
+   "lat": 26.5,
+   "lng": 78.0,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Crisp sesame-and-jaggery gajak, which traces its origin to Morena",
+   "wiki": "Morena,_Madhya_Pradesh",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Bateshwar Temples, Morena",
+   "cat": "history",
+   "lat": 26.4271,
+   "lng": 78.1968,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Nearly 200 Gurjara-Pratihara sandstone temples of the 8th\u201310th centuries",
+   "wiki": "Bateshwar_Hindu_temples,_Madhya_Pradesh",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

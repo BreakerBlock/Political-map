@@ -6704,7 +6704,205 @@
    "desc": "Kumaon village at 2,171 m with the Mukteshwar Dham temple and Himalayan views",
    "wiki": "Mukteshwar",
    "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Kannauj Attar",
+   "cat": "arts",
+   "lat": 27.07,
+   "lng": 79.92,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "India's perfume capital: GI-tagged attars distilled in copper deg-and-bhapka stills",
+   "wiki": "Kannauj_Perfume",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sanganeri Block Printing, Sanganer",
+   "cat": "arts",
+   "lat": 26.8221,
+   "lng": 75.7419,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Centuries-old hand block prints, and handmade paper made here since 1728",
+   "wiki": "Sanganer",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dharmavaram Silk Saris",
+   "cat": "arts",
+   "lat": 14.43,
+   "lng": 77.72,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged hand-woven mulberry-silk saris with rich zari borders",
+   "wiki": "Dharmavaram_silk_sari",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Tyagaraja Aradhana, Thiruvaiyaru",
+   "cat": "festivals",
+   "lat": 10.88,
+   "lng": 79.1,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Carnatic musicians sing Tyagaraja's Pancharatna Kritis together at his samadhi",
+   "wiki": "Tyagaraja_Aradhana",
+   "best": "Jan\u2013Feb"
+  },
+  {
+   "name": "Nenmara Vallangi Vela",
+   "cat": "festivals",
+   "lat": 10.5934,
+   "lng": 76.6006,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Three-day temple festival with one of Kerala's biggest fireworks shows",
+   "wiki": "Nenmara_Vallanghy_Vela",
+   "best": "Apr"
+  },
+  {
+   "name": "Nauchandi Mela, Meerut",
+   "cat": "festivals",
+   "lat": 28.9667,
+   "lng": 77.7174,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Month-long fair around the Chandi Devi temple, held each Chaitra since the 1670s",
+   "wiki": "Nauchandi_Mela",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Karla Caves",
+   "cat": "history",
+   "lat": 18.7852,
+   "lng": 73.4706,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Great Chaitya of c. 50\u201370 CE, the largest rock-cut chaitya in India",
+   "wiki": "Karla_Caves",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Barot Valley",
+   "cat": "adventure",
+   "lat": 32.0364,
+   "lng": 76.8475,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Uhl river valley of trout streams and treks, reached once only by a funicular trolley",
+   "wiki": "Barot,_Himachal_Pradesh",
+   "best": "Apr\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Kufri",
+   "cat": "adventure",
+   "lat": 31.0979,
+   "lng": 77.2678,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Hill resort above Shimla whose slopes turn into a ski track in winter",
+   "wiki": "Kufri,_India",
+   "best": "Dec\u2013Feb"
+  },
+  {
+   "name": "Banganapalle Mangoes",
+   "cat": "cuisine",
+   "lat": 15.3167,
+   "lng": 78.2333,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged mango (2017) and the state fruit of Andhra Pradesh",
+   "wiki": "Banganapalle_(mango)",
+   "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Malda Mangoes",
+   "cat": "cuisine",
+   "lat": 25.0119,
+   "lng": 88.1433,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "India's 'Mango City', home of the GI-tagged Fazli mango",
+   "wiki": "Malda_Fazli_Mango",
+   "best": "May\u2013Jul"
+  },
+  {
+   "name": "Chitradurga Fort",
+   "cat": "history",
+   "lat": 14.2152,
+   "lng": 76.3953,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hill fort of the Chitradurga Nayakas, built up from the 11th to 18th centuries",
+   "wiki": "Chitradurga_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Durga Temple, Aihole",
+   "cat": "history",
+   "lat": 16.0207,
+   "lng": 75.8819,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Early Chalukya temple of the 7th\u20138th c. with a rare apsidal plan",
+   "wiki": "Durga_temple,_Aihole",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Gingee Fort",
+   "cat": "history",
+   "lat": 12.2501,
+   "lng": 79.3948,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Three-hill citadel, UNESCO-listed in 2025 with the Maratha Military Landscapes",
+   "wiki": "Gingee_Fort",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Fort Dansborg, Tharangambadi",
+   "cat": "history",
+   "lat": 11.03,
+   "lng": 79.84,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Danish seaside fort built in 1620 under a treaty with the Thanjavur Nayak",
+   "wiki": "Fort_Dansborg",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chennakeshava Temple, Somanathapura",
+   "cat": "history",
+   "lat": 12.2757,
+   "lng": 76.8817,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Star-shaped Hoysala temple of 1258 CE, UNESCO-listed in 2023",
+   "wiki": "Chennakeshava_Temple,_Somanathapura",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Osian Temples",
+   "cat": "history",
+   "lat": 26.7167,
+   "lng": 72.9167,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Desert town with 18 Hindu and Jain temples of the 8th\u201312th centuries",
+   "wiki": "Osian,_Rajasthan",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bateshwar Temples, Morena",
+   "cat": "history",
+   "lat": 26.4271,
+   "lng": 78.1968,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Nearly 200 Gurjara-Pratihara sandstone temples of the 8th\u201310th centuries",
+   "wiki": "Bateshwar_Hindu_temples,_Madhya_Pradesh",
+   "best": "Oct\u2013Mar"
   }
  ],
- "total": 1178
+ "total": 1208
 }
