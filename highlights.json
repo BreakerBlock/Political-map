@@ -6902,7 +6902,205 @@
    "desc": "Nearly 200 Gurjara-Pratihara sandstone temples of the 8th\u201310th centuries",
    "wiki": "Bateshwar_Hindu_temples,_Madhya_Pradesh",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Churdhar Peak",
+   "cat": "adventure",
+   "lat": 30.8763,
+   "lng": 77.4013,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Climb to 3,647 m, the highest point in Sirmaur, through the Churdhar Sanctuary",
+   "wiki": "Churdhar_Sanctuary",
+   "best": "Apr\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Phalut",
+   "cat": "adventure",
+   "lat": 27.2081,
+   "lng": 88.0156,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "3,600 m summit on the Singalila Ridge, West Bengal's second-highest peak, near the Sikkim\u2013Nepal tri-junction",
+   "wiki": "Phalut",
+   "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "Covelong Surfing",
+   "cat": "adventure",
+   "lat": 12.7925,
+   "lng": 80.2531,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Fishing village south of Chennai, one of the few east-coast beaches where people surf",
+   "wiki": "Covelong",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Flying Fox, Neemrana",
+   "cat": "adventure",
+   "lat": 27.9889,
+   "lng": 76.3883,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Five zip lines over the Neemrana Fort Palace on its Aravalli outcrop, open since 2009",
+   "wiki": "Flying_Fox_Neemrana",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Polo Forest",
+   "cat": "scenic",
+   "lat": 23.9851,
+   "lng": 73.2688,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "About 400 km\u00b2 of forest at the foot of the Aravallis, with restored 15th-century Hindu and Jain temples",
+   "wiki": "Polo_Forest",
+   "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Yusmarg",
+   "cat": "scenic",
+   "lat": 33.8333,
+   "lng": 75.3,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadow hill station at 2,396 m, about 53 km south of Srinagar",
+   "wiki": "Yusmarg",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Bhelpuri at Girgaon Chowpatty",
+   "cat": "cuisine",
+   "lat": 18.9511,
+   "lng": 72.8111,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's classic beach for bhelpuri at sundown, and for Ganesh Visarjan",
+   "wiki": "Girgaon_Chowpatty",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mawa Kachori, Jodhpur",
+   "cat": "cuisine",
+   "lat": 26.3,
+   "lng": 73.02,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Jodhpur's own kachori, stuffed with khoa and dry fruits and dipped in sugar syrup",
+   "wiki": "Kachori",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gaya Tilkut",
+   "cat": "cuisine",
+   "lat": 24.75,
+   "lng": 85.0167,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Gaya's famous winter sweet of pounded sesame and jaggery or sugar",
+   "wiki": "Tilkut",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Vikramshila Gangetic Dolphin Sanctuary",
+   "cat": "fauna",
+   "lat": 25.2696,
+   "lng": 87.0263,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "About 60 km of the Ganges, Sultanganj to Kahalgaon, protected for river dolphins since 1991",
+   "wiki": "Vikramshila_Gangetic_Dolphin_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kibber Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 32.2096,
+   "lng": 78.0765,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "2,220 km\u00b2 of Spiti high country with snow leopard, Himalayan wolf and ibex",
+   "wiki": "Kibber_Wildlife_Sanctuary",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Bhigwan Flamingos",
+   "cat": "fauna",
+   "lat": 18.2994,
+   "lng": 74.7544,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Ujani backwaters where up to 1,200 greater flamingos gather, among 230-plus migrant species",
+   "wiki": "Bhigwan",
+   "best": "Dec\u2013Mar"
+  },
+  {
+   "name": "Daroji Sloth Bear Sanctuary",
+   "cat": "fauna",
+   "lat": 15.233,
+   "lng": 76.517,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Boulder-strewn sloth bear sanctuary about 15 km from Hampi",
+   "wiki": "Daroji_Sloth_Bear_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jawai Leopards",
+   "cat": "fauna",
+   "lat": 25.0906,
+   "lng": 73.1494,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Granite hills around western Rajasthan's biggest man-made dam, known for leopards and crocodiles",
+   "wiki": "Jawai_Dam",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Thanjavur Dolls",
+   "cat": "arts",
+   "lat": 10.7869,
+   "lng": 79.1378,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged terracotta dolls weighted at the base, so they bob in a slow dance",
+   "wiki": "Thanjavur_doll",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Paryaya, Udupi",
+   "cat": "festivals",
+   "lat": 13.3322,
+   "lng": 74.7461,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Before dawn on 18 January of even years, the Krishna Matha passes to the next of the eight Ashta Mathas",
+   "wiki": "Paryaya",
+   "best": "Jan"
+  },
+  {
+   "name": "Vairamudi Brahmotsava, Melukote",
+   "cat": "festivals",
+   "lat": 12.6602,
+   "lng": 76.6475,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "13-day temple festival whose diamond crown is worn only on the night procession",
+   "wiki": "Melukote",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Maghi Mela, Sri Muktsar Sahib",
+   "cat": "festivals",
+   "lat": 30.4833,
+   "lng": 74.5167,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Pilgrims bathe at Gurdwara Tuti Gandi Sahib to honour the forty who fell at Muktsar in 1705",
+   "wiki": "Mela_Maghi",
+   "best": "Jan"
   }
  ],
- "total": 1208
+ "total": 1239
 }

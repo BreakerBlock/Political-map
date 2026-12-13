@@ -323,6 +323,39 @@
    "desc": "Plateau fort taken by Sher Shah Suri in 1539, later Man Singh's base",
    "wiki": "Rohtas_Fort,_India",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gaya Tilkut",
+   "cat": "cuisine",
+   "lat": 24.75,
+   "lng": 85.0167,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Gaya's famous winter sweet of pounded sesame and jaggery or sugar",
+   "wiki": "Tilkut",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Vikramshila Gangetic Dolphin Sanctuary",
+   "cat": "fauna",
+   "lat": 25.2696,
+   "lng": 87.0263,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "About 60 km of the Ganges, Sultanganj to Kahalgaon, protected for river dolphins since 1991",
+   "wiki": "Vikramshila_Gangetic_Dolphin_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rajgir Mahotsav",
+   "cat": "festivals",
+   "lat": 25.03,
+   "lng": 85.42,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Three-day dance and music festival held at Rajgir since 1986",
+   "wiki": "Rajgir_Mahotsav",
+   "best": "Nov\u2013Dec"
   }
  ]
 }

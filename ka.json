@@ -751,6 +751,61 @@
    "desc": "Star-shaped Hoysala temple of 1258 CE, UNESCO-listed in 2023",
    "wiki": "Chennakeshava_Temple,_Somanathapura",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Daroji Sloth Bear Sanctuary",
+   "cat": "fauna",
+   "lat": 15.233,
+   "lng": 76.517,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Boulder-strewn sloth bear sanctuary about 15 km from Hampi",
+   "wiki": "Daroji_Sloth_Bear_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Molakalmuru Silk Saris",
+   "cat": "arts",
+   "lat": 14.737,
+   "lng": 76.704,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "GI-tagged (2011) silk saris woven with fruit, animal and flower motifs",
+   "wiki": "Molakalmuru_sari",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Paryaya, Udupi",
+   "cat": "festivals",
+   "lat": 13.3322,
+   "lng": 74.7461,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Before dawn on 18 January of even years, the Krishna Matha passes to the next of the eight Ashta Mathas",
+   "wiki": "Paryaya",
+   "best": "Jan"
+  },
+  {
+   "name": "Vairamudi Brahmotsava, Melukote",
+   "cat": "festivals",
+   "lat": 12.6602,
+   "lng": 76.6475,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "13-day temple festival whose diamond crown is worn only on the night procession",
+   "wiki": "Melukote",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Huttari, Kodagu",
+   "cat": "festivals",
+   "lat": 12.4209,
+   "lng": 75.7397,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Kodava harvest of the 'new rice': a lamp-lit walk to the paddy and a gunshot at full moon",
+   "wiki": "Amma_Kodava",
+   "best": "Nov\u2013Dec"
   }
  ]
 }

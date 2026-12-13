@@ -422,6 +422,22 @@
     {
      "key": "HP|Kufri",
      "line": "Try skiing on Kufri's winter slopes above Shimla."
+    },
+    {
+     "key": "HP|Churdhar Peak",
+     "line": "Climb Churdhar, the 3,647 m crown of Sirmaur."
+    },
+    {
+     "key": "TN|Covelong Surfing",
+     "line": "Catch an east-coast wave at Covelong, south of Chennai."
+    },
+    {
+     "key": "RJ|Flying Fox, Neemrana",
+     "line": "Zip-line over the walls of Neemrana Fort Palace."
+    },
+    {
+     "key": "WB|Phalut",
+     "line": "Walk the Singalila Ridge to Phalut, near where India meets Nepal and Sikkim."
     }
    ]
   },
@@ -748,6 +764,18 @@
     {
      "key": "UP|Nauchandi Mela, Meerut",
      "line": "Stroll Meerut's month-long Nauchandi Mela after dark."
+    },
+    {
+     "key": "KA|Paryaya, Udupi",
+     "line": "Witness the pre-dawn Paryaya handover at Udupi's Krishna Matha."
+    },
+    {
+     "key": "KA|Vairamudi Brahmotsava, Melukote",
+     "line": "See the diamond crown carried through Melukote by night."
+    },
+    {
+     "key": "PB|Maghi Mela, Sri Muktsar Sahib",
+     "line": "Join the pilgrims bathing at Sri Muktsar Sahib for Maghi Mela."
     }
    ]
   },
@@ -926,6 +954,18 @@
     {
      "key": "MH|Velas Turtle Festival",
      "line": "Watch olive ridley hatchlings race to the sea at Velas."
+    },
+    {
+     "key": "BR|Vikramshila Gangetic Dolphin Sanctuary",
+     "line": "Look for Gangetic dolphins on the Ganges between Sultanganj and Kahalgaon."
+    },
+    {
+     "key": "RJ|Jawai Leopards",
+     "line": "Scan the granite hills around Jawai Dam for leopards."
+    },
+    {
+     "key": "MH|Bhigwan Flamingos",
+     "line": "See greater flamingos on the Ujani backwaters at Bhigwan."
     }
    ]
   },
@@ -1625,6 +1665,18 @@
     {
      "key": "WB|Malda Mangoes",
      "line": "Eat a Fazli mango in Malda, India's 'Mango City'."
+    },
+    {
+     "key": "MH|Bhelpuri at Girgaon Chowpatty",
+     "line": "Eat bhelpuri on Girgaon Chowpatty at sundown."
+    },
+    {
+     "key": "RJ|Mawa Kachori, Jodhpur",
+     "line": "Try a syrup-dipped mawa kachori in Jodhpur."
+    },
+    {
+     "key": "BR|Gaya Tilkut",
+     "line": "Crunch fresh sesame tilkut in Gaya in winter."
     }
    ]
   },
@@ -1836,6 +1888,10 @@
     {
      "key": "RJ|Sanganeri Block Printing, Sanganer",
      "line": "Watch hand-block printers and paper makers at work in Sanganer."
+    },
+    {
+     "key": "TN|Thanjavur Dolls",
+     "line": "Watch Thanjavur's base-weighted terracotta dolls bob and sway."
     }
    ]
   },

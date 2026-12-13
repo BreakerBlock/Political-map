@@ -680,6 +680,39 @@
    "desc": "Desert town with 18 Hindu and Jain temples of the 8th\u201312th centuries",
    "wiki": "Osian,_Rajasthan",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Flying Fox, Neemrana",
+   "cat": "adventure",
+   "lat": 27.9889,
+   "lng": 76.3883,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Five zip lines over the Neemrana Fort Palace on its Aravalli outcrop, open since 2009",
+   "wiki": "Flying_Fox_Neemrana",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mawa Kachori, Jodhpur",
+   "cat": "cuisine",
+   "lat": 26.3,
+   "lng": 73.02,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Jodhpur's own kachori, stuffed with khoa and dry fruits and dipped in sugar syrup",
+   "wiki": "Kachori",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jawai Leopards",
+   "cat": "fauna",
+   "lat": 25.0906,
+   "lng": 73.1494,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Granite hills around western Rajasthan's biggest man-made dam, known for leopards and crocodiles",
+   "wiki": "Jawai_Dam",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

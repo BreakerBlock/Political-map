@@ -693,6 +693,28 @@
    "desc": "Danish seaside fort built in 1620 under a treaty with the Thanjavur Nayak",
    "wiki": "Fort_Dansborg",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Covelong Surfing",
+   "cat": "adventure",
+   "lat": 12.7925,
+   "lng": 80.2531,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Fishing village south of Chennai, one of the few east-coast beaches where people surf",
+   "wiki": "Covelong",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Thanjavur Dolls",
+   "cat": "arts",
+   "lat": 10.7869,
+   "lng": 79.1378,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged terracotta dolls weighted at the base, so they bob in a slow dance",
+   "wiki": "Thanjavur_doll",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

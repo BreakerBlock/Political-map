@@ -297,6 +297,17 @@
    "stateCode": "AS",
    "desc": "GI-tagged litchis of Tezpur (2014\u201315)",
    "wiki": "Lychee"
+  },
+  {
+   "name": "Me-Dam-Me-Phi, Charaideo",
+   "cat": "festivals",
+   "lat": 26.9419,
+   "lng": 94.8761,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Tai-Ahom ancestor-worship festival with offerings to the Phi, held on 31 January",
+   "wiki": "Me-Dam-Me-Phi",
+   "best": "Jan"
   }
  ]
 }

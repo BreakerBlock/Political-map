@@ -325,6 +325,28 @@
    "stateCode": "OD",
    "desc": "Palm-leaf manuscripts, patta paintings and temple sculpture; founded in 1932",
    "wiki": "Odisha_State_Museum"
+  },
+  {
+   "name": "Salepur Rasagola",
+   "cat": "cuisine",
+   "lat": 20.4833,
+   "lng": 86.1,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Home town of Bikalananda Kar, the Salepur confectioner who popularised Odisha's rasagola",
+   "wiki": "Salepur",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kandhamal Haldi",
+   "cat": "cuisine",
+   "lat": 20.47,
+   "lng": 84.23,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "GI-tagged turmeric (2019) grown mainly by Kondh farmers around Phulbani",
+   "wiki": "Kandhamal_turmeric",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

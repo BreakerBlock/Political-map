@@ -248,6 +248,17 @@
    "stateCode": "PB",
    "desc": "Founded by Guru Arjan Dev \u2014 the largest sarovar of any gurdwara",
    "wiki": "Gurdwara_Sri_Tarn_Taran_Sahib"
+  },
+  {
+   "name": "Maghi Mela, Sri Muktsar Sahib",
+   "cat": "festivals",
+   "lat": 30.4833,
+   "lng": 74.5167,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Pilgrims bathe at Gurdwara Tuti Gandi Sahib to honour the forty who fell at Muktsar in 1705",
+   "wiki": "Mela_Maghi",
+   "best": "Jan"
   }
  ]
 }

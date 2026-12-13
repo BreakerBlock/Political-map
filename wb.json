@@ -512,6 +512,17 @@
    "desc": "India's 'Mango City', home of the GI-tagged Fazli mango",
    "wiki": "Malda_Fazli_Mango",
    "best": "May\u2013Jul"
+  },
+  {
+   "name": "Phalut",
+   "cat": "adventure",
+   "lat": 27.2081,
+   "lng": 88.0156,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "3,600 m summit on the Singalila Ridge, West Bengal's second-highest peak, near the Sikkim\u2013Nepal tri-junction",
+   "wiki": "Phalut",
+   "best": "Mar\u2013May, Oct\u2013Nov"
   }
  ]
 }

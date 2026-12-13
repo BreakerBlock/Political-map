@@ -266,6 +266,28 @@
    "desc": "High India\u2013Tibet border pass above Tawang, a 1962 battle site; Army permit needed",
    "wiki": "Bum_La_Pass",
    "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Bhalukpong",
+   "cat": "adventure",
+   "lat": 27.0111,
+   "lng": 92.6461,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Gateway town on the Kameng river, known for angling and river rafting",
+   "wiki": "Bhalukpong",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Sessa Orchid Sanctuary",
+   "cat": "fauna",
+   "lat": 27.2,
+   "lng": 92.5,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "About 100 km\u00b2 of forest with more than 200 orchid species",
+   "wiki": "Sessa_Orchid_Sanctuary",
+   "best": "Apr\u2013May"
   }
  ]
 }

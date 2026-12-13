@@ -623,6 +623,28 @@
    "desc": "Hill resort above Shimla whose slopes turn into a ski track in winter",
    "wiki": "Kufri,_India",
    "best": "Dec\u2013Feb"
+  },
+  {
+   "name": "Churdhar Peak",
+   "cat": "adventure",
+   "lat": 30.8763,
+   "lng": 77.4013,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Climb to 3,647 m, the highest point in Sirmaur, through the Churdhar Sanctuary",
+   "wiki": "Churdhar_Sanctuary",
+   "best": "Apr\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Kibber Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 32.2096,
+   "lng": 78.0765,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "2,220 km\u00b2 of Spiti high country with snow leopard, Himalayan wolf and ibex",
+   "wiki": "Kibber_Wildlife_Sanctuary",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

@@ -336,6 +336,28 @@
    "desc": "Meadow at about 2,050 m, the Jammu region's hub for adventure sports",
    "wiki": "Sanasar",
    "best": "Apr\u2013Jun"
+  },
+  {
+   "name": "Yusmarg",
+   "cat": "scenic",
+   "lat": 33.8333,
+   "lng": 75.3,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadow hill station at 2,396 m, about 53 km south of Srinagar",
+   "wiki": "Yusmarg",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Hokersar Wetland",
+   "cat": "fauna",
+   "lat": 34.095,
+   "lng": 74.7075,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Ramsar wetland near Srinagar where hundreds of thousands of waterbirds winter",
+   "wiki": "Hokersar",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

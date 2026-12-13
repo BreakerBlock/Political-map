@@ -952,6 +952,39 @@
    "desc": "Great Chaitya of c. 50\u201370 CE, the largest rock-cut chaitya in India",
    "wiki": "Karla_Caves",
    "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Bhelpuri at Girgaon Chowpatty",
+   "cat": "cuisine",
+   "lat": 18.9511,
+   "lng": 72.8111,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's classic beach for bhelpuri at sundown, and for Ganesh Visarjan",
+   "wiki": "Girgaon_Chowpatty",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jalgaon Bananas",
+   "cat": "cuisine",
+   "lat": 21.0039,
+   "lng": 75.5681,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "The 'Banana city of India', whose GI-tagged bananas make up about two-thirds of Maharashtra's crop",
+   "wiki": "Jalgaon_banana",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bhigwan Flamingos",
+   "cat": "fauna",
+   "lat": 18.2994,
+   "lng": 74.7544,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Ujani backwaters where up to 1,200 greater flamingos gather, among 230-plus migrant species",
+   "wiki": "Bhigwan",
+   "best": "Dec\u2013Mar"
   }
  ]
 }
