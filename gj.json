@@ -482,6 +482,16 @@
    "desc": "About 400 km\u00b2 of forest at the foot of the Aravallis, with restored 15th-century Hindu and Jain temples",
    "wiki": "Polo_Forest",
    "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Khambhat Halvasan",
+   "cat": "cuisine",
+   "lat": 22.3,
+   "lng": 72.62,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Gulf town known for its halvasan sweet and sutarfeni, as well as agate and kites",
+   "wiki": "Khambhat"
   }
  ]
 }

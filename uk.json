@@ -539,6 +539,16 @@
    "desc": "Sanctuary of about 600 km\u00b2 (1986) in the Pithoragarh Himalaya, set up for the musk deer",
    "wiki": "Askot_Musk_Deer_Sanctuary",
    "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Panchachuli Peaks",
+   "cat": "adventure",
+   "lat": 30.2142,
+   "lng": 80.4275,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Five snow peaks of 6,334\u20136,904 m above the Darma valley; the highest was first climbed in 1973",
+   "wiki": "Panchachuli"
   }
  ]
 }

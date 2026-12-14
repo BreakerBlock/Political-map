@@ -626,6 +626,36 @@
    "desc": "Three-day temple festival with one of Kerala's biggest fireworks shows",
    "wiki": "Nenmara_Vallanghy_Vela",
    "best": "Apr"
+  },
+  {
+   "name": "Banasura Hill",
+   "cat": "adventure",
+   "lat": 11.6942,
+   "lng": 75.9081,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "2,073 m peak in Wayanad, about a 3-hour hike on passes from the Meenmutty Falls counter",
+   "wiki": "Banasura_Hill"
+  },
+  {
+   "name": "Banasura Sagar Dam",
+   "cat": "scenic",
+   "lat": 11.67,
+   "lng": 75.9578,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "India's largest earth dam, near Kalpetta, with India's first floating solar plant",
+   "wiki": "Banasura_Sagar_Dam"
+  },
+  {
+   "name": "Ramakkalmedu",
+   "cat": "scenic",
+   "lat": 9.7997,
+   "lng": 77.2372,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Windswept Idukki hilltop with the Kuravan\u2013Kurathi statue and views over Cumbum and Theni",
+   "wiki": "Ramakkalmedu"
   }
  ]
 }

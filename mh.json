@@ -985,6 +985,26 @@
    "desc": "Ujani backwaters where up to 1,200 greater flamingos gather, among 230-plus migrant species",
    "wiki": "Bhigwan",
    "best": "Dec\u2013Mar"
+  },
+  {
+   "name": "Sudhagad",
+   "cat": "adventure",
+   "lat": 18.5388,
+   "lng": 73.3204,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort near Pali, taken by the Marathas in 1657; a 1\u20132 hour climb from Thakurwadi",
+   "wiki": "Sudhagad"
+  },
+  {
+   "name": "Bademiya, Colaba",
+   "cat": "cuisine",
+   "lat": 18.9219,
+   "lng": 72.8346,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Colaba kabab counter set up in 1946, said to have popularised seekh kabab in Mumbai",
+   "wiki": "Bademiya"
   }
  ]
 }

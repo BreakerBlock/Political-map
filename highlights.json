@@ -7100,7 +7100,107 @@
    "desc": "Pilgrims bathe at Gurdwara Tuti Gandi Sahib to honour the forty who fell at Muktsar in 1705",
    "wiki": "Mela_Maghi",
    "best": "Jan"
+  },
+  {
+   "name": "Doodhpathri",
+   "cat": "scenic",
+   "lat": 33.85,
+   "lng": 74.56,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadows at 2,730 m in Budgam, with deodar forest at Tangnar and the Shaliganga river",
+   "wiki": "Doodhpathri"
+  },
+  {
+   "name": "Aharbal Falls",
+   "cat": "scenic",
+   "lat": 33.646,
+   "lng": 74.7807,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "The 'Niagara Falls of Kashmir': the Veshu drops about 25 m through a granite gorge in Kulgam",
+   "wiki": "Aharbal"
+  },
+  {
+   "name": "Panchachuli Peaks",
+   "cat": "adventure",
+   "lat": 30.2142,
+   "lng": 80.4275,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Five snow peaks of 6,334\u20136,904 m above the Darma valley; the highest was first climbed in 1973",
+   "wiki": "Panchachuli"
+  },
+  {
+   "name": "Banasura Hill",
+   "cat": "adventure",
+   "lat": 11.6942,
+   "lng": 75.9081,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "2,073 m peak in Wayanad, about a 3-hour hike on passes from the Meenmutty Falls counter",
+   "wiki": "Banasura_Hill"
+  },
+  {
+   "name": "Yelagiri",
+   "cat": "adventure",
+   "lat": 12.5781,
+   "lng": 78.6407,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "1,410 m hills of 14 hamlets where paragliding and rock climbing are promoted; Punganoor lake",
+   "wiki": "Yelagiri"
+  },
+  {
+   "name": "Jaganmohan Palace Art Gallery",
+   "cat": "arts",
+   "lat": 12.3068,
+   "lng": 76.6499,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "1861 Mysuru palace turned art gallery in 1915, with over 2,000 paintings incl. Raja Ravi Varma's",
+   "wiki": "Jaganmohan_Palace"
+  },
+  {
+   "name": "Rashtriya Manav Sangrahalaya",
+   "cat": "arts",
+   "lat": 23.2323,
+   "lng": 77.3776,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "India's largest ethnographic museum: open-air tribal habitats on about 200 acres of Shyamala Hills",
+   "wiki": "Indira_Gandhi_Rashtriya_Manav_Sangrahalaya"
+  },
+  {
+   "name": "Anokhi Museum of Hand Printing",
+   "cat": "arts",
+   "lat": 26.9927,
+   "lng": 75.8508,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Block-printing museum (2005) in a restored 16th-century haveli near Amber Fort",
+   "wiki": "Anokhi_Museum_of_Hand_Printing"
+  },
+  {
+   "name": "Koshy's",
+   "cat": "cuisine",
+   "lat": 12.9756,
+   "lng": 77.6014,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "St Mark's Road caf\u00e9 since 1940, all huge pillars and large fans",
+   "wiki": "Koshy%27s"
+  },
+  {
+   "name": "Bademiya, Colaba",
+   "cat": "cuisine",
+   "lat": 18.9219,
+   "lng": 72.8346,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Colaba kabab counter set up in 1946, said to have popularised seekh kabab in Mumbai",
+   "wiki": "Bademiya"
   }
  ],
- "total": 1239
+ "total": 1263
 }

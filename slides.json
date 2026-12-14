@@ -438,6 +438,18 @@
     {
      "key": "WB|Phalut",
      "line": "Walk the Singalila Ridge to Phalut, near where India meets Nepal and Sikkim."
+    },
+    {
+     "key": "UK|Panchachuli Peaks",
+     "line": "See all five Panchachuli peaks, 6,334\u20136,904 m, rise over the Darma valley in far-eastern Kumaon."
+    },
+    {
+     "key": "KL|Banasura Hill",
+     "line": "Hike about three hours up Banasura, Wayanad's 2,073 m peak \u2014 passes are limited and the counter shuts at 11 AM."
+    },
+    {
+     "key": "TN|Yelagiri",
+     "line": "Paraglide off the Yelagiri hills, or trek the Swamimalai hills, their highest point."
     }
    ]
   },
@@ -1677,6 +1689,14 @@
     {
      "key": "BR|Gaya Tilkut",
      "line": "Crunch fresh sesame tilkut in Gaya in winter."
+    },
+    {
+     "key": "KA|Koshy's",
+     "line": "Breakfast under the big fans at Koshy's, a Bengaluru institution on St Mark's Road since 1940."
+    },
+    {
+     "key": "MH|Bademiya, Colaba",
+     "line": "Join the late crowd for seekh kababs at Bademiya, Colaba's counter since 1946."
     }
    ]
   },
@@ -1892,6 +1912,18 @@
     {
      "key": "TN|Thanjavur Dolls",
      "line": "Watch Thanjavur's base-weighted terracotta dolls bob and sway."
+    },
+    {
+     "key": "KA|Jaganmohan Palace Art Gallery",
+     "line": "See Raja Ravi Varma originals among 2,000-plus paintings in Mysuru's Jaganmohan Palace."
+    },
+    {
+     "key": "MP|Rashtriya Manav Sangrahalaya",
+     "line": "Wander open-air tribal homes and a coastal village at Bhopal's Manav Sangrahalaya, India's largest ethnographic museum."
+    },
+    {
+     "key": "RJ|Anokhi Museum of Hand Printing",
+     "line": "Watch Jaipur's hand-block printing step by step in a restored haveli below Amber Fort."
     }
    ]
   },

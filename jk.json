@@ -358,6 +358,66 @@
    "desc": "Ramsar wetland near Srinagar where hundreds of thousands of waterbirds winter",
    "wiki": "Hokersar",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Sinthan Top",
+   "cat": "adventure",
+   "lat": 33.5814,
+   "lng": 75.5108,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Pir Panjal pass of about 3,800 m between Kashmir and Kishtwar, snow-capped most of the year",
+   "wiki": "Sinthan_Top"
+  },
+  {
+   "name": "Warwan Valley",
+   "cat": "adventure",
+   "lat": 33.8642,
+   "lng": 75.5353,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "One of J&K's most remote valleys, in Kishtwar, cut off by snow for six or seven months a year",
+   "wiki": "Warwan_Valley"
+  },
+  {
+   "name": "Daksum",
+   "cat": "scenic",
+   "lat": 33.61,
+   "lng": 75.43,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Forest glade at 2,438 m in Anantnag, on the trekking route over Sinthan Top to Kishtwar",
+   "wiki": "Daksum"
+  },
+  {
+   "name": "Doodhpathri",
+   "cat": "scenic",
+   "lat": 33.85,
+   "lng": 74.56,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadows at 2,730 m in Budgam, with deodar forest at Tangnar and the Shaliganga river",
+   "wiki": "Doodhpathri"
+  },
+  {
+   "name": "Aharbal Falls",
+   "cat": "scenic",
+   "lat": 33.646,
+   "lng": 74.7807,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "The 'Niagara Falls of Kashmir': the Veshu drops about 25 m through a granite gorge in Kulgam",
+   "wiki": "Aharbal"
+  },
+  {
+   "name": "Lolab Valley",
+   "cat": "scenic",
+   "lat": 34.4972,
+   "lng": 74.4125,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Kupwara's 'fruit bowl' valley of orchards and deodar, pine and fir forest, with the Kalaroos caves",
+   "wiki": "Lolab_Valley"
   }
  ]
 }

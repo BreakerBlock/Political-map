@@ -715,6 +715,26 @@
    "desc": "GI-tagged terracotta dolls weighted at the base, so they bob in a slow dance",
    "wiki": "Thanjavur_doll",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Yelagiri",
+   "cat": "adventure",
+   "lat": 12.5781,
+   "lng": 78.6407,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "1,410 m hills of 14 hamlets where paragliding and rock climbing are promoted; Punganoor lake",
+   "wiki": "Yelagiri"
+  },
+  {
+   "name": "Marthandam Honey",
+   "cat": "cuisine",
+   "lat": 8.3076,
+   "lng": 77.2218,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Kanyakumari market town famous for honey, GI-tagged in 2023",
+   "wiki": "Marthandam"
   }
  ]
 }

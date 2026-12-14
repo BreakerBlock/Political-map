@@ -288,6 +288,16 @@
    "desc": "About 100 km\u00b2 of forest with more than 200 orchid species",
    "wiki": "Sessa_Orchid_Sanctuary",
    "best": "Apr\u2013May"
+  },
+  {
+   "name": "Dirang",
+   "cat": "adventure",
+   "lat": 27.3622,
+   "lng": 92.2408,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Monastery valley at 1,620 m, home of the National Institute of Mountaineering and Adventure Sports",
+   "wiki": "Dirang"
   }
  ]
 }

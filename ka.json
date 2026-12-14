@@ -806,6 +806,56 @@
    "desc": "Kodava harvest of the 'new rice': a lamp-lit walk to the paddy and a gunshot at full moon",
    "wiki": "Amma_Kodava",
    "best": "Nov\u2013Dec"
+  },
+  {
+   "name": "Kemmangundi",
+   "cat": "scenic",
+   "lat": 13.547,
+   "lng": 75.758,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "1,434 m hill station, once Krishnaraja Wodeyar IV's summer retreat; trek past Shanthi Falls to Z Point",
+   "wiki": "Kemmangundi"
+  },
+  {
+   "name": "Ramadevara Betta Vulture Sanctuary",
+   "cat": "fauna",
+   "lat": 12.7532,
+   "lng": 77.3014,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Rocky sanctuary near Ramanagara for long-billed, Egyptian and white-backed vultures",
+   "wiki": "Ramadevarabetta_Vulture_Sanctuary"
+  },
+  {
+   "name": "Jaganmohan Palace Art Gallery",
+   "cat": "arts",
+   "lat": 12.3068,
+   "lng": 76.6499,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "1861 Mysuru palace turned art gallery in 1915, with over 2,000 paintings incl. Raja Ravi Varma's",
+   "wiki": "Jaganmohan_Palace"
+  },
+  {
+   "name": "Venkatappa Art Gallery",
+   "cat": "arts",
+   "lat": 12.9742,
+   "lng": 77.5961,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Bengaluru gallery (1975) of K. Venkatappa's paintings, plus K. K. Hebbar's collection",
+   "wiki": "Venkatappa_Art_Gallery"
+  },
+  {
+   "name": "Koshy's",
+   "cat": "cuisine",
+   "lat": 12.9756,
+   "lng": 77.6014,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "St Mark's Road caf\u00e9 since 1940, all huge pillars and large fans",
+   "wiki": "Koshy%27s"
   }
  ]
 }

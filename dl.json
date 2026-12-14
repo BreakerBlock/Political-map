@@ -311,6 +311,16 @@
    "desc": "Delhi market near the embassies, known for imported foods and spices",
    "wiki": "INA_Colony",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sanskriti Museums",
+   "cat": "arts",
+   "lat": 28.5385,
+   "lng": 77.1846,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Three museums at Anandagram (1990): everyday art, Indian terracotta and textiles",
+   "wiki": "Sanskriti_Museums"
   }
  ]
 }
