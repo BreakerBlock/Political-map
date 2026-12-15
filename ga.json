@@ -245,6 +245,26 @@
    "desc": "Weekly Friday bazaar of farm produce, spices, fish and local Moira bananas",
    "wiki": "Mapusa",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Reis Magos Fort",
+   "cat": "history",
+   "lat": 15.4969,
+   "lng": 73.8089,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Portuguese fort on the Mandovi estuary, built 1551 and rebuilt 1707; restored and reopened from 2008",
+   "wiki": "Reis_Magos"
+  },
+  {
+   "name": "Shri Shantadurga Temple, Kavlem",
+   "cat": "religious",
+   "lat": 15.3958,
+   "lng": 73.9677,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Ponda's great Shantadurga temple, built under Shahu of the Marathas, 1713\u20131738",
+   "wiki": "Shanta_Durga_Temple"
   }
  ]
 }

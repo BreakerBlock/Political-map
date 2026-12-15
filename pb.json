@@ -259,6 +259,36 @@
    "desc": "Pilgrims bathe at Gurdwara Tuti Gandi Sahib to honour the forty who fell at Muktsar in 1705",
    "wiki": "Mela_Maghi",
    "best": "Jan"
+  },
+  {
+   "name": "Ranjit Sagar Dam",
+   "cat": "scenic",
+   "lat": 32.4425,
+   "lng": 75.7286,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Ravi river dam and reservoir on the Punjab\u2013J&K border, completed in 2001",
+   "wiki": "Ranjit_Sagar_Dam"
+  },
+  {
+   "name": "Ropar Wetland",
+   "cat": "fauna",
+   "lat": 31.02,
+   "lng": 76.5,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Sutlej wetland made in 1952 \u2014 a Ramsar site since 2002, with 154 bird species recorded",
+   "wiki": "Ropar_Wetland"
+  },
+  {
+   "name": "Sanghol",
+   "cat": "history",
+   "lat": 30.7839,
+   "lng": 76.3889,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Archaeological mound near Chandigarh with remains going back to Harappan times",
+   "wiki": "Sanghol"
   }
  ]
 }

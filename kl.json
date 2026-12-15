@@ -656,6 +656,17 @@
    "stateCode": "KL",
    "desc": "Windswept Idukki hilltop with the Kuravan\u2013Kurathi statue and views over Cumbum and Theni",
    "wiki": "Ramakkalmedu"
+  },
+  {
+   "name": "Kottiyoor Vysakha Mahotsavam",
+   "cat": "festivals",
+   "lat": 11.8764,
+   "lng": 75.8542,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "27-day Shiva pilgrimage at the Kottiyoor shrines on the Vavali river",
+   "wiki": "Kottiyoor_Vysakha_Mahotsavam",
+   "best": "May\u2013Jul"
   }
  ]
 }

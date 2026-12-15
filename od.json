@@ -347,6 +347,17 @@
    "desc": "GI-tagged turmeric (2019) grown mainly by Kondh farmers around Phulbani",
    "wiki": "Kandhamal_turmeric",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Nuakhai, Sambalpur",
+   "cat": "festivals",
+   "lat": 21.47,
+   "lng": 83.97,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Western Odisha's new-rice festival \u2014 first grain offered to Samaleswari",
+   "wiki": "Nuakhai",
+   "best": "Aug\u2013Sep"
   }
  ]
 }

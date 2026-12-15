@@ -237,6 +237,27 @@
    "desc": "Meghalaya's oldest sanctuary (1979), in the Garo Hills near Siju Cave",
    "wiki": "Siju_Wildlife_Sanctuary",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Cathedral of Mary Help of Christians, Shillong",
+   "cat": "religious",
+   "lat": 25.5684,
+   "lng": 91.8913,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Laitumkhrah cathedral begun in 1936 after a fire, with 1947 stained glass from Grenoble",
+   "wiki": "Mary_Help_of_Christians_Cathedral,_Shillong"
+  },
+  {
+   "name": "Nohsngithiang (Seven Sisters) Falls",
+   "cat": "scenic",
+   "lat": 25.243,
+   "lng": 91.743,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "315 m seven-stream fall just south of Mawsmai \u2014 it flows only in the rains",
+   "wiki": "Nohsngithiang_Falls",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

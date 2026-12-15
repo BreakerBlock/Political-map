@@ -549,6 +549,27 @@
    "stateCode": "UK",
    "desc": "Five snow peaks of 6,334\u20136,904 m above the Darma valley; the highest was first climbed in 1973",
    "wiki": "Panchachuli"
+  },
+  {
+   "name": "Madhyamaheshwar Trek",
+   "cat": "adventure",
+   "lat": 30.6369,
+   "lng": 79.2161,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Trek to the Panch Kedar Shiva temple at 3,497 m above Gaundar village",
+   "wiki": "Madhyamaheshwar",
+   "best": "Apr\u2013Sep"
+  },
+  {
+   "name": "Rudranath Trek",
+   "cat": "adventure",
+   "lat": 30.5333,
+   "lng": 79.3333,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Panch Kedar temple reached through rhododendron forest and alpine meadows",
+   "wiki": "Rudranath"
   }
  ]
 }

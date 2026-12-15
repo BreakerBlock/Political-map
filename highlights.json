@@ -7200,7 +7200,202 @@
    "stateCode": "MH",
    "desc": "Colaba kabab counter set up in 1946, said to have popularised seekh kabab in Mumbai",
    "wiki": "Bademiya"
+  },
+  {
+   "name": "Reis Magos Fort",
+   "cat": "history",
+   "lat": 15.4969,
+   "lng": 73.8089,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Portuguese fort on the Mandovi estuary, built 1551 and rebuilt 1707; restored and reopened from 2008",
+   "wiki": "Reis_Magos"
+  },
+  {
+   "name": "Shri Shantadurga Temple, Kavlem",
+   "cat": "religious",
+   "lat": 15.3958,
+   "lng": 73.9677,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Ponda's great Shantadurga temple, built under Shahu of the Marathas, 1713\u20131738",
+   "wiki": "Shanta_Durga_Temple"
+  },
+  {
+   "name": "Nohsngithiang (Seven Sisters) Falls",
+   "cat": "scenic",
+   "lat": 25.243,
+   "lng": 91.743,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "315 m seven-stream fall just south of Mawsmai \u2014 it flows only in the rains",
+   "wiki": "Nohsngithiang_Falls",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Talatal Ghar",
+   "cat": "history",
+   "lat": 26.9663,
+   "lng": 94.6247,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Largest Ahom-era monument \u2014 the Rangpur palace completed in 1765 by Rajeswar Singha",
+   "wiki": "Talatal_Ghar"
+  },
+  {
+   "name": "Sivadol, Sivasagar",
+   "cat": "religious",
+   "lat": 26.9883,
+   "lng": 94.6331,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Queen Ambika's 1734 Shiva temple, its 104 ft tower among India's tallest",
+   "wiki": "Sivasagar_Sivadol"
+  },
+  {
+   "name": "Jatinga",
+   "cat": "fauna",
+   "lat": 25.1149,
+   "lng": 92.9437,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Dima Hasao ridge village famed for the mystery of birds falling on foggy monsoon-end nights",
+   "wiki": "Jatinga",
+   "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Laknavaram Lake",
+   "cat": "scenic",
+   "lat": 18.1504,
+   "lng": 80.0696,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "13th-century Kakatiya lake with a hanging bridge across its islands, ~80 km from Warangal",
+   "wiki": "Laknavaram_Lake"
+  },
+  {
+   "name": "Medak Cathedral",
+   "cat": "religious",
+   "lat": 18.0537,
+   "lng": 78.2671,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Consecrated on Christmas Day 1924 \u2014 one of India's largest churches",
+   "wiki": "Medak_Cathedral"
+  },
+  {
+   "name": "Falaknuma Palace",
+   "cat": "history",
+   "lat": 17.3305,
+   "lng": 78.4675,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Nizam's hilltop palace above Hyderabad, 5 km from Charminar \u2014 now a palace hotel",
+   "wiki": "Falaknuma_Palace"
+  },
+  {
+   "name": "McCluskieganj",
+   "cat": "history",
+   "lat": 23.64,
+   "lng": 84.94,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Anglo-Indian homeland founded in 1933 in the forests near Ranchi",
+   "wiki": "McCluskieganj"
+  },
+  {
+   "name": "Sun Temple, Bundu",
+   "cat": "religious",
+   "lat": 23.1817,
+   "lng": 85.5617,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Chariot-shaped Surya temple with 18 wheels and 7 horses, ~40 km from Ranchi",
+   "wiki": "Surya_Temple,_Ranchi"
+  },
+  {
+   "name": "Shanti Stupa, Leh",
+   "cat": "religious",
+   "lat": 34.1736,
+   "lng": 77.5747,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "White peace stupa above Leh, completed 1991 \u2014 best at sunrise or sunset",
+   "wiki": "Shanti_Stupa,_Ladakh"
+  },
+  {
+   "name": "Phugtal Monastery",
+   "cat": "adventure",
+   "lat": 33.2684,
+   "lng": 77.1795,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Trek to a Gelug monastery built into a cliff cave in Zanskar's Lungnak Valley, 52 km from Padum",
+   "wiki": "Phugtal_Monastery"
+  },
+  {
+   "name": "Rangdum",
+   "cat": "scenic",
+   "lat": 34.0558,
+   "lng": 76.3249,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Last village of the Suru Valley at 3,657 m, under its 18th-century monastery",
+   "wiki": "Rangdum"
+  },
+  {
+   "name": "Madhyamaheshwar Trek",
+   "cat": "adventure",
+   "lat": 30.6369,
+   "lng": 79.2161,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Trek to the Panch Kedar Shiva temple at 3,497 m above Gaundar village",
+   "wiki": "Madhyamaheshwar",
+   "best": "Apr\u2013Sep"
+  },
+  {
+   "name": "Aina Mahal, Bhuj",
+   "cat": "arts",
+   "lat": 23.2553,
+   "lng": 69.6688,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Rao Lakhpatji's c. 1750 mirror palace in Bhuj's Darbargadh, a museum since 1977",
+   "wiki": "Aina_Mahal"
+  },
+  {
+   "name": "Nuakhai, Sambalpur",
+   "cat": "festivals",
+   "lat": 21.47,
+   "lng": 83.97,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Western Odisha's new-rice festival \u2014 first grain offered to Samaleswari",
+   "wiki": "Nuakhai",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Kottiyoor Vysakha Mahotsavam",
+   "cat": "festivals",
+   "lat": 11.8764,
+   "lng": 75.8542,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "27-day Shiva pilgrimage at the Kottiyoor shrines on the Vavali river",
+   "wiki": "Kottiyoor_Vysakha_Mahotsavam",
+   "best": "May\u2013Jul"
+  },
+  {
+   "name": "Chappan Dukan, Indore",
+   "cat": "cuisine",
+   "lat": 22.7186,
+   "lng": 75.855,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Indore's food street \u2014 56 shops in ~200 m, open since 1974 and vehicle-free",
+   "wiki": "Chappan_Dukan"
   }
  ],
- "total": 1263
+ "total": 1298
 }

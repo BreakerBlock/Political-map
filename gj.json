@@ -492,6 +492,27 @@
    "stateCode": "GJ",
    "desc": "Gulf town known for its halvasan sweet and sutarfeni, as well as agate and kites",
    "wiki": "Khambhat"
+  },
+  {
+   "name": "Aina Mahal, Bhuj",
+   "cat": "arts",
+   "lat": 23.2553,
+   "lng": 69.6688,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Rao Lakhpatji's c. 1750 mirror palace in Bhuj's Darbargadh, a museum since 1977",
+   "wiki": "Aina_Mahal"
+  },
+  {
+   "name": "Dangs Darbar, Ahwa",
+   "cat": "festivals",
+   "lat": 20.75,
+   "lng": 73.6833,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Three-day tribal fair at Ahwa, the Dangs district town, held at Holi",
+   "wiki": "Dangs_Darbar",
+   "best": "Mar"
   }
  ]
 }

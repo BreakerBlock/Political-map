@@ -856,6 +856,16 @@
    "stateCode": "KA",
    "desc": "St Mark's Road caf\u00e9 since 1940, all huge pillars and large fans",
    "wiki": "Koshy%27s"
+  },
+  {
+   "name": "Museum of Art & Photography, Bengaluru",
+   "cat": "arts",
+   "lat": 12.9745,
+   "lng": 77.5969,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Private art museum opened in 2023 with 20,000+ works",
+   "wiki": "Museum_of_Art_%26_Photography"
   }
  ]
 }

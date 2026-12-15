@@ -308,6 +308,57 @@
    "desc": "Weaving town known for its distinctive silk and cotton saris",
    "wiki": "Narayanpet",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Laknavaram Lake",
+   "cat": "scenic",
+   "lat": 18.1504,
+   "lng": 80.0696,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "13th-century Kakatiya lake with a hanging bridge across its islands, ~80 km from Warangal",
+   "wiki": "Laknavaram_Lake"
+  },
+  {
+   "name": "Medak Cathedral",
+   "cat": "religious",
+   "lat": 18.0537,
+   "lng": 78.2671,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Consecrated on Christmas Day 1924 \u2014 one of India's largest churches",
+   "wiki": "Medak_Cathedral"
+  },
+  {
+   "name": "Falaknuma Palace",
+   "cat": "history",
+   "lat": 17.3305,
+   "lng": 78.4675,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Nizam's hilltop palace above Hyderabad, 5 km from Charminar \u2014 now a palace hotel",
+   "wiki": "Falaknuma_Palace"
+  },
+  {
+   "name": "Pakhal Lake & Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 17.9528,
+   "lng": 80.0014,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Kakatiya-era lake (1213 AD) at the heart of a forest sanctuary set up in 1952",
+   "wiki": "Pakhal_Lake"
+  },
+  {
+   "name": "Eturnagaram Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 18.341,
+   "lng": 80.33,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "812 km\u00b2 Godavari-valley forest that also hosts the Medaram Jatara",
+   "wiki": "Eturnagaram_Wildlife_Sanctuary",
+   "best": "Oct\u2013May"
   }
  ]
 }

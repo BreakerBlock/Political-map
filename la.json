@@ -320,6 +320,46 @@
    "desc": "Gang-Sngon Tsedup festival at a monastery founded in 1515",
    "wiki": "Phyang_Monastery",
    "best": "Tibetan month 1, days 17\u201319"
+  },
+  {
+   "name": "Shanti Stupa, Leh",
+   "cat": "religious",
+   "lat": 34.1736,
+   "lng": 77.5747,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "White peace stupa above Leh, completed 1991 \u2014 best at sunrise or sunset",
+   "wiki": "Shanti_Stupa,_Ladakh"
+  },
+  {
+   "name": "Phugtal Monastery",
+   "cat": "adventure",
+   "lat": 33.2684,
+   "lng": 77.1795,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Trek to a Gelug monastery built into a cliff cave in Zanskar's Lungnak Valley, 52 km from Padum",
+   "wiki": "Phugtal_Monastery"
+  },
+  {
+   "name": "Spituk Monastery",
+   "cat": "religious",
+   "lat": 34.1255,
+   "lng": 77.5263,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "11th-century monastery on a hill ~8 km from Leh; Gustor festival in the 11th Tibetan month",
+   "wiki": "Spituk_Monastery"
+  },
+  {
+   "name": "Rangdum",
+   "cat": "scenic",
+   "lat": 34.0558,
+   "lng": 76.3249,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Last village of the Suru Valley at 3,657 m, under its 18th-century monastery",
+   "wiki": "Rangdum"
   }
  ]
 }

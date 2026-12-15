@@ -235,6 +235,36 @@
    "desc": "Morabadi museum of tribal sculpture, terracotta, arms and everyday objects",
    "wiki": "Tribal_Research_Institute_and_Museum",
    "best": "All year"
+  },
+  {
+   "name": "Topchanchi Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 23.9361,
+   "lng": 86.1922,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Small forest sanctuary near Dhanbad; Topchanchi Lake draws migratory birds in winter",
+   "wiki": "Topchanchi_Wildlife_Sanctuary"
+  },
+  {
+   "name": "McCluskieganj",
+   "cat": "history",
+   "lat": 23.64,
+   "lng": 84.94,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Anglo-Indian homeland founded in 1933 in the forests near Ranchi",
+   "wiki": "McCluskieganj"
+  },
+  {
+   "name": "Sun Temple, Bundu",
+   "cat": "religious",
+   "lat": 23.1817,
+   "lng": 85.5617,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Chariot-shaped Surya temple with 18 wheels and 7 horses, ~40 km from Ranchi",
+   "wiki": "Surya_Temple,_Ranchi"
   }
  ]
 }

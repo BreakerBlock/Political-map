@@ -450,6 +450,14 @@
     {
      "key": "TN|Yelagiri",
      "line": "Paraglide off the Yelagiri hills, or trek the Swamimalai hills, their highest point."
+    },
+    {
+     "key": "LA|Phugtal Monastery",
+     "line": "Trek Zanskar's Lungnak Valley to a monastery built into a cliff-face cave."
+    },
+    {
+     "key": "UK|Madhyamaheshwar Trek",
+     "line": "Trek to the Panch Kedar temple at 3,497 m, open from spring until the snows."
     }
    ]
   },
@@ -788,6 +796,10 @@
     {
      "key": "PB|Maghi Mela, Sri Muktsar Sahib",
      "line": "Join the pilgrims bathing at Sri Muktsar Sahib for Maghi Mela."
+    },
+    {
+     "key": "OD|Nuakhai, Sambalpur",
+     "line": "Taste the season's first rice with western Odisha at Nuakhai, offered first to Samaleswari."
     }
    ]
   },
@@ -978,6 +990,10 @@
     {
      "key": "MH|Bhigwan Flamingos",
      "line": "See greater flamingos on the Ujani backwaters at Bhigwan."
+    },
+    {
+     "key": "AS|Jatinga",
+     "line": "Visit the Dima Hasao ridge famous for the riddle of its falling birds on foggy autumn nights."
     }
    ]
   },
@@ -1145,6 +1161,14 @@
     {
      "key": "HP|Jwalamukhi Temple",
      "line": "See the eternal flames that burn from the rock at Jwalamukhi."
+    },
+    {
+     "key": "AS|Sivadol, Sivasagar",
+     "line": "Stand beneath the 104 ft tower of Queen Ambika's 1734 Shiva temple."
+    },
+    {
+     "key": "LA|Shanti Stupa, Leh",
+     "line": "Climb to the white peace stupa above Leh for sunrise or sunset views."
     }
    ]
   },
@@ -1296,6 +1320,14 @@
     {
      "key": "TN|Gingee Fort",
      "line": "Climb the three-hill citadel of Gingee Fort, UNESCO-listed in 2025."
+    },
+    {
+     "key": "AS|Talatal Ghar",
+     "line": "Explore the Ahom kings' Rangpur palace, completed in 1765 near Sivasagar."
+    },
+    {
+     "key": "TS|Falaknuma Palace",
+     "line": "See the Nizam's hilltop palace above Hyderabad, 5 km from Charminar."
     }
    ]
   },
@@ -1437,6 +1469,14 @@
      "key": "AR|Sangetsar Tso",
      "line": "Drive the Bum La road to a high-altitude lake at 3,708 m.",
      "season": "Apr\u2013Oct"
+    },
+    {
+     "key": "ML|Nohsngithiang (Seven Sisters) Falls",
+     "line": "Watch seven streams plunge 315 m off the Mawsmai cliffs \u2014 only in the monsoon."
+    },
+    {
+     "key": "TS|Laknavaram Lake",
+     "line": "Cross the hanging bridge over a 13th-century Kakatiya lake in Telangana's forests."
     }
    ]
   },
@@ -1697,6 +1737,10 @@
     {
      "key": "MH|Bademiya, Colaba",
      "line": "Join the late crowd for seekh kababs at Bademiya, Colaba's counter since 1946."
+    },
+    {
+     "key": "MP|Chappan Dukan, Indore",
+     "line": "Graze through 56 food shops on Indore's car-free food street, going since 1974."
     }
    ]
   },
@@ -1924,6 +1968,10 @@
     {
      "key": "RJ|Anokhi Museum of Hand Printing",
      "line": "Watch Jaipur's hand-block printing step by step in a restored haveli below Amber Fort."
+    },
+    {
+     "key": "GJ|Aina Mahal, Bhuj",
+     "line": "Step into Rao Lakhpatji's c. 1750 hall of mirrors in Bhuj."
     }
    ]
   },

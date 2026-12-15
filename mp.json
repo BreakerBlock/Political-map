@@ -380,6 +380,26 @@
    "stateCode": "MP",
    "desc": "India's largest ethnographic museum: open-air tribal habitats on about 200 acres of Shyamala Hills",
    "wiki": "Indira_Gandhi_Rashtriya_Manav_Sangrahalaya"
+  },
+  {
+   "name": "Veerangana Durgavati Tiger Reserve",
+   "cat": "fauna",
+   "lat": 23.547,
+   "lng": 79.7286,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "2,339 km\u00b2 in Damoh and Sagar \u2014 sanctuary since 1996, tiger reserve since 2023",
+   "wiki": "Veerangana_Durgavati_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Chappan Dukan, Indore",
+   "cat": "cuisine",
+   "lat": 22.7186,
+   "lng": 75.855,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Indore's food street \u2014 56 shops in ~200 m, open since 1974 and vehicle-free",
+   "wiki": "Chappan_Dukan"
   }
  ]
 }

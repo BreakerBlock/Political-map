@@ -308,6 +308,67 @@
    "desc": "Tai-Ahom ancestor-worship festival with offerings to the Phi, held on 31 January",
    "wiki": "Me-Dam-Me-Phi",
    "best": "Jan"
+  },
+  {
+   "name": "Chandubi Lake",
+   "cat": "scenic",
+   "lat": 25.8798,
+   "lng": 91.4196,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Lake formed by the great earthquake of 12 June 1897, ~64 km from Guwahati; winter migratory birds",
+   "wiki": "Chandubi_Lake"
+  },
+  {
+   "name": "Talatal Ghar",
+   "cat": "history",
+   "lat": 26.9663,
+   "lng": 94.6247,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Largest Ahom-era monument \u2014 the Rangpur palace completed in 1765 by Rajeswar Singha",
+   "wiki": "Talatal_Ghar"
+  },
+  {
+   "name": "Sivadol, Sivasagar",
+   "cat": "religious",
+   "lat": 26.9883,
+   "lng": 94.6331,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Queen Ambika's 1734 Shiva temple, its 104 ft tower among India's tallest",
+   "wiki": "Sivasagar_Sivadol"
+  },
+  {
+   "name": "Raimona National Park",
+   "cat": "fauna",
+   "lat": 26.6597,
+   "lng": 89.9761,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "422 km\u00b2 national park in Bodoland, on Assam's western edge",
+   "wiki": "Raimona_National_Park"
+  },
+  {
+   "name": "Jatinga",
+   "cat": "fauna",
+   "lat": 25.1149,
+   "lng": 92.9437,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Dima Hasao ridge village famed for the mystery of birds falling on foggy monsoon-end nights",
+   "wiki": "Jatinga",
+   "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Digboi",
+   "cat": "history",
+   "lat": 27.38,
+   "lng": 95.63,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Assam's 'Oil City' \u2014 oil well dug in 1866, refinery running since 1901",
+   "wiki": "Digboi"
   }
  ]
 }
