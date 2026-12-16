@@ -523,6 +523,97 @@
    "desc": "3,600 m summit on the Singalila Ridge, West Bengal's second-highest peak, near the Sikkim\u2013Nepal tri-junction",
    "wiki": "Phalut",
    "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "Hazarduari Palace",
+   "cat": "history",
+   "lat": 24.1864,
+   "lng": 88.2687,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Murshidabad's 'palace of a thousand doors' (1829\u201337), now an ASI museum of Nawabi art",
+   "wiki": "Hazarduari_Palace"
+  },
+  {
+   "name": "Cooch Behar Palace",
+   "cat": "history",
+   "lat": 26.3269,
+   "lng": 89.4386,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Italian Renaissance-style palace of the Koch maharajas, begun in 1887, now a museum",
+   "wiki": "Cooch_Behar_Palace"
+  },
+  {
+   "name": "Digha",
+   "cat": "scenic",
+   "lat": 21.6384,
+   "lng": 87.5096,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bengal's favourite sea resort \u2014 a shallow, gently sloping beach lined with casuarinas",
+   "wiki": "Digha",
+   "best": "Oct\u2013Dec"
+  },
+  {
+   "name": "Mandarmani",
+   "cat": "scenic",
+   "lat": 21.6661,
+   "lng": 87.705,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "A 13 km beach billed as India's longest drive-in beach, scuttling with red crabs",
+   "wiki": "Mandarmani"
+  },
+  {
+   "name": "Bakkhali",
+   "cat": "scenic",
+   "lat": 21.5631,
+   "lng": 88.2595,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "White-sand beach by the Sundarbans fringe, with Henry's Island and a mangrove forest",
+   "wiki": "Bakkhali"
+  },
+  {
+   "name": "Mirik Lake",
+   "cat": "scenic",
+   "lat": 26.8894,
+   "lng": 88.1828,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1.25 km hill lake crossed by the 80 m Indreni Pull arch footbridge",
+   "wiki": "Mirik_Lake"
+  },
+  {
+   "name": "Batasia Loop",
+   "cat": "history",
+   "lat": 27.0167,
+   "lng": 88.2471,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1919 spiral of the Darjeeling toy train below Ghum, with a Gorkha war memorial",
+   "wiki": "Batasia_Loop"
+  },
+  {
+   "name": "Ghum Monastery",
+   "cat": "religious",
+   "lat": 27.0117,
+   "lng": 88.2503,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Gelug 'Yellow Hat' monastery at Ghum, home to a 15 ft Maitreya Buddha",
+   "wiki": "Ghum_Monastery"
+  },
+  {
+   "name": "Rishyap",
+   "cat": "scenic",
+   "lat": 27.1122,
+   "lng": 88.6497,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Hamlet at 2,591 m with sweeping Kanchenjunga views; Tiffindara sunrise point 1 km away",
+   "wiki": "Rishyap"
   }
  ]
 }

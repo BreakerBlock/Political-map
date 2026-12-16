@@ -7395,7 +7395,203 @@
    "stateCode": "MP",
    "desc": "Indore's food street \u2014 56 shops in ~200 m, open since 1974 and vehicle-free",
    "wiki": "Chappan_Dukan"
+  },
+  {
+   "name": "Leh Palace",
+   "cat": "history",
+   "lat": 34.1663,
+   "lng": 77.5864,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Sengge Namgyal's nine-storey royal palace (c. 1600) looking down over Leh",
+   "wiki": "Leh_Palace"
+  },
+  {
+   "name": "Kargil War Memorial, Dras",
+   "cat": "history",
+   "lat": 34.4306,
+   "lng": 75.7514,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Army memorial to the 1999 Kargil War \u2014 soldiers' names on a pink sandstone wall (pinned at Dras town)",
+   "wiki": "Kargil_War_Memorial"
+  },
+  {
+   "name": "Hunder sand dunes",
+   "cat": "adventure",
+   "lat": 34.5758,
+   "lng": 77.4948,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Old Nubra capital on the Shyok \u2014 cold-desert sand dunes and Bactrian camels",
+   "wiki": "Hundar,_India"
+  },
+  {
+   "name": "Rewalsar Lake (Tso Pema)",
+   "cat": "religious",
+   "lat": 31.6339,
+   "lng": 76.8333,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lake sacred to Hindus, Sikhs and Buddhists, linked to Padmasambhava; Sisu fair in late Feb\u2013early Mar",
+   "wiki": "Rewalsar_Lake",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Chail",
+   "cat": "history",
+   "lat": 30.9697,
+   "lng": 77.1975,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Patiala maharaja's hill retreat (palace 1891) with what is called the world's highest cricket ground",
+   "wiki": "Chail,_Himachal_Pradesh"
+  },
+  {
+   "name": "Dhankar Monastery",
+   "cat": "religious",
+   "lat": 32.0906,
+   "lng": 78.2119,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Gompa clinging to a ridge at 3,894 m above the Spiti\u2013Pin confluence, once Spiti's capital",
+   "wiki": "Dhankar_Gompa"
+  },
+  {
+   "name": "Sattal",
+   "cat": "fauna",
+   "lat": 29.3483,
+   "lng": 79.5317,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Seven interlinked lakes at 1,370 m in oak and pine forest \u2014 some 500 bird species recorded",
+   "wiki": "Sattal"
+  },
+  {
+   "name": "Ranikhet",
+   "cat": "scenic",
+   "lat": 29.65,
+   "lng": 79.42,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Cantonment hill station at 1,869 m, home of the Kumaon Regiment since 1869",
+   "wiki": "Ranikhet",
+   "best": "Mar\u2013Oct"
+  },
+  {
+   "name": "Mata ni Pachedi",
+   "cat": "arts",
+   "lat": 23.0225,
+   "lng": 72.5714,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "GI-tagged (2023) painted shrine cloths for the Mother Goddess, made by Ahmedabad's Chitara families",
+   "wiki": "Mata_Ni_Pachedi"
+  },
+  {
+   "name": "Pietra dura of Agra",
+   "cat": "arts",
+   "lat": 27.18,
+   "lng": 78.02,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Parchin kari \u2014 gemstones inlaid in white marble, the Taj Mahal's craft, still made in Agra",
+   "wiki": "Pietra_dura"
+  },
+  {
+   "name": "Hazarduari Palace",
+   "cat": "history",
+   "lat": 24.1864,
+   "lng": 88.2687,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Murshidabad's 'palace of a thousand doors' (1829\u201337), now an ASI museum of Nawabi art",
+   "wiki": "Hazarduari_Palace"
+  },
+  {
+   "name": "Cooch Behar Palace",
+   "cat": "history",
+   "lat": 26.3269,
+   "lng": 89.4386,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Italian Renaissance-style palace of the Koch maharajas, begun in 1887, now a museum",
+   "wiki": "Cooch_Behar_Palace"
+  },
+  {
+   "name": "Digha",
+   "cat": "scenic",
+   "lat": 21.6384,
+   "lng": 87.5096,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bengal's favourite sea resort \u2014 a shallow, gently sloping beach lined with casuarinas",
+   "wiki": "Digha",
+   "best": "Oct\u2013Dec"
+  },
+  {
+   "name": "Mirik Lake",
+   "cat": "scenic",
+   "lat": 26.8894,
+   "lng": 88.1828,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1.25 km hill lake crossed by the 80 m Indreni Pull arch footbridge",
+   "wiki": "Mirik_Lake"
+  },
+  {
+   "name": "Batasia Loop",
+   "cat": "history",
+   "lat": 27.0167,
+   "lng": 88.2471,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "1919 spiral of the Darjeeling toy train below Ghum, with a Gorkha war memorial",
+   "wiki": "Batasia_Loop"
+  },
+  {
+   "name": "Ghum Monastery",
+   "cat": "religious",
+   "lat": 27.0117,
+   "lng": 88.2503,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Gelug 'Yellow Hat' monastery at Ghum, home to a 15 ft Maitreya Buddha",
+   "wiki": "Ghum_Monastery"
+  },
+  {
+   "name": "Lachung",
+   "cat": "scenic",
+   "lat": 27.69,
+   "lng": 88.7461,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Mountain village at the Lachen\u2013Lachung confluence, the gateway to Yumthang Valley",
+   "wiki": "Lachung",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Barpeta Satra",
+   "cat": "religious",
+   "lat": 26.32,
+   "lng": 91.0,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Vaishnavite satra founded by Madhabdev in 1583, famed for its Doul Utsav at Holi (pinned at Barpeta town)",
+   "wiki": "Barpeta_Satra",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Gavi",
+   "cat": "fauna",
+   "lat": 9.4405,
+   "lng": 77.1603,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Evergreen forest at 1,036 m in Periyar Tiger Reserve \u2014 250+ bird species, lion-tailed macaques, tent camps",
+   "wiki": "Gavi,_Kerala",
+   "best": "Nov\u2013Mar"
   }
  ],
- "total": 1298
+ "total": 1332
 }

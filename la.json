@@ -360,6 +360,47 @@
    "stateCode": "LA",
    "desc": "Last village of the Suru Valley at 3,657 m, under its 18th-century monastery",
    "wiki": "Rangdum"
+  },
+  {
+   "name": "Leh Palace",
+   "cat": "history",
+   "lat": 34.1663,
+   "lng": 77.5864,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Sengge Namgyal's nine-storey royal palace (c. 1600) looking down over Leh",
+   "wiki": "Leh_Palace"
+  },
+  {
+   "name": "Kargil War Memorial, Dras",
+   "cat": "history",
+   "lat": 34.4306,
+   "lng": 75.7514,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Army memorial to the 1999 Kargil War \u2014 soldiers' names on a pink sandstone wall (pinned at Dras town)",
+   "wiki": "Kargil_War_Memorial"
+  },
+  {
+   "name": "Sarchu",
+   "cat": "adventure",
+   "lat": 32.8833,
+   "lng": 77.5333,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "4,201 m tented halt on the Leh\u2013Manali Highway between Baralacha La and Lachulung La",
+   "wiki": "Sarchu",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Hunder sand dunes",
+   "cat": "adventure",
+   "lat": 34.5758,
+   "lng": 77.4948,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Old Nubra capital on the Shyok \u2014 cold-desert sand dunes and Bactrian camels",
+   "wiki": "Hundar,_India"
   }
  ]
 }

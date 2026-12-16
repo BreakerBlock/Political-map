@@ -369,6 +369,27 @@
    "stateCode": "AS",
    "desc": "Assam's 'Oil City' \u2014 oil well dug in 1866, refinery running since 1901",
    "wiki": "Digboi"
+  },
+  {
+   "name": "Barpeta Satra",
+   "cat": "religious",
+   "lat": 26.32,
+   "lng": 91.0,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Vaishnavite satra founded by Madhabdev in 1583, famed for its Doul Utsav at Holi (pinned at Barpeta town)",
+   "wiki": "Barpeta_Satra",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Tocklai Tea Research Institute",
+   "cat": "cuisine",
+   "lat": 26.75,
+   "lng": 94.22,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Called the world's oldest tea research institute \u2014 founded in 1911 at Jorhat (pinned at the city)",
+   "wiki": "Tocklai_Tea_Research_Institute"
   }
  ]
 }

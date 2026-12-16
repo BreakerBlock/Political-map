@@ -458,6 +458,12 @@
     {
      "key": "UK|Madhyamaheshwar Trek",
      "line": "Trek to the Panch Kedar temple at 3,497 m, open from spring until the snows."
+    },
+    {
+     "key": "LA|Hunder sand dunes",
+     "line": "Ride a double-humped Bactrian camel over the cold-desert dunes of Nubra.",
+     "season": "Jun\u2013Sep",
+     "title": "Camel safari at Hunder"
     }
    ]
   },
@@ -994,6 +1000,17 @@
     {
      "key": "AS|Jatinga",
      "line": "Visit the Dima Hasao ridge famous for the riddle of its falling birds on foggy autumn nights."
+    },
+    {
+     "key": "UK|Sattal",
+     "line": "Birdwatch around seven forest lakes \u2014 some 500 species have been recorded here.",
+     "season": "Oct\u2013Jun",
+     "title": "Birding at Sattal"
+    },
+    {
+     "key": "KL|Gavi",
+     "line": "Camp in a forest tent inside Periyar Tiger Reserve and wake to lion-tailed macaques.",
+     "season": "Nov\u2013Mar"
     }
    ]
   },
@@ -1169,6 +1186,16 @@
     {
      "key": "LA|Shanti Stupa, Leh",
      "line": "Climb to the white peace stupa above Leh for sunrise or sunset views."
+    },
+    {
+     "key": "HP|Dhankar Monastery",
+     "line": "A gompa perched at 3,894 m above the meeting of the Spiti and Pin rivers.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "HP|Rewalsar Lake (Tso Pema)",
+     "line": "A lake holy to Hindus, Sikhs and Buddhists, tied to the legend of Padmasambhava.",
+     "season": "Feb\u2013Mar"
     }
    ]
   },
@@ -1328,6 +1355,26 @@
     {
      "key": "TS|Falaknuma Palace",
      "line": "See the Nizam's hilltop palace above Hyderabad, 5 km from Charminar."
+    },
+    {
+     "key": "LA|Leh Palace",
+     "line": "Climb Sengge Namgyal's nine-storey palace, built around 1600, for the view over Leh.",
+     "title": "Leh Palace at sunset"
+    },
+    {
+     "key": "WB|Hazarduari Palace",
+     "line": "Explore Murshidabad's 'palace of a thousand doors' (1829\u201337), now a museum of Nawabi art.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "WB|Batasia Loop",
+     "line": "Watch the Darjeeling toy train spiral around the 1919 loop below Ghum, with Kanchenjunga behind.",
+     "season": "Oct\u2013May"
+    },
+    {
+     "key": "WB|Cooch Behar Palace",
+     "line": "Walk the Italian Renaissance halls the Koch maharajas began in 1887.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1972,6 +2019,10 @@
     {
      "key": "GJ|Aina Mahal, Bhuj",
      "line": "Step into Rao Lakhpatji's c. 1750 hall of mirrors in Bhuj."
+    },
+    {
+     "key": "GJ|Mata ni Pachedi",
+     "line": "See Ahmedabad's Chitara painters make the GI-tagged shrine cloths of the Mother Goddess."
     }
    ]
   },

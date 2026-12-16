@@ -524,7 +524,8 @@
    "state": "Himachal Pradesh",
    "stateCode": "HP",
    "desc": "High pass on the Leh\u2013Manali Highway where the Chandra and Bhaga rivers begin",
-   "wiki": "Bara-lacha_la"
+   "wiki": "Bara-lacha_la",
+   "best": "Jun\u2013Sep"
   },
   {
    "name": "Kunzum Pass",
@@ -645,6 +646,68 @@
    "desc": "2,220 km\u00b2 of Spiti high country with snow leopard, Himalayan wolf and ibex",
    "wiki": "Kibber_Wildlife_Sanctuary",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Jogini Falls, Vashisht",
+   "cat": "scenic",
+   "lat": 32.2589,
+   "lng": 77.19,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Tiered ~150 ft waterfall above Vashisht's hot-spring village near Manali, with a Jogini Mata shrine",
+   "wiki": "Vashisht,_Himachal_Pradesh"
+  },
+  {
+   "name": "Dalhousie",
+   "cat": "scenic",
+   "lat": 32.53,
+   "lng": 75.98,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Colonial hill station spread over five hills at 1,970 m, named after the Earl of Dalhousie",
+   "wiki": "Dalhousie,_India"
+  },
+  {
+   "name": "Rewalsar Lake (Tso Pema)",
+   "cat": "religious",
+   "lat": 31.6339,
+   "lng": 76.8333,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lake sacred to Hindus, Sikhs and Buddhists, linked to Padmasambhava; Sisu fair in late Feb\u2013early Mar",
+   "wiki": "Rewalsar_Lake",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Chail",
+   "cat": "history",
+   "lat": 30.9697,
+   "lng": 77.1975,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Patiala maharaja's hill retreat (palace 1891) with what is called the world's highest cricket ground",
+   "wiki": "Chail,_Himachal_Pradesh"
+  },
+  {
+   "name": "Dhankar Monastery",
+   "cat": "religious",
+   "lat": 32.0906,
+   "lng": 78.2119,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Gompa clinging to a ridge at 3,894 m above the Spiti\u2013Pin confluence, once Spiti's capital",
+   "wiki": "Dhankar_Gompa"
+  },
+  {
+   "name": "Keylong",
+   "cat": "scenic",
+   "lat": 32.5708,
+   "lng": 77.0317,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lahaul's headquarters on the Bhaga River at 3,080 m, on the Manali\u2013Leh Highway",
+   "wiki": "Kyelang",
+   "best": "May\u2013Jun, Oct"
   }
  ]
 }

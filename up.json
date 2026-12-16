@@ -495,6 +495,16 @@
    "stateCode": "UP",
    "desc": "Founded 1863, now in Lucknow's zoological garden",
    "wiki": "State_Museum,_Lucknow"
+  },
+  {
+   "name": "Pietra dura of Agra",
+   "cat": "arts",
+   "lat": 27.18,
+   "lng": 78.02,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Parchin kari \u2014 gemstones inlaid in white marble, the Taj Mahal's craft, still made in Agra",
+   "wiki": "Pietra_dura"
   }
  ]
 }

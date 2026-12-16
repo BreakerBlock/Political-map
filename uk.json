@@ -570,6 +570,77 @@
    "stateCode": "UK",
    "desc": "Panch Kedar temple reached through rhododendron forest and alpine meadows",
    "wiki": "Rudranath"
+  },
+  {
+   "name": "Sattal",
+   "cat": "fauna",
+   "lat": 29.3483,
+   "lng": 79.5317,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Seven interlinked lakes at 1,370 m in oak and pine forest \u2014 some 500 bird species recorded",
+   "wiki": "Sattal"
+  },
+  {
+   "name": "Naukuchiatal",
+   "cat": "scenic",
+   "lat": 29.32,
+   "lng": 79.59,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "The 'lake of nine corners' at 1,220 m in the Kumaon lake district",
+   "wiki": "Naukuchiatal"
+  },
+  {
+   "name": "Ranikhet",
+   "cat": "scenic",
+   "lat": 29.65,
+   "lng": 79.42,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Cantonment hill station at 1,869 m, home of the Kumaon Regiment since 1869",
+   "wiki": "Ranikhet",
+   "best": "Mar\u2013Oct"
+  },
+  {
+   "name": "Advaita Ashrama, Mayavati",
+   "cat": "religious",
+   "lat": 29.3732,
+   "lng": 80.0613,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Forest ashram founded in 1899 at Vivekananda's wish; home of the Prabuddha Bharata journal",
+   "wiki": "Advaita_Ashrama"
+  },
+  {
+   "name": "Dhanaulti",
+   "cat": "scenic",
+   "lat": 30.45,
+   "lng": 78.25,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Deodar-forest hill station at 2,286 m, 24 km from Mussoorie, with Amber and Dhara eco-parks",
+   "wiki": "Dhanaulti"
+  },
+  {
+   "name": "Kanatal",
+   "cat": "scenic",
+   "lat": 30.4179,
+   "lng": 78.3203,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Quiet Tehri Garhwal hill village on the Chamba\u2013Mussoorie road; heavy winter snow",
+   "wiki": "Kanatal"
+  },
+  {
+   "name": "Chaukori",
+   "cat": "scenic",
+   "lat": 29.8412,
+   "lng": 80.0306,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Kumaon hill station at 2,010 m facing the Panchachuli peaks across pine forest",
+   "wiki": "Chaukori"
   }
  ]
 }

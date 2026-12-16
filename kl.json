@@ -667,6 +667,28 @@
    "desc": "27-day Shiva pilgrimage at the Kottiyoor shrines on the Vavali river",
    "wiki": "Kottiyoor_Vysakha_Mahotsavam",
    "best": "May\u2013Jul"
+  },
+  {
+   "name": "Gavi",
+   "cat": "fauna",
+   "lat": 9.4405,
+   "lng": 77.1603,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Evergreen forest at 1,036 m in Periyar Tiger Reserve \u2014 250+ bird species, lion-tailed macaques, tent camps",
+   "wiki": "Gavi,_Kerala",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Neyyar Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 8.55,
+   "lng": 77.2083,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "128 km\u00b2 sanctuary (1958) below Agasthyamalai, with a mugger crocodile centre",
+   "wiki": "Neyyar_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

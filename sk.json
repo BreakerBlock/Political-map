@@ -270,6 +270,27 @@
    "desc": "A sacred vase is opened at Tashiding; its water level foretells the year ahead",
    "wiki": "Bhumchu",
    "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Lachung",
+   "cat": "scenic",
+   "lat": 27.69,
+   "lng": 88.7461,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Mountain village at the Lachen\u2013Lachung confluence, the gateway to Yumthang Valley",
+   "wiki": "Lachung",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Aritar (Lampokhari Lake)",
+   "cat": "scenic",
+   "lat": 27.1881,
+   "lng": 88.6747,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Hill village with Lampokhari, one of Sikkim's oldest lakes and its only boating lake",
+   "wiki": "Aritar,_Sikkim"
   }
  ]
 }
