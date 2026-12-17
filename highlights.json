@@ -7591,7 +7591,207 @@
    "desc": "Evergreen forest at 1,036 m in Periyar Tiger Reserve \u2014 250+ bird species, lion-tailed macaques, tent camps",
    "wiki": "Gavi,_Kerala",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Erode Turmeric",
+   "cat": "cuisine",
+   "lat": 11.3409,
+   "lng": 77.7171,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "'Turmeric City' \u2014 GI-tagged (2019) high-curcumin turmeric traded in Erode's regulated markets",
+   "wiki": "Erode_turmeric"
+  },
+  {
+   "name": "Basanta Utsav, Santiniketan",
+   "cat": "festivals",
+   "lat": 23.6833,
+   "lng": 87.6833,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Tagore's spring festival, held since 1923 \u2014 songs and dances, then colours on Dol Purnima",
+   "wiki": "Basanta_Utsab"
+  },
+  {
+   "name": "Rath Yatra, Ahmedabad",
+   "cat": "festivals",
+   "lat": 23.0114,
+   "lng": 72.5809,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "India's third-largest Rath Yatra, out of the Jagannath Temple since 1878 on a 14-km route led by elephants",
+   "wiki": "Rath_Yatra_(Ahmedabad)"
+  },
+  {
+   "name": "Sindhudurg Fort",
+   "cat": "history",
+   "lat": 16.0438,
+   "lng": 73.4614,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Shivaji's sea fort on Khurte island off Malvan (1664\u201367), UNESCO World Heritage since 2025",
+   "wiki": "Sindhudurg_Fort"
+  },
+  {
+   "name": "Murud-Janjira",
+   "cat": "history",
+   "lat": 18.2996,
+   "lng": 72.9644,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Oval Siddi island fort off Murud with 26 artillery towers, held against repeated invasions",
+   "wiki": "Murud-Janjira"
+  },
+  {
+   "name": "Morjim Beach",
+   "cat": "fauna",
+   "lat": 15.6294,
+   "lng": 73.7358,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "North Goa beach where endangered olive ridley sea turtles nest and hatch",
+   "wiki": "Morjim"
+  },
+  {
+   "name": "Gurdwara Ber Sahib, Sultanpur Lodhi",
+   "cat": "religious",
+   "lat": 31.2165,
+   "lng": 75.185,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "On the Kali Bein, where Guru Nanak emerged in 1499 saying 'There is no Hindu, there is no Muslim'",
+   "wiki": "Gurdwara_Sri_Ber_Sahib"
+  },
+  {
+   "name": "Tomb of Ibrahim Lodi, Panipat",
+   "cat": "history",
+   "lat": 29.39,
+   "lng": 76.97,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Tomb of the last Lodi sultan, killed by Babur at the First Battle of Panipat in 1526",
+   "wiki": "Tomb_of_Ibrahim_Lodi"
+  },
+  {
+   "name": "Jubilee Park, Jamshedpur",
+   "cat": "scenic",
+   "lat": 22.81,
+   "lng": 86.1952,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "200-acre gift from Tata Steel (1958), inspired by Mysore's Brindavan Gardens",
+   "wiki": "Jubilee_Park,_Jamshedpur"
+  },
+  {
+   "name": "Simhastha Kumbh, Ujjain",
+   "cat": "festivals",
+   "lat": 23.1667,
+   "lng": 75.7833,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Ujjain's Kumbh Mela on the Shipra, held once in 12 years \u2014 the next is in 2028",
+   "wiki": "Ujjain_Simhastha"
+  },
+  {
+   "name": "Nashik Kumbh Mela (Simhastha)",
+   "cat": "festivals",
+   "lat": 19.9975,
+   "lng": 73.7898,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Kumbh on the Godavari at Ramkund and Trimbak, once in 12 years \u2014 the 2027 edition runs Oct 2026 to Jul 2027",
+   "wiki": "Nashik-Trimbakeshwar_Simhastha"
+  },
+  {
+   "name": "Tiruvarur Chariot Festival",
+   "cat": "festivals",
+   "lat": 10.7761,
+   "lng": 79.6335,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Asia's largest temple chariot \u2014 300 tonnes, 29 m tall \u2014 hauled around the Thyagaraja Temple",
+   "wiki": "Thyagaraja_Temple,_Tiruvarur"
+  },
+  {
+   "name": "Ganeshotsav at Dagdusheth, Pune",
+   "cat": "festivals",
+   "lat": 18.5164,
+   "lng": 73.8561,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Pune's most famous Ganpati, built by sweet-seller Dagdusheth Halwai \u2014 the heart of the city's Ganeshotsav",
+   "wiki": "Dagadusheth_Halwai_Ganapati_Temple"
+  },
+  {
+   "name": "Kalighat Kali Temple",
+   "cat": "religious",
+   "lat": 22.52,
+   "lng": 88.3419,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "One of the 51 Shakti Pithas; the present temple was completed in 1809",
+   "wiki": "Kalighat_Temple"
+  },
+  {
+   "name": "Edakkal Caves",
+   "cat": "history",
+   "lat": 11.6247,
+   "lng": 76.2358,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Rock-shelter petroglyphs believed to date back to 6,000 BCE, high on Ambukutty Mala near Sultan Bathery",
+   "wiki": "Edakkal_caves"
+  },
+  {
+   "name": "Kuldhara",
+   "cat": "history",
+   "lat": 26.87,
+   "lng": 70.785,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Paliwal Brahmin village founded in the 13th century and mysteriously abandoned by the early 1800s",
+   "wiki": "Kuldhara"
+  },
+  {
+   "name": "Kalo Dungar",
+   "cat": "scenic",
+   "lat": 23.9342,
+   "lng": 69.8139,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Kutch's highest point (462 m), crowned by a 400-year-old Dattatreya temple",
+   "wiki": "Kalo_Dungar"
+  },
+  {
+   "name": "Mawsynram",
+   "cat": "scenic",
+   "lat": 25.2989,
+   "lng": 91.5814,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Reputedly the wettest place on Earth \u2014 over 11,000 mm of rain a year",
+   "wiki": "Mawsynram"
+  },
+  {
+   "name": "Bahu Fort, Jammu",
+   "cat": "history",
+   "lat": 32.7261,
+   "lng": 74.8803,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Fort on the rocky left bank of the Tawi, home to the Bawe Wali Mata temple",
+   "wiki": "Bahu_Fort"
+  },
+  {
+   "name": "Devrani-Jethani Temples, Tala",
+   "cat": "history",
+   "lat": 21.9067,
+   "lng": 82.0258,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "5th\u20136th-century temples said to be built by two queens, with a 7-ft, 5-tonne Rudra Shiva",
+   "wiki": "Tala,_Chhattisgarh"
   }
  ],
- "total": 1332
+ "total": 1360
 }

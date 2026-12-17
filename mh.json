@@ -1005,6 +1005,50 @@
    "stateCode": "MH",
    "desc": "Colaba kabab counter set up in 1946, said to have popularised seekh kabab in Mumbai",
    "wiki": "Bademiya"
+  },
+  {
+   "name": "Sindhudurg Fort",
+   "cat": "history",
+   "lat": 16.0438,
+   "lng": 73.4614,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Shivaji's sea fort on Khurte island off Malvan (1664\u201367), UNESCO World Heritage since 2025",
+   "wiki": "Sindhudurg_Fort",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Murud-Janjira",
+   "cat": "history",
+   "lat": 18.2996,
+   "lng": 72.9644,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Oval Siddi island fort off Murud with 26 artillery towers, held against repeated invasions",
+   "wiki": "Murud-Janjira",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Nashik Kumbh Mela (Simhastha)",
+   "cat": "festivals",
+   "lat": 19.9975,
+   "lng": 73.7898,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Kumbh on the Godavari at Ramkund and Trimbak, once in 12 years \u2014 the 2027 edition runs Oct 2026 to Jul 2027",
+   "wiki": "Nashik-Trimbakeshwar_Simhastha",
+   "best": "Nov\u2013Jul"
+  },
+  {
+   "name": "Ganeshotsav at Dagdusheth, Pune",
+   "cat": "festivals",
+   "lat": 18.5164,
+   "lng": 73.8561,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Pune's most famous Ganpati, built by sweet-seller Dagdusheth Halwai \u2014 the heart of the city's Ganeshotsav",
+   "wiki": "Dagadusheth_Halwai_Ganapati_Temple",
+   "best": "Aug\u2013Sep"
   }
  ]
 }

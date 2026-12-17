@@ -261,6 +261,28 @@
    "desc": "23 galleries of Haryana heritage: folk instruments, manuscripts, ornaments",
    "wiki": "Dharohar_Museum",
    "best": "All year"
+  },
+  {
+   "name": "Tomb of Ibrahim Lodi, Panipat",
+   "cat": "history",
+   "lat": 29.39,
+   "lng": 76.97,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Tomb of the last Lodi sultan, killed by Babur at the First Battle of Panipat in 1526",
+   "wiki": "Tomb_of_Ibrahim_Lodi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Firoz Shah Palace Complex, Hisar",
+   "cat": "history",
+   "lat": 29.1663,
+   "lng": 75.7206,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Firoz Shah Tughlaq's palace complex (begun 1354) with the red-sandstone Lat ki Masjid",
+   "wiki": "Firoz_Shah_palace_complex",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

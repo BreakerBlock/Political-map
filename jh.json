@@ -265,6 +265,28 @@
    "stateCode": "JH",
    "desc": "Chariot-shaped Surya temple with 18 wheels and 7 horses, ~40 km from Ranchi",
    "wiki": "Surya_Temple,_Ranchi"
+  },
+  {
+   "name": "Jubilee Park, Jamshedpur",
+   "cat": "scenic",
+   "lat": 22.81,
+   "lng": 86.1952,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "200-acre gift from Tata Steel (1958), inspired by Mysore's Brindavan Gardens",
+   "wiki": "Jubilee_Park,_Jamshedpur",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dimna Lake",
+   "cat": "scenic",
+   "lat": 22.8631,
+   "lng": 86.2616,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Tata Steel reservoir (1944) below the Dalma hills, 15 km from Jamshedpur",
+   "wiki": "Dimna_Lake",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

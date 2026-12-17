@@ -418,6 +418,17 @@
    "stateCode": "JK",
    "desc": "Kupwara's 'fruit bowl' valley of orchards and deodar, pine and fir forest, with the Kalaroos caves",
    "wiki": "Lolab_Valley"
+  },
+  {
+   "name": "Bahu Fort, Jammu",
+   "cat": "history",
+   "lat": 32.7261,
+   "lng": 74.8803,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Fort on the rocky left bank of the Tawi, home to the Bawe Wali Mata temple",
+   "wiki": "Bahu_Fort",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

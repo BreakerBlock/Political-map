@@ -806,6 +806,27 @@
     {
      "key": "OD|Nuakhai, Sambalpur",
      "line": "Taste the season's first rice with western Odisha at Nuakhai, offered first to Samaleswari."
+    },
+    {
+     "key": "MH|Nashik Kumbh Mela (Simhastha)",
+     "line": "Join the once-in-12-years Kumbh on the Godavari \u2014 the 2027 edition runs until July.",
+     "season": "Nov\u2013Jul",
+     "title": "Kumbh Mela, Nashik"
+    },
+    {
+     "key": "GJ|Rath Yatra, Ahmedabad",
+     "line": "Elephants lead Lord Jagannath's chariots through old Ahmedabad.",
+     "season": "Jun\u2013Jul"
+    },
+    {
+     "key": "WB|Basanta Utsav, Santiniketan",
+     "line": "Greet spring with Tagore's songs, dances and a riot of colour.",
+     "season": "Feb\u2013Mar"
+    },
+    {
+     "key": "TN|Tiruvarur Chariot Festival",
+     "line": "Watch thousands haul Asia's largest temple chariot round Tiruvarur.",
+     "season": "Apr\u2013May"
     }
    ]
   },
@@ -1011,6 +1032,12 @@
      "key": "KL|Gavi",
      "line": "Camp in a forest tent inside Periyar Tiger Reserve and wake to lion-tailed macaques.",
      "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "GA|Morjim Beach",
+     "line": "Look for olive ridley turtle nests on a quiet North Goa beach.",
+     "season": "Nov\u2013Mar",
+     "title": "Turtle beach, Morjim"
     }
    ]
   },
@@ -1196,6 +1223,11 @@
      "key": "HP|Rewalsar Lake (Tso Pema)",
      "line": "A lake holy to Hindus, Sikhs and Buddhists, tied to the legend of Padmasambhava.",
      "season": "Feb\u2013Mar"
+    },
+    {
+     "key": "WB|Kalighat Kali Temple",
+     "line": "Queue with Kolkata's devotees at one of the 51 Shakti Pithas.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1375,6 +1407,22 @@
      "key": "WB|Cooch Behar Palace",
      "line": "Walk the Italian Renaissance halls the Koch maharajas began in 1887.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MH|Sindhudurg Fort",
+     "line": "Take the boat from Malvan to Shivaji's sea fort on Khurte island.",
+     "season": "Oct\u2013May",
+     "title": "Shivaji's sea fort, Sindhudurg"
+    },
+    {
+     "key": "RJ|Kuldhara",
+     "line": "Wander the empty lanes of the Paliwal village abandoned two centuries ago.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "KL|Edakkal Caves",
+     "line": "Climb Ambukutty Mala to rock carvings believed to be 8,000 years old.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1524,6 +1572,12 @@
     {
      "key": "TS|Laknavaram Lake",
      "line": "Cross the hanging bridge over a 13th-century Kakatiya lake in Telangana's forests."
+    },
+    {
+     "key": "ML|Mawsynram",
+     "line": "Feel the monsoon at its wildest in the wettest place on Earth.",
+     "season": "Jun\u2013Sep",
+     "title": "Monsoon at Mawsynram"
     }
    ]
   },

@@ -523,6 +523,28 @@
    "stateCode": "GJ",
    "desc": "GI-tagged (2023) painted shrine cloths for the Mother Goddess, made by Ahmedabad's Chitara families",
    "wiki": "Mata_Ni_Pachedi"
+  },
+  {
+   "name": "Rath Yatra, Ahmedabad",
+   "cat": "festivals",
+   "lat": 23.0114,
+   "lng": 72.5809,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "India's third-largest Rath Yatra, out of the Jagannath Temple since 1878 on a 14-km route led by elephants",
+   "wiki": "Rath_Yatra_(Ahmedabad)",
+   "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Kalo Dungar",
+   "cat": "scenic",
+   "lat": 23.9342,
+   "lng": 69.8139,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Kutch's highest point (462 m), crowned by a 400-year-old Dattatreya temple",
+   "wiki": "Kalo_Dungar",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

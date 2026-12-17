@@ -265,6 +265,28 @@
    "stateCode": "GA",
    "desc": "Ponda's great Shantadurga temple, built under Shahu of the Marathas, 1713\u20131738",
    "wiki": "Shanta_Durga_Temple"
+  },
+  {
+   "name": "Naval Aviation Museum, Goa",
+   "cat": "arts",
+   "lat": 15.3747,
+   "lng": 73.8385,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "The Indian Navy's air arm story at Bogmalo (opened 1998) \u2014 a Sea Harrier, a Super Constellation and more",
+   "wiki": "Naval_Aviation_Museum_(Goa)",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Morjim Beach",
+   "cat": "fauna",
+   "lat": 15.6294,
+   "lng": 73.7358,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "North Goa beach where endangered olive ridley sea turtles nest and hatch",
+   "wiki": "Morjim",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

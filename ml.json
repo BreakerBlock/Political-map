@@ -258,6 +258,17 @@
    "desc": "315 m seven-stream fall just south of Mawsmai \u2014 it flows only in the rains",
    "wiki": "Nohsngithiang_Falls",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Mawsynram",
+   "cat": "scenic",
+   "lat": 25.2989,
+   "lng": 91.5814,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Reputedly the wettest place on Earth \u2014 over 11,000 mm of rain a year",
+   "wiki": "Mawsynram",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

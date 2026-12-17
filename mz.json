@@ -207,6 +207,16 @@
    "desc": "Ridge-top town ringed by hills; its name means \"Bridge of Stone\"",
    "wiki": "Lunglei",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Thalfavang Kut, Hmuifang",
+   "cat": "festivals",
+   "lat": 23.45,
+   "lng": 92.7578,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Mizo festival of Cheraw bamboo dances and other Mizo dances on the Hmuifang hilltop (1,619 m)",
+   "wiki": "Hmuifang"
   }
  ]
 }

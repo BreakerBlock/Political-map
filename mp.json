@@ -400,6 +400,17 @@
    "stateCode": "MP",
    "desc": "Indore's food street \u2014 56 shops in ~200 m, open since 1974 and vehicle-free",
    "wiki": "Chappan_Dukan"
+  },
+  {
+   "name": "Simhastha Kumbh, Ujjain",
+   "cat": "festivals",
+   "lat": 23.1667,
+   "lng": 75.7833,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Ujjain's Kumbh Mela on the Shipra, held once in 12 years \u2014 the next is in 2028",
+   "wiki": "Ujjain_Simhastha",
+   "best": "Apr\u2013May"
   }
  ]
 }

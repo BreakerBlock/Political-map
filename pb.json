@@ -289,6 +289,39 @@
    "stateCode": "PB",
    "desc": "Archaeological mound near Chandigarh with remains going back to Harappan times",
    "wiki": "Sanghol"
+  },
+  {
+   "name": "Jagatjit Palace, Kapurthala",
+   "cat": "history",
+   "lat": 31.3725,
+   "lng": 75.3928,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Maharaja Jagatjit Singh's palace at Kapurthala, now home to Sainik School Kapurthala",
+   "wiki": "Sainik_School,_Kapurthala",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gurdwara Ber Sahib, Sultanpur Lodhi",
+   "cat": "religious",
+   "lat": 31.2165,
+   "lng": 75.185,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "On the Kali Bein, where Guru Nanak emerged in 1499 saying 'There is no Hindu, there is no Muslim'",
+   "wiki": "Gurdwara_Sri_Ber_Sahib",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kanjli Wetland",
+   "cat": "fauna",
+   "lat": 31.42,
+   "lng": 75.37,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Ramsar site (2002) on the Kali Bein, created by 1870 headworks \u2014 winter pintail, teal and wigeon",
+   "wiki": "Kanjli_Wetland",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

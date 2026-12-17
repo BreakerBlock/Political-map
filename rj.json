@@ -723,6 +723,17 @@
    "stateCode": "RJ",
    "desc": "Block-printing museum (2005) in a restored 16th-century haveli near Amber Fort",
    "wiki": "Anokhi_Museum_of_Hand_Printing"
+  },
+  {
+   "name": "Kuldhara",
+   "cat": "history",
+   "lat": 26.87,
+   "lng": 70.785,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Paliwal Brahmin village founded in the 13th century and mysteriously abandoned by the early 1800s",
+   "wiki": "Kuldhara",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

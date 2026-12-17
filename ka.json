@@ -866,6 +866,17 @@
    "stateCode": "KA",
    "desc": "Private art museum opened in 2023 with 20,000+ works",
    "wiki": "Museum_of_Art_%26_Photography"
+  },
+  {
+   "name": "Madhugiri Fort Climb",
+   "cat": "adventure",
+   "lat": 13.6667,
+   "lng": 77.2167,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Steep climb to a Vijayanagara-era fort on what is called Asia's second-largest monolith",
+   "wiki": "Madhugiri",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

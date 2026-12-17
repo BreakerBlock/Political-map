@@ -735,6 +735,28 @@
    "stateCode": "TN",
    "desc": "Kanyakumari market town famous for honey, GI-tagged in 2023",
    "wiki": "Marthandam"
+  },
+  {
+   "name": "Erode Turmeric",
+   "cat": "cuisine",
+   "lat": 11.3409,
+   "lng": 77.7171,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "'Turmeric City' \u2014 GI-tagged (2019) high-curcumin turmeric traded in Erode's regulated markets",
+   "wiki": "Erode_turmeric",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Tiruvarur Chariot Festival",
+   "cat": "festivals",
+   "lat": 10.7761,
+   "lng": 79.6335,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Asia's largest temple chariot \u2014 300 tonnes, 29 m tall \u2014 hauled around the Thyagaraja Temple",
+   "wiki": "Thyagaraja_Temple,_Tiruvarur",
+   "best": "Apr\u2013May"
   }
  ]
 }

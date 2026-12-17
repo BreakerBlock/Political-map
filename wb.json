@@ -614,6 +614,28 @@
    "stateCode": "WB",
    "desc": "Hamlet at 2,591 m with sweeping Kanchenjunga views; Tiffindara sunrise point 1 km away",
    "wiki": "Rishyap"
+  },
+  {
+   "name": "Basanta Utsav, Santiniketan",
+   "cat": "festivals",
+   "lat": 23.6833,
+   "lng": 87.6833,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Tagore's spring festival, held since 1923 \u2014 songs and dances, then colours on Dol Purnima",
+   "wiki": "Basanta_Utsab",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Kalighat Kali Temple",
+   "cat": "religious",
+   "lat": 22.52,
+   "lng": 88.3419,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "One of the 51 Shakti Pithas; the present temple was completed in 1809",
+   "wiki": "Kalighat_Temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

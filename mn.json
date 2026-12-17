@@ -225,6 +225,17 @@
    "desc": "Manipur's highest peak (2,994 m), climbed from Viswema via Dz\u00fckou Valley",
    "wiki": "Mount_Temp\u00fc",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Kachai Lemon, Ukhrul",
+   "cat": "cuisine",
+   "lat": 25.2414,
+   "lng": 94.2728,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "GI-tagged lemon of Kachai, a hill village where every household grows lemon trees",
+   "wiki": "Kachai",
+   "best": "Oct\u2013Mar"
   }
  ]
 }
