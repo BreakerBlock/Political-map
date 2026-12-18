@@ -217,6 +217,39 @@
    "stateCode": "MZ",
    "desc": "Mizo festival of Cheraw bamboo dances and other Mizo dances on the Hmuifang hilltop (1,619 m)",
    "wiki": "Hmuifang"
+  },
+  {
+   "name": "Thorangtlang Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 23.3,
+   "lng": 92.55,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Lunglei-district sanctuary (2002) \u2014 tiger, leopard, gaur, hoolock gibbon and great hornbill",
+   "wiki": "Thorangtlang_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Tawi Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 23.535,
+   "lng": 92.95,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Small hill sanctuary (2001) \u2014 sun bear, serow, hoolock gibbon and the Bhutan peacock-pheasant",
+   "wiki": "Tawi_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Pualreng Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.136,
+   "lng": 92.838,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Kolasib sanctuary (2004) \u2014 hoolock gibbon, binturong, pangolin and 100+ bird species",
+   "wiki": "Pualreng_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

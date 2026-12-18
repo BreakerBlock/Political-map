@@ -636,6 +636,28 @@
    "desc": "One of the 51 Shakti Pithas; the present temple was completed in 1809",
    "wiki": "Kalighat_Temple",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Shantipuri Sarees, Shantipur",
+   "cat": "arts",
+   "lat": 23.25,
+   "lng": 88.43,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "GI-tagged fine handloom cotton sarees of Nadia, with weaving records reaching back to 1409",
+   "wiki": "Shantipuri_sari",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dokra Village, Bikna",
+   "cat": "arts",
+   "lat": 23.2554,
+   "lng": 87.0923,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bankura village where ~36 families cast dokra figures by the lost-wax method",
+   "wiki": "Bikna",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

@@ -154,6 +154,17 @@
    "desc": "97 km\u00b2 sanctuary with Satmalia Deer Park and Vasona Lion Safari",
    "wiki": "Dadra_and_Nagar_Haveli_Wildlife_Sanctuary",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Fort St. Anthony of Simbor",
+   "cat": "history",
+   "lat": 20.763,
+   "lng": 71.1515,
+   "state": "Dadra & Nagar Haveli and Daman & Diu",
+   "stateCode": "DH",
+   "desc": "Portuguese islet fort (1722) east of Diu \u2014 its garrison was the last in Portuguese India to surrender, 1961",
+   "wiki": "Fort_St._Anthony_of_Simbor",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

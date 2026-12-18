@@ -196,6 +196,39 @@
    "desc": "White Napoleon III-era monument in Bharathi Park, marking the town's water supply",
    "wiki": "Aayi_Mandapam",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Lok Niwas (Raj Nivas), Puducherry",
+   "cat": "history",
+   "lat": 11.9348,
+   "lng": 79.8346,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "French governors' residence founded in 1738, razed by the British in 1761 and rebuilt from 1766",
+   "wiki": "Lok_Niwas,_Pondicherry",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Old Lighthouse, Puducherry",
+   "cat": "history",
+   "lat": 11.933,
+   "lng": 79.8356,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "French-era stone tower on the promenade, first lit on 1 Sep 1836",
+   "wiki": "Pondicherry_Lighthouse",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Varadharaja Perumal Temple, Puducherry",
+   "cat": "religious",
+   "lat": 11.9408,
+   "lng": 79.83,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Vishnu temple first built under the Cholas in the 11th century; 10-day Brahmotsavam in Chithirai",
+   "wiki": "Varadharaja_Perumal_Temple,_Puducherry",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

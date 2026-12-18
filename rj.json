@@ -734,6 +734,17 @@
    "desc": "Paliwal Brahmin village founded in the 13th century and mysteriously abandoned by the early 1800s",
    "wiki": "Kuldhara",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Usta Art, Bikaner",
+   "cat": "arts",
+   "lat": 28.0167,
+   "lng": 73.3119,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Gold-leaf painting on camel-hide vessels by Bikaner's Usta artisans, dating to Rai Singh's reign",
+   "wiki": "Usta_art",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

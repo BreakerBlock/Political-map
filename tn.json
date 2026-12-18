@@ -757,6 +757,39 @@
    "desc": "Asia's largest temple chariot \u2014 300 tonnes, 29 m tall \u2014 hauled around the Thyagaraja Temple",
    "wiki": "Thyagaraja_Temple,_Tiruvarur",
    "best": "Apr\u2013May"
+  },
+  {
+   "name": "Madurai Sungudi",
+   "cat": "arts",
+   "lat": 9.9252,
+   "lng": 78.1198,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged tie-and-dye cotton sarees made by Madurai's Saurashtrian weavers since the 17th century",
+   "wiki": "Madurai_Sungudi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kovai Cora Cotton, Coimbatore",
+   "cat": "arts",
+   "lat": 11.0008,
+   "lng": 76.9633,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged silk-and-cotton sarees of the Coimbatore region, woven mainly at Sirumugai",
+   "wiki": "Kovai_Cora_cotton",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nachiarkoil Lamps",
+   "cat": "arts",
+   "lat": 10.9177,
+   "lng": 79.4455,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged brass kuthuvilakku lamps cast by Pather artisans in Natchiarkoil near Kumbakonam",
+   "wiki": "Nachiarkoil_lamp",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

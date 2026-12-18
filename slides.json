@@ -464,6 +464,12 @@
      "line": "Ride a double-humped Bactrian camel over the cold-desert dunes of Nubra.",
      "season": "Jun\u2013Sep",
      "title": "Camel safari at Hunder"
+    },
+    {
+     "key": "AR|Mayodia Pass",
+     "line": "Drive up to 2,655 m in Dibang Valley for Arunachal's winter snow.",
+     "season": "Oct\u2013Jan",
+     "title": "Snow at Mayodia Pass"
     }
    ]
   },
@@ -1038,6 +1044,18 @@
      "line": "Look for olive ridley turtle nests on a quiet North Goa beach.",
      "season": "Nov\u2013Mar",
      "title": "Turtle beach, Morjim"
+    },
+    {
+     "key": "UK|Pangot",
+     "line": "Walk oak forest above Nainital where around 580 bird species have been recorded.",
+     "season": "Oct\u2013Mar",
+     "title": "Birding at Pangot"
+    },
+    {
+     "key": "GA|Cotigao Wildlife Sanctuary",
+     "line": "Wait on a treetop tower 25 m above a waterhole in Goa's quiet south.",
+     "season": "Oct\u2013Mar",
+     "title": "Treetop tower, Cotigao"
     }
    ]
   },
@@ -1228,6 +1246,12 @@
      "key": "WB|Kalighat Kali Temple",
      "line": "Queue with Kolkata's devotees at one of the 51 Shakti Pithas.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TR|Chaturdasha Devata Temple",
+     "line": "Visit the 1761 temple of Tripura's fourteen deities, heart of the Kharchi Puja.",
+     "season": "Oct\u2013Mar",
+     "title": "Temple of 14 gods"
     }
    ]
   },
@@ -1423,6 +1447,18 @@
      "key": "KL|Edakkal Caves",
      "line": "Climb Ambukutty Mala to rock carvings believed to be 8,000 years old.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DH|Fort St. Anthony of Simbor",
+     "line": "Look out to the islet fort whose garrison was the last in Portuguese India to give up, in 1961.",
+     "season": "Oct\u2013Mar",
+     "title": "Fort Simbor, Diu"
+    },
+    {
+     "key": "GA|Arvalem Caves",
+     "line": "Step into 1,500-year-old laterite caves near Sanquelim, the 'Pandava Caves'.",
+     "season": "Oct\u2013Mar",
+     "title": "Arvalem Caves"
     }
    ]
   },
@@ -1578,6 +1614,12 @@
      "line": "Feel the monsoon at its wildest in the wettest place on Earth.",
      "season": "Jun\u2013Sep",
      "title": "Monsoon at Mawsynram"
+    },
+    {
+     "key": "AN|Long Island, Andaman",
+     "line": "Take the ferry to a road-free island and the white sands of Merk Bay.",
+     "season": "Nov\u2013Apr",
+     "title": "Merk Bay, Long Island"
     }
    ]
   },
@@ -1842,6 +1884,18 @@
     {
      "key": "MP|Chappan Dukan, Indore",
      "line": "Graze through 56 food shops on Indore's car-free food street, going since 1974."
+    },
+    {
+     "key": "UP|Aminabad Market, Lucknow",
+     "line": "Eat your way through 1840s Aminabad \u2014 Tunday kababs, biryani, then kulfi.",
+     "season": "Oct\u2013Mar",
+     "title": "Kababs in Aminabad"
+    },
+    {
+     "key": "KA|Grover Zampa Vineyards, Nandi Hills",
+     "line": "Taste wine grown on the slopes of Nandi Hills, an hour from Bengaluru.",
+     "season": "Oct\u2013Feb",
+     "title": "Wine at Nandi Hills"
     }
    ]
   },
@@ -2077,6 +2131,24 @@
     {
      "key": "GJ|Mata ni Pachedi",
      "line": "See Ahmedabad's Chitara painters make the GI-tagged shrine cloths of the Mother Goddess."
+    },
+    {
+     "key": "RJ|Usta Art, Bikaner",
+     "line": "Watch gold leaf painted onto camel-hide vessels, a Bikaner craft from Rai Singh's day.",
+     "season": "Oct\u2013Mar",
+     "title": "Usta art of Bikaner"
+    },
+    {
+     "key": "GJ|Pithora Painting, Chhota Udaipur",
+     "line": "See the Rathwa's ritual Pithora horses painted across village house walls.",
+     "season": "Oct\u2013Mar",
+     "title": "Pithora walls"
+    },
+    {
+     "key": "TN|Nachiarkoil Lamps",
+     "line": "Meet the Pather casters of Natchiarkoil, makers of GI-tagged brass temple lamps.",
+     "season": "Oct\u2013Mar",
+     "title": "Brass lamps of Nachiarkoil"
     }
    ]
   },

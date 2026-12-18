@@ -108,6 +108,17 @@
    "stateCode": "CH",
    "desc": "Le Corbusier's 26 m open hand, emblem of Chandigarh, completed in 1985",
    "wiki": "Open_Hand_Monument"
+  },
+  {
+   "name": "Sector 17 Plaza",
+   "cat": "history",
+   "lat": 30.73,
+   "lng": 76.78,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Le Corbusier's car-free city centre \u2014 tree-lined pedestrian plaza with fountains and the Parade Ground",
+   "wiki": "Sector-17,_Chandigarh",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

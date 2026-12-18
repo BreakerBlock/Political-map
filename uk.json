@@ -641,6 +641,28 @@
    "stateCode": "UK",
    "desc": "Kumaon hill station at 2,010 m facing the Panchachuli peaks across pine forest",
    "wiki": "Chaukori"
+  },
+  {
+   "name": "Chakrata",
+   "cat": "scenic",
+   "lat": 30.702,
+   "lng": 77.869,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Quiet hill cantonment at 2,118 m (est. 1869), 98 km from Dehradun",
+   "wiki": "Chakrata",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Pangot",
+   "cat": "fauna",
+   "lat": 29.4236,
+   "lng": 79.4269,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Birding village at 1,980 m near Nainital \u2014 around 580 species recorded in the area",
+   "wiki": "Pangot",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

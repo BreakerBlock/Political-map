@@ -505,6 +505,17 @@
    "stateCode": "UP",
    "desc": "Parchin kari \u2014 gemstones inlaid in white marble, the Taj Mahal's craft, still made in Agra",
    "wiki": "Pietra_dura"
+  },
+  {
+   "name": "Aminabad Market, Lucknow",
+   "cat": "cuisine",
+   "lat": 26.85,
+   "lng": 80.95,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "One of Lucknow's oldest markets (1840s) \u2014 Tunday Kababi, Wahid biryani and Prakash ki kulfi",
+   "wiki": "Aminabad,_Lucknow",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

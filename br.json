@@ -356,6 +356,17 @@
    "desc": "Three-day dance and music festival held at Rajgir since 1986",
    "wiki": "Rajgir_Mahotsav",
    "best": "Nov\u2013Dec"
+  },
+  {
+   "name": "Tikuli Art, Patna",
+   "cat": "arts",
+   "lat": 25.5939,
+   "lng": 85.1375,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Bindi-inspired hand-painted art of Patna, kept alive by artisan families in Digha, Danapur and Gai Ghat",
+   "wiki": "Painting_in_Bihar",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

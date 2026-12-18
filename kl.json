@@ -700,6 +700,28 @@
    "desc": "Rock-shelter petroglyphs believed to date back to 6,000 BCE, high on Ambukutty Mala near Sultan Bathery",
    "wiki": "Edakkal_caves",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Indian Coffee House, Thrissur",
+   "cat": "cuisine",
+   "lat": 10.5276,
+   "lng": 76.2144,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Worker co-op caf\u00e9 chain \u2014 the Thrissur outlet (1958) was its 4th in India; try the beetroot cutlet",
+   "wiki": "Indian_Coffee_House",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kuthampully Sarees",
+   "cat": "arts",
+   "lat": 10.7321,
+   "lng": 76.4273,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "GI-tagged Kerala kasavu sarees woven by Devanga Chettiar families in Kuthampully, by Thiruvilwamala",
+   "wiki": "Kuthampully_saree",
+   "best": "Sep\u2013Mar"
   }
  ]
 }

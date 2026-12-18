@@ -7791,7 +7791,249 @@
    "stateCode": "CG",
    "desc": "5th\u20136th-century temples said to be built by two queens, with a 7-ft, 5-tonne Rudra Shiva",
    "wiki": "Tala,_Chhattisgarh"
+  },
+  {
+   "name": "Aminabad Market, Lucknow",
+   "cat": "cuisine",
+   "lat": 26.85,
+   "lng": 80.95,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "One of Lucknow's oldest markets (1840s) \u2014 Tunday Kababi, Wahid biryani and Prakash ki kulfi",
+   "wiki": "Aminabad,_Lucknow",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Grover Zampa Vineyards, Nandi Hills",
+   "cat": "cuisine",
+   "lat": 13.292,
+   "lng": 77.543,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Winery founded 1988 near Doddaballapura with vineyards on the slopes of Nandi Hills; first vintage 1992",
+   "wiki": "Grover_Zampa",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Indian Coffee House, Thrissur",
+   "cat": "cuisine",
+   "lat": 10.5276,
+   "lng": 76.2144,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Worker co-op caf\u00e9 chain \u2014 the Thrissur outlet (1958) was its 4th in India; try the beetroot cutlet",
+   "wiki": "Indian_Coffee_House",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Madurai Sungudi",
+   "cat": "arts",
+   "lat": 9.9252,
+   "lng": 78.1198,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged tie-and-dye cotton sarees made by Madurai's Saurashtrian weavers since the 17th century",
+   "wiki": "Madurai_Sungudi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nachiarkoil Lamps",
+   "cat": "arts",
+   "lat": 10.9177,
+   "lng": 79.4455,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "GI-tagged brass kuthuvilakku lamps cast by Pather artisans in Natchiarkoil near Kumbakonam",
+   "wiki": "Nachiarkoil_lamp",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kuthampully Sarees",
+   "cat": "arts",
+   "lat": 10.7321,
+   "lng": 76.4273,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "GI-tagged Kerala kasavu sarees woven by Devanga Chettiar families in Kuthampully, by Thiruvilwamala",
+   "wiki": "Kuthampully_saree",
+   "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Shantipuri Sarees, Shantipur",
+   "cat": "arts",
+   "lat": 23.25,
+   "lng": 88.43,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "GI-tagged fine handloom cotton sarees of Nadia, with weaving records reaching back to 1409",
+   "wiki": "Shantipuri_sari",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Walnut Wood Carving, Srinagar",
+   "cat": "arts",
+   "lat": 34.09,
+   "lng": 74.79,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "GI-tagged Kashmiri walnut carving \u2014 latticed tables, trays and jewellery boxes",
+   "wiki": "Kashmir_walnut_wood_carving",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Usta Art, Bikaner",
+   "cat": "arts",
+   "lat": 28.0167,
+   "lng": 73.3119,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Gold-leaf painting on camel-hide vessels by Bikaner's Usta artisans, dating to Rai Singh's reign",
+   "wiki": "Usta_art",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Pithora Painting, Chhota Udaipur",
+   "cat": "arts",
+   "lat": 22.3056,
+   "lng": 74.0139,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Ritual wall paintings of the Rathwa, Bhil and Bhilala communities on village house walls",
+   "wiki": "Pithora_(painting)",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dokra Village, Bikna",
+   "cat": "arts",
+   "lat": 23.2554,
+   "lng": 87.0923,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Bankura village where ~36 families cast dokra figures by the lost-wax method",
+   "wiki": "Bikna",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Lok Niwas (Raj Nivas), Puducherry",
+   "cat": "history",
+   "lat": 11.9348,
+   "lng": 79.8346,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "French governors' residence founded in 1738, razed by the British in 1761 and rebuilt from 1766",
+   "wiki": "Lok_Niwas,_Pondicherry",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Old Lighthouse, Puducherry",
+   "cat": "history",
+   "lat": 11.933,
+   "lng": 79.8356,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "French-era stone tower on the promenade, first lit on 1 Sep 1836",
+   "wiki": "Pondicherry_Lighthouse",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chaturdasha Devata Temple",
+   "cat": "religious",
+   "lat": 23.8414,
+   "lng": 91.3452,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Temple of the 14 deities, built in 1761 by Krishna Manikya \u2014 heart of the Kharchi Puja",
+   "wiki": "Chaturdasha_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sector 17 Plaza",
+   "cat": "history",
+   "lat": 30.73,
+   "lng": 76.78,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Le Corbusier's car-free city centre \u2014 tree-lined pedestrian plaza with fountains and the Parade Ground",
+   "wiki": "Sector-17,_Chandigarh",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Fort St. Anthony of Simbor",
+   "cat": "history",
+   "lat": 20.763,
+   "lng": 71.1515,
+   "state": "Dadra & Nagar Haveli and Daman & Diu",
+   "stateCode": "DH",
+   "desc": "Portuguese islet fort (1722) east of Diu \u2014 its garrison was the last in Portuguese India to surrender, 1961",
+   "wiki": "Fort_St._Anthony_of_Simbor",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Long Island, Andaman",
+   "cat": "scenic",
+   "lat": 12.38,
+   "lng": 92.93,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Road-free island ~80 km north of Port Blair \u2014 Merk Bay and Lalaji Bay beaches",
+   "wiki": "Long_Island_(Andaman_Islands)",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Mayodia Pass",
+   "cat": "adventure",
+   "lat": 28.2336,
+   "lng": 95.91,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "2,655 m pass in Dibang Valley \u2014 Arunachal's winter-snow drive, heaviest in Jan\u2013Feb",
+   "wiki": "Mayodia_Pass",
+   "best": "Oct\u2013Jan"
+  },
+  {
+   "name": "Chakrata",
+   "cat": "scenic",
+   "lat": 30.702,
+   "lng": 77.869,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Quiet hill cantonment at 2,118 m (est. 1869), 98 km from Dehradun",
+   "wiki": "Chakrata",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Pangot",
+   "cat": "fauna",
+   "lat": 29.4236,
+   "lng": 79.4269,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Birding village at 1,980 m near Nainital \u2014 around 580 species recorded in the area",
+   "wiki": "Pangot",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Arvalem Caves",
+   "cat": "history",
+   "lat": 15.5525,
+   "lng": 74.0209,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Rock-cut laterite caves (5th\u20137th c. CE) near Sanquelim, also called the Pandava Caves",
+   "wiki": "Arvalem_Caves",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Cotigao Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 14.9845,
+   "lng": 74.2037,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "85.65 km\u00b2 forest (1968) with a 25 m treetop watchtower \u2014 flying squirrels and slender loris",
+   "wiki": "Cotigao_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
   }
  ],
- "total": 1360
+ "total": 1393
 }

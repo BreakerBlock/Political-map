@@ -205,6 +205,17 @@
    "desc": "Highest point of the Nicobar Islands (642 m), on Great Nicobar",
    "wiki": "Mount_Thullier",
    "best": "Dec\u2013Apr"
+  },
+  {
+   "name": "Long Island, Andaman",
+   "cat": "scenic",
+   "lat": 12.38,
+   "lng": 92.93,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Road-free island ~80 km north of Port Blair \u2014 Merk Bay and Lalaji Bay beaches",
+   "wiki": "Long_Island_(Andaman_Islands)",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

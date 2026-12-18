@@ -216,6 +216,17 @@
    "desc": "Tripura's highest point (930 m), crowning the Jampui Hills",
    "wiki": "Betlingchhip",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chaturdasha Devata Temple",
+   "cat": "religious",
+   "lat": 23.8414,
+   "lng": 91.3452,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Temple of the 14 deities, built in 1761 by Krishna Manikya \u2014 heart of the Kharchi Puja",
+   "wiki": "Chaturdasha_Temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

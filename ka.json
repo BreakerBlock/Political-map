@@ -877,6 +877,28 @@
    "desc": "Steep climb to a Vijayanagara-era fort on what is called Asia's second-largest monolith",
    "wiki": "Madhugiri",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Grover Zampa Vineyards, Nandi Hills",
+   "cat": "cuisine",
+   "lat": 13.292,
+   "lng": 77.543,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Winery founded 1988 near Doddaballapura with vineyards on the slopes of Nandi Hills; first vintage 1992",
+   "wiki": "Grover_Zampa",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Kasuti Embroidery, Dharwad",
+   "cat": "arts",
+   "lat": 15.4583,
+   "lng": 75.0083,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "GI-tagged counted-thread embroidery with no knots, traditionally worked on Ilkal sarees",
+   "wiki": "Kasuti",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

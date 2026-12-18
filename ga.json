@@ -287,6 +287,28 @@
    "desc": "North Goa beach where endangered olive ridley sea turtles nest and hatch",
    "wiki": "Morjim",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Arvalem Caves",
+   "cat": "history",
+   "lat": 15.5525,
+   "lng": 74.0209,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Rock-cut laterite caves (5th\u20137th c. CE) near Sanquelim, also called the Pandava Caves",
+   "wiki": "Arvalem_Caves",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Cotigao Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 14.9845,
+   "lng": 74.2037,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "85.65 km\u00b2 forest (1968) with a 25 m treetop watchtower \u2014 flying squirrels and slender loris",
+   "wiki": "Cotigao_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

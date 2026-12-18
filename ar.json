@@ -298,6 +298,17 @@
    "stateCode": "AR",
    "desc": "Monastery valley at 1,620 m, home of the National Institute of Mountaineering and Adventure Sports",
    "wiki": "Dirang"
+  },
+  {
+   "name": "Mayodia Pass",
+   "cat": "adventure",
+   "lat": 28.2336,
+   "lng": 95.91,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "2,655 m pass in Dibang Valley \u2014 Arunachal's winter-snow drive, heaviest in Jan\u2013Feb",
+   "wiki": "Mayodia_Pass",
+   "best": "Oct\u2013Jan"
   }
  ]
 }
