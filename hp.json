@@ -708,6 +708,39 @@
    "desc": "Lahaul's headquarters on the Bhaga River at 3,080 m, on the Manali\u2013Leh Highway",
    "wiki": "Kyelang",
    "best": "May\u2013Jun, Oct"
+  },
+  {
+   "name": "Tosh",
+   "cat": "scenic",
+   "lat": 32.008,
+   "lng": 77.4481,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Last village of the Parvati Valley at 2,400 m \u2014 wooden houses and flower meadows, an hour's walk from Barshaini",
+   "wiki": "Tosh,_Himachal_Pradesh",
+   "best": "Apr\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Tirthan Valley, Banjar",
+   "cat": "scenic",
+   "lat": 31.6375,
+   "lng": 77.3444,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Trout river valley of Banjar, Jibhi and Gushaini \u2014 the gateway to the Great Himalayan National Park and Jalori Pass",
+   "wiki": "Banjar,_India",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Bhaba Pass Trek",
+   "cat": "adventure",
+   "lat": 31.787,
+   "lng": 77.996,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "4,890 m crossing from green Kinnaur (trek from Kafnu) into the stark Pin valley of Spiti",
+   "wiki": "Bhaba_Pass",
+   "best": "Jul\u2013Sep"
   }
  ]
 }

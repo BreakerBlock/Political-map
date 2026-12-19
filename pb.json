@@ -322,6 +322,17 @@
    "desc": "Ramsar site (2002) on the Kali Bein, created by 1870 headworks \u2014 winter pintail, teal and wigeon",
    "wiki": "Kanjli_Wetland",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Kesar Da Dhaba, Amritsar",
+   "cat": "cuisine",
+   "lat": 31.626,
+   "lng": 74.878,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Dhaba founded in 1916 in Sheikhupura and moved to Amritsar after Partition \u2014 dal makhani and phirni in clay bowls",
+   "wiki": "Kesar_Da_Dhaba",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

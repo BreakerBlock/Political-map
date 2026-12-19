@@ -658,6 +658,50 @@
    "desc": "Bankura village where ~36 families cast dokra figures by the lost-wax method",
    "wiki": "Bikna",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Flurys, Park Street",
+   "cat": "cuisine",
+   "lat": 22.5545,
+   "lng": 88.3499,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Swiss tearoom opened in 1927 by Joseph Flury and Quinto Trinca \u2014 pastries, chocolates and English breakfasts",
+   "wiki": "Flurys",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Lava",
+   "cat": "scenic",
+   "lat": 27.0861,
+   "lng": 88.6606,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Hamlet at about 2,200 m, 30 km east of Kalimpong \u2014 the entry point to Neora Valley National Park",
+   "wiki": "Lava,_West_Bengal",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Loleygaon",
+   "cat": "scenic",
+   "lat": 27.0207,
+   "lng": 88.565,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Lepcha village at 1,675 m; nearby Kafer looks out on Kanchenjunga",
+   "wiki": "Loleygaon",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Lava Monastery (Kagyu Thekchen Ling)",
+   "cat": "religious",
+   "lat": 27.086,
+   "lng": 88.6638,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Tibetan Buddhist monastery opened in 1990 beside the Neora reservoir at Lava",
+   "wiki": "Kagyu_Thekchen_Ling_Monastery",
+   "best": "Oct\u2013May"
   }
  ]
 }

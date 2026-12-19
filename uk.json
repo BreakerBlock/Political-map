@@ -663,6 +663,28 @@
    "desc": "Birding village at 1,980 m near Nainital \u2014 around 580 species recorded in the area",
    "wiki": "Pangot",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Patal Bhuvaneshwar",
+   "cat": "religious",
+   "lat": 29.6851,
+   "lng": 80.0969,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Limestone cave temple near Gangolihat, about 160 m long and 90 ft deep, entered down a narrow shaft",
+   "wiki": "Patal_Bhuvaneshwar",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Lord Curzon Trail (Kuari Pass), Gwaldam",
+   "cat": "adventure",
+   "lat": 30.02,
+   "lng": 79.57,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Base for the Curzon Trail trek to Kuari Pass, with Trisul views from the town itself",
+   "wiki": "Gwaldam",
+   "best": "Oct\u2013Jun"
   }
  ]
 }

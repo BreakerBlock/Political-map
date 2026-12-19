@@ -370,6 +370,17 @@
    "desc": "Village of ~600 metalworkers hammering brass sheet into idols, figurines and temple fittings",
    "wiki": "Pembarthi_Metal_Craft",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Bathukamma, Hyderabad",
+   "cat": "festivals",
+   "lat": 17.4248,
+   "lng": 78.4733,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Telangana's nine-day flower festival \u2014 women stack flowers like a temple gopuram, ending on Durgashtami",
+   "wiki": "Bathukamma",
+   "best": "Sep\u2013Oct"
   }
  ]
 }

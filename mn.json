@@ -247,6 +247,28 @@
    "desc": "GI-tagged sheer white cotton cloth, first woven for Manipur's royal family near the palace",
    "wiki": "Wangkhei_Phee",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Ningol Chakkouba, Imphal",
+   "cat": "festivals",
+   "lat": 24.8074,
+   "lng": 93.9384,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Meitei feast where married women return to their parents' home, on the 2nd day of Hiyangei",
+   "wiki": "Ningol_Chakkouba",
+   "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Lui Ngai Ni, Ukhrul",
+   "cat": "festivals",
+   "lat": 25.12,
+   "lng": 94.37,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Naga seed-sowing festival on 15 Feb, hosted in turn by Ukhrul, Tamenglong, Senapati and Chandel",
+   "wiki": "Lui_Ngai_Ni",
+   "best": "Feb (15)"
   }
  ]
 }

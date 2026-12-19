@@ -309,6 +309,28 @@
    "desc": "2,655 m pass in Dibang Valley \u2014 Arunachal's winter-snow drive, heaviest in Jan\u2013Feb",
    "wiki": "Mayodia_Pass",
    "best": "Oct\u2013Jan"
+  },
+  {
+   "name": "Anini",
+   "cat": "scenic",
+   "lat": 28.7981,
+   "lng": 95.9036,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Remote headquarters of Dibang Valley, home of the Idu Mishmi, beside the Dibang Wildlife Sanctuary",
+   "wiki": "Anini",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Nyokum Yullo, Itanagar",
+   "cat": "festivals",
+   "lat": 27.09,
+   "lng": 93.61,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Nyishi festival of land and togetherness held on 26 Feb, with bamboo yugang altars and no idols",
+   "wiki": "Nyokum",
+   "best": "Feb (26)"
   }
  ]
 }

@@ -899,6 +899,28 @@
    "desc": "GI-tagged counted-thread embroidery with no knots, traditionally worked on Ilkal sarees",
    "wiki": "Kasuti",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Mavalli Tiffin Rooms (MTR)",
+   "cat": "cuisine",
+   "lat": 12.95,
+   "lng": 77.59,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Lalbagh Road breakfast house since 1924, credited with inventing the rava idli during WWII",
+   "wiki": "Mavalli_Tiffin_Rooms",
+   "best": "All year"
+  },
+  {
+   "name": "Vidyarthi Bhavan, Basavanagudi",
+   "cat": "cuisine",
+   "lat": 12.9458,
+   "lng": 77.5708,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Gandhi Bazaar caf\u00e9 serving its crisp, buttery masala dosa since 1943",
+   "wiki": "Vidyarthi_Bhavan",
+   "best": "All year"
   }
  ]
 }

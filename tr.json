@@ -227,6 +227,17 @@
    "desc": "Temple of the 14 deities, built in 1761 by Krishna Manikya \u2014 heart of the Kharchi Puja",
    "wiki": "Chaturdasha_Temple",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rudrasagar Lake",
+   "cat": "fauna",
+   "lat": 23.504,
+   "lng": 91.315,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Ramsar-listed lake at Melaghar that draws large flocks of winter waterfowl, around the Neermahal palace",
+   "wiki": "Rudrasagar_Lake",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

@@ -722,6 +722,17 @@
    "desc": "GI-tagged Kerala kasavu sarees woven by Devanga Chettiar families in Kuthampully, by Thiruvilwamala",
    "wiki": "Kuthampully_saree",
    "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Paragon Restaurant, Kozhikode",
+   "cat": "cuisine",
+   "lat": 11.26,
+   "lng": 75.78,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kannur Road institution since 1939 for Malabar and Mappila cooking",
+   "wiki": "Paragon_Restaurant",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

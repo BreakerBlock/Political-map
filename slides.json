@@ -470,6 +470,18 @@
      "line": "Drive up to 2,655 m in Dibang Valley for Arunachal's winter snow.",
      "season": "Oct\u2013Jan",
      "title": "Snow at Mayodia Pass"
+    },
+    {
+     "key": "HP|Bhaba Pass Trek",
+     "line": "Cross 4,890 m from green Kinnaur into the bare, high Pin valley of Spiti.",
+     "season": "Jul\u2013Sep",
+     "title": "Over Bhaba Pass"
+    },
+    {
+     "key": "UK|Lord Curzon Trail (Kuari Pass), Gwaldam",
+     "line": "Set out from Gwaldam, with Trisul in view, on the Curzon Trail to Kuari Pass.",
+     "season": "Oct\u2013Jun",
+     "title": "The Curzon Trail"
     }
    ]
   },
@@ -833,6 +845,24 @@
      "key": "TN|Tiruvarur Chariot Festival",
      "line": "Watch thousands haul Asia's largest temple chariot round Tiruvarur.",
      "season": "Apr\u2013May"
+    },
+    {
+     "key": "TS|Bathukamma, Hyderabad",
+     "line": "Watch women circle flower stacks shaped like temple towers for nine evenings.",
+     "season": "Sep\u2013Oct",
+     "title": "Bathukamma"
+    },
+    {
+     "key": "MN|Ningol Chakkouba, Imphal",
+     "line": "See Manipur's married daughters come home for a family feast in Hiyangei.",
+     "season": "Oct\u2013Nov",
+     "title": "Ningol Chakkouba"
+    },
+    {
+     "key": "AR|Nyokum Yullo, Itanagar",
+     "line": "Join the Nyishi around bamboo altars as they welcome the deities of the land.",
+     "season": "Feb (26)",
+     "title": "Nyokum Yullo"
     }
    ]
   },
@@ -1056,6 +1086,12 @@
      "line": "Wait on a treetop tower 25 m above a waterhole in Goa's quiet south.",
      "season": "Oct\u2013Mar",
      "title": "Treetop tower, Cotigao"
+    },
+    {
+     "key": "OD|Mangalajodi",
+     "line": "Drift by country boat through reeds where Chilika's winter flocks gather.",
+     "season": "Nov\u2013Mar",
+     "title": "Boats of Mangalajodi"
     }
    ]
   },
@@ -1252,6 +1288,12 @@
      "line": "Visit the 1761 temple of Tripura's fourteen deities, heart of the Kharchi Puja.",
      "season": "Oct\u2013Mar",
      "title": "Temple of 14 gods"
+    },
+    {
+     "key": "UK|Patal Bhuvaneshwar",
+     "line": "Climb down a narrow shaft into a limestone cave temple near Gangolihat.",
+     "season": "Mar\u2013Jun, Sep\u2013Nov",
+     "title": "Patal Bhuvaneshwar"
     }
    ]
   },
@@ -1620,6 +1662,12 @@
      "line": "Take the ferry to a road-free island and the white sands of Merk Bay.",
      "season": "Nov\u2013Apr",
      "title": "Merk Bay, Long Island"
+    },
+    {
+     "key": "HP|Tosh",
+     "line": "Walk up to the last village of the Parvati Valley, set among meadows at 2,400 m.",
+     "season": "Apr\u2013Jun, Sep\u2013Oct",
+     "title": "Tosh, Parvati Valley"
     }
    ]
   },
@@ -1896,6 +1944,36 @@
      "line": "Taste wine grown on the slopes of Nandi Hills, an hour from Bengaluru.",
      "season": "Oct\u2013Feb",
      "title": "Wine at Nandi Hills"
+    },
+    {
+     "key": "KA|Mavalli Tiffin Rooms (MTR)",
+     "line": "Order rava idli at the Lalbagh Road breakfast house credited with inventing it.",
+     "season": "All year",
+     "title": "Rava idli at MTR"
+    },
+    {
+     "key": "KA|Vidyarthi Bhavan, Basavanagudi",
+     "line": "Queue in Gandhi Bazaar for the crisp, buttery masala dosa served since 1943.",
+     "season": "All year",
+     "title": "Dosa at Vidyarthi Bhavan"
+    },
+    {
+     "key": "PB|Kesar Da Dhaba, Amritsar",
+     "line": "Find the lane near Town Hall for dal makhani and phirni in clay bowls.",
+     "season": "Oct\u2013Mar",
+     "title": "Kesar Da Dhaba"
+    },
+    {
+     "key": "WB|Flurys, Park Street",
+     "line": "Take breakfast and pastries in Park Street's Swiss tearoom, open since 1927.",
+     "season": "Oct\u2013Mar",
+     "title": "Breakfast at Flurys"
+    },
+    {
+     "key": "MH|Chitale Bandhu, Bajirao Road",
+     "line": "Pick up a box of bakarwadi from the Pune shop that has made it since 1970.",
+     "season": "All year",
+     "title": "Bakarwadi, Pune"
     }
    ]
   },

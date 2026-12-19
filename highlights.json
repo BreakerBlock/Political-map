@@ -8033,7 +8033,249 @@
    "desc": "85.65 km\u00b2 forest (1968) with a 25 m treetop watchtower \u2014 flying squirrels and slender loris",
    "wiki": "Cotigao_Wildlife_Sanctuary",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Anini",
+   "cat": "scenic",
+   "lat": 28.7981,
+   "lng": 95.9036,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Remote headquarters of Dibang Valley, home of the Idu Mishmi, beside the Dibang Wildlife Sanctuary",
+   "wiki": "Anini",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Nyokum Yullo, Itanagar",
+   "cat": "festivals",
+   "lat": 27.09,
+   "lng": 93.61,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Nyishi festival of land and togetherness held on 26 Feb, with bamboo yugang altars and no idols",
+   "wiki": "Nyokum",
+   "best": "Feb (26)"
+  },
+  {
+   "name": "Patal Bhuvaneshwar",
+   "cat": "religious",
+   "lat": 29.6851,
+   "lng": 80.0969,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Limestone cave temple near Gangolihat, about 160 m long and 90 ft deep, entered down a narrow shaft",
+   "wiki": "Patal_Bhuvaneshwar",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Lord Curzon Trail (Kuari Pass), Gwaldam",
+   "cat": "adventure",
+   "lat": 30.02,
+   "lng": 79.57,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Base for the Curzon Trail trek to Kuari Pass, with Trisul views from the town itself",
+   "wiki": "Gwaldam",
+   "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Mangalajodi",
+   "cat": "fauna",
+   "lat": 19.9077,
+   "lng": 85.4004,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Reed marshes on Chilika's northern edge where over 150,000 migratory birds gather at peak season",
+   "wiki": "Mangalajodi",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Tosh",
+   "cat": "scenic",
+   "lat": 32.008,
+   "lng": 77.4481,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Last village of the Parvati Valley at 2,400 m \u2014 wooden houses and flower meadows, an hour's walk from Barshaini",
+   "wiki": "Tosh,_Himachal_Pradesh",
+   "best": "Apr\u2013Jun, Sep\u2013Oct"
+  },
+  {
+   "name": "Tirthan Valley, Banjar",
+   "cat": "scenic",
+   "lat": 31.6375,
+   "lng": 77.3444,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Trout river valley of Banjar, Jibhi and Gushaini \u2014 the gateway to the Great Himalayan National Park and Jalori Pass",
+   "wiki": "Banjar,_India",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Rudrasagar Lake",
+   "cat": "fauna",
+   "lat": 23.504,
+   "lng": 91.315,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Ramsar-listed lake at Melaghar that draws large flocks of winter waterfowl, around the Neermahal palace",
+   "wiki": "Rudrasagar_Lake",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Flurys, Park Street",
+   "cat": "cuisine",
+   "lat": 22.5545,
+   "lng": 88.3499,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Swiss tearoom opened in 1927 by Joseph Flury and Quinto Trinca \u2014 pastries, chocolates and English breakfasts",
+   "wiki": "Flurys",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mavalli Tiffin Rooms (MTR)",
+   "cat": "cuisine",
+   "lat": 12.95,
+   "lng": 77.59,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Lalbagh Road breakfast house since 1924, credited with inventing the rava idli during WWII",
+   "wiki": "Mavalli_Tiffin_Rooms",
+   "best": "All year"
+  },
+  {
+   "name": "Vidyarthi Bhavan, Basavanagudi",
+   "cat": "cuisine",
+   "lat": 12.9458,
+   "lng": 77.5708,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Gandhi Bazaar caf\u00e9 serving its crisp, buttery masala dosa since 1943",
+   "wiki": "Vidyarthi_Bhavan",
+   "best": "All year"
+  },
+  {
+   "name": "Paragon Restaurant, Kozhikode",
+   "cat": "cuisine",
+   "lat": 11.26,
+   "lng": 75.78,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kannur Road institution since 1939 for Malabar and Mappila cooking",
+   "wiki": "Paragon_Restaurant",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kesar Da Dhaba, Amritsar",
+   "cat": "cuisine",
+   "lat": 31.626,
+   "lng": 74.878,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Dhaba founded in 1916 in Sheikhupura and moved to Amritsar after Partition \u2014 dal makhani and phirni in clay bowls",
+   "wiki": "Kesar_Da_Dhaba",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chitale Bandhu, Bajirao Road",
+   "cat": "cuisine",
+   "lat": 18.514,
+   "lng": 73.855,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Pune sweet and farsan house founded in 1950, famous for its bakarwadi",
+   "wiki": "Chitale_Bandhu_Mithaiwale",
+   "best": "All year"
+  },
+  {
+   "name": "Law Garden Happy Street",
+   "cat": "cuisine",
+   "lat": 23.0264,
+   "lng": 72.5608,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Ahmedabad's Khau Gully street-food lane beside Law Garden, rebuilt as Happy Street in 2020",
+   "wiki": "Law_Garden",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ningol Chakkouba, Imphal",
+   "cat": "festivals",
+   "lat": 24.8074,
+   "lng": 93.9384,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Meitei feast where married women return to their parents' home, on the 2nd day of Hiyangei",
+   "wiki": "Ningol_Chakkouba",
+   "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Lui Ngai Ni, Ukhrul",
+   "cat": "festivals",
+   "lat": 25.12,
+   "lng": 94.37,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Naga seed-sowing festival on 15 Feb, hosted in turn by Ukhrul, Tamenglong, Senapati and Chandel",
+   "wiki": "Lui_Ngai_Ni",
+   "best": "Feb (15)"
+  },
+  {
+   "name": "Bathukamma, Hyderabad",
+   "cat": "festivals",
+   "lat": 17.4248,
+   "lng": 78.4733,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Telangana's nine-day flower festival \u2014 women stack flowers like a temple gopuram, ending on Durgashtami",
+   "wiki": "Bathukamma",
+   "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Bhaba Pass Trek",
+   "cat": "adventure",
+   "lat": 31.787,
+   "lng": 77.996,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "4,890 m crossing from green Kinnaur (trek from Kafnu) into the stark Pin valley of Spiti",
+   "wiki": "Bhaba_Pass",
+   "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Lava",
+   "cat": "scenic",
+   "lat": 27.0861,
+   "lng": 88.6606,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Hamlet at about 2,200 m, 30 km east of Kalimpong \u2014 the entry point to Neora Valley National Park",
+   "wiki": "Lava,_West_Bengal",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Loleygaon",
+   "cat": "scenic",
+   "lat": 27.0207,
+   "lng": 88.565,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Lepcha village at 1,675 m; nearby Kafer looks out on Kanchenjunga",
+   "wiki": "Loleygaon",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Lava Monastery (Kagyu Thekchen Ling)",
+   "cat": "religious",
+   "lat": 27.086,
+   "lng": 88.6638,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Tibetan Buddhist monastery opened in 1990 beside the Neora reservoir at Lava",
+   "wiki": "Kagyu_Thekchen_Ling_Monastery",
+   "best": "Oct\u2013May"
   }
  ],
- "total": 1393
+ "total": 1415
 }
