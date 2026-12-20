@@ -482,6 +482,20 @@
      "line": "Set out from Gwaldam, with Trisul in view, on the Curzon Trail to Kuari Pass.",
      "season": "Oct\u2013Jun",
      "title": "The Curzon Trail"
+    },
+    {
+     "key": "JK|Kashmir Great Lakes Trek",
+     "line": "A week over Gadsar Pass from Sonamarg to Naranag, past Vishansar, Krishansar and Gangabal.",
+     "season": "Jun\u2013Sep",
+     "title": "Kashmir Great Lakes"
+    },
+    {
+     "key": "UK|Kafni Glacier Trek",
+     "line": "Walk via Dhakuri Pass and Khati right up to the snout of a Kumaon glacier."
+    },
+    {
+     "key": "HP|Chanderkhani Pass",
+     "line": "Cross a 3,660 m pass from Naggar to the old village of Malana."
     }
    ]
   },
@@ -863,6 +877,30 @@
      "line": "Join the Nyishi around bamboo altars as they welcome the deities of the land.",
      "season": "Feb (26)",
      "title": "Nyokum Yullo"
+    },
+    {
+     "key": "KL|Chettikulangara Kumbha Bharani",
+     "line": "Giant Kettukazhcha temple cars and effigies roll out from 13 villages to the Bhagavati shrine.",
+     "season": "Feb\u2013Mar",
+     "title": "Kettukazhcha at Chettikulangara"
+    },
+    {
+     "key": "KL|Champakulam Moolam Boat Race",
+     "line": "Kerala's snake-boat season opens on the Pamba at Champakulam.",
+     "season": "Jun\u2013Jul",
+     "title": "Champakulam snake-boat race"
+    },
+    {
+     "key": "AR|Si-Donyi Festival, Daporijo",
+     "line": "The Tagin people honour the Earth and the Sun at Daporijo in early January.",
+     "season": "Jan (4\u20136)",
+     "title": "Si-Donyi in Daporijo"
+    },
+    {
+     "key": "OD|Sitalsasthi, Sambalpur",
+     "line": "Sambalpur's streets turn into a wedding procession for Shiva and Parvati.",
+     "season": "May\u2013Jun",
+     "title": "Sitalsasthi carnival"
     }
    ]
   },
@@ -1092,6 +1130,10 @@
      "line": "Drift by country boat through reeds where Chilika's winter flocks gather.",
      "season": "Nov\u2013Mar",
      "title": "Boats of Mangalajodi"
+    },
+    {
+     "key": "HP|Kugti Wildlife Sanctuary",
+     "line": "Look for Himalayan tahr on the slopes above Bharmour."
     }
    ]
   },
@@ -1294,6 +1336,12 @@
      "line": "Climb down a narrow shaft into a limestone cave temple near Gangolihat.",
      "season": "Mar\u2013Jun, Sep\u2013Nov",
      "title": "Patal Bhuvaneshwar"
+    },
+    {
+     "key": "HP|Manimahesh Lake",
+     "line": "Climb with the yatra to a sacred lake beneath Chamba's Kailash on Radhashtami.",
+     "season": "Aug\u2013Sep",
+     "title": "Manimahesh Yatra"
     }
    ]
   },
@@ -1668,6 +1716,19 @@
      "line": "Walk up to the last village of the Parvati Valley, set among meadows at 2,400 m.",
      "season": "Apr\u2013Jun, Sep\u2013Oct",
      "title": "Tosh, Parvati Valley"
+    },
+    {
+     "key": "HP|Langza",
+     "line": "Hunt for marine fossils at 4,420 m in Spiti's 'fossil village'.",
+     "title": "Fossils at Langza"
+    },
+    {
+     "key": "JK|Betaab Valley",
+     "line": "A green meadow valley up the Lidder from Pahalgam, named after a 1983 film."
+    },
+    {
+     "key": "JK|Bhaderwah",
+     "line": "Doda's 'Chota Kashmir' \u2014 meadows, a hill fort and the Vasuki Nag temple."
     }
    ]
   },

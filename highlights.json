@@ -8275,7 +8275,113 @@
    "desc": "Tibetan Buddhist monastery opened in 1990 beside the Neora reservoir at Lava",
    "wiki": "Kagyu_Thekchen_Ling_Monastery",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Kafni Glacier Trek",
+   "cat": "adventure",
+   "lat": 30.2181,
+   "lng": 80.0556,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Kumaon trek via Loharkhet, Dhakuri Pass and Khati to a ~3 km glacier you can walk right up to",
+   "wiki": "Kafni_Glacier"
+  },
+  {
+   "name": "Chanderkhani Pass",
+   "cat": "adventure",
+   "lat": 31.96,
+   "lng": 77.24,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "3,660 m pass on the classic Naggar\u2013Malana trek through Rumsu village",
+   "wiki": "Chanderkhani"
+  },
+  {
+   "name": "Manimahesh Lake",
+   "cat": "religious",
+   "lat": 32.395,
+   "lng": 76.6372,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Sacred lake below Manimahesh Kailash in Bharmour, 14 km on foot from Hadsar; the yatra climbs here on Radhashtami (Aug\u2013Sep)",
+   "wiki": "Manimahesh_Lake",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Kashmir Great Lakes Trek",
+   "cat": "adventure",
+   "lat": 34.3525,
+   "lng": 74.975,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "~68 km, 6\u20137 days from Sonamarg to Naranag past Vishansar, Krishansar and Gangabal lakes; high point Gadsar Pass (4,190 m)",
+   "wiki": "Great_Lakes_Trek",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Betaab Valley",
+   "cat": "scenic",
+   "lat": 34.0504,
+   "lng": 75.3638,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadow valley 15 km from Pahalgam at 2,393 m, named after the 1983 film Betaab",
+   "wiki": "Betaab_Valley"
+  },
+  {
+   "name": "Chettikulangara Kumbha Bharani",
+   "cat": "festivals",
+   "lat": 9.2276,
+   "lng": 76.5172,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Towering Kettukazhcha floats and effigies from 13 karas, and Kuthiyottam, at the Chettikulangara Bhagavati temple",
+   "wiki": "Chettikulangara_Kumbha_Bharani",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Champakulam Moolam Boat Race",
+   "cat": "festivals",
+   "lat": 9.4114,
+   "lng": 76.4127,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Snake boats race on the Pamba on Moolam day of Midhunam, a tradition linked to the Ambalappuzha Krishna temple",
+   "wiki": "Champakulam_Moolam_Boat_Race",
+   "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Si-Donyi Festival, Daporijo",
+   "cat": "festivals",
+   "lat": 27.9861,
+   "lng": 94.2208,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "The Tagin people's festival of Si (Earth) and Donyi (Sun), centred on Daporijo",
+   "wiki": "Si-Donyi_Festival",
+   "best": "Jan (4\u20136)"
+  },
+  {
+   "name": "Sitalsasthi, Sambalpur",
+   "cat": "festivals",
+   "lat": 21.47,
+   "lng": 83.97,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Sambalpur's street carnival for the wedding of Shiva and Parvati, about 400 years old",
+   "wiki": "Sitalsasthi",
+   "best": "May\u2013Jun"
+  },
+  {
+   "name": "Kigwema",
+   "cat": "history",
+   "lat": 25.6063,
+   "lng": 94.1271,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "One of the oldest Angami villages, 15 km south of Kohima in the foothills of Mount Japf\u00fc; Kisama, the Hornbill venue, sits on its land",
+   "wiki": "Kigwema"
   }
  ],
- "total": 1415
+ "total": 1435
 }

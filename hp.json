@@ -741,6 +741,57 @@
    "desc": "4,890 m crossing from green Kinnaur (trek from Kafnu) into the stark Pin valley of Spiti",
    "wiki": "Bhaba_Pass",
    "best": "Jul\u2013Sep"
+  },
+  {
+   "name": "Chanderkhani Pass",
+   "cat": "adventure",
+   "lat": 31.96,
+   "lng": 77.24,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "3,660 m pass on the classic Naggar\u2013Malana trek through Rumsu village",
+   "wiki": "Chanderkhani"
+  },
+  {
+   "name": "Manimahesh Lake",
+   "cat": "religious",
+   "lat": 32.395,
+   "lng": 76.6372,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Sacred lake below Manimahesh Kailash in Bharmour, 14 km on foot from Hadsar; the yatra climbs here on Radhashtami (Aug\u2013Sep)",
+   "wiki": "Manimahesh_Lake",
+   "best": "Jun\u2013Oct"
+  },
+  {
+   "name": "Langza",
+   "cat": "scenic",
+   "lat": 32.2739,
+   "lng": 78.0817,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Spiti's 'fossil village' at 4,420 m, beneath Chau Chau Kang Nilda peak",
+   "wiki": "Langza"
+  },
+  {
+   "name": "Komic",
+   "cat": "scenic",
+   "lat": 32.2331,
+   "lng": 78.1086,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "One of the world's highest motorable villages (4,587 m), home to the 500-year-old Lundup Tsemo Gompa",
+   "wiki": "Komic"
+  },
+  {
+   "name": "Kugti Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 32.5986,
+   "lng": 76.8853,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Himachal's second-largest sanctuary (378 km\u00b2, 2,195\u20135,040 m) above Bharmour \u2014 Himalayan tahr and snow leopard country",
+   "wiki": "Kugti_Sanctuary"
   }
  ]
 }

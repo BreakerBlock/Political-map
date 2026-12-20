@@ -685,6 +685,16 @@
    "desc": "Base for the Curzon Trail trek to Kuari Pass, with Trisul views from the town itself",
    "wiki": "Gwaldam",
    "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Kafni Glacier Trek",
+   "cat": "adventure",
+   "lat": 30.2181,
+   "lng": 80.0556,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Kumaon trek via Loharkhet, Dhakuri Pass and Khati to a ~3 km glacier you can walk right up to",
+   "wiki": "Kafni_Glacier"
   }
  ]
 }

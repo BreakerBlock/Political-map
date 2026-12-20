@@ -733,6 +733,38 @@
    "desc": "Kannur Road institution since 1939 for Malabar and Mappila cooking",
    "wiki": "Paragon_Restaurant",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chettikulangara Kumbha Bharani",
+   "cat": "festivals",
+   "lat": 9.2276,
+   "lng": 76.5172,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Towering Kettukazhcha floats and effigies from 13 karas, and Kuthiyottam, at the Chettikulangara Bhagavati temple",
+   "wiki": "Chettikulangara_Kumbha_Bharani",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Champakulam Moolam Boat Race",
+   "cat": "festivals",
+   "lat": 9.4114,
+   "lng": 76.4127,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Snake boats race on the Pamba on Moolam day of Midhunam, a tradition linked to the Ambalappuzha Krishna temple",
+   "wiki": "Champakulam_Moolam_Boat_Race",
+   "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Payippad Jalotsavam",
+   "cat": "festivals",
+   "lat": 9.324,
+   "lng": 76.461,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Three-day snake-boat festival on Payippad lake near Haripad, tied to the Haripad Subrahmanya temple",
+   "wiki": "Payippadu_Vallam_Kali"
   }
  ]
 }

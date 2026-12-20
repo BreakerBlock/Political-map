@@ -440,6 +440,87 @@
    "desc": "GI-tagged Kashmiri walnut carving \u2014 latticed tables, trays and jewellery boxes",
    "wiki": "Kashmir_walnut_wood_carving",
    "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Kashmir Great Lakes Trek",
+   "cat": "adventure",
+   "lat": 34.3525,
+   "lng": 74.975,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "~68 km, 6\u20137 days from Sonamarg to Naranag past Vishansar, Krishansar and Gangabal lakes; high point Gadsar Pass (4,190 m)",
+   "wiki": "Great_Lakes_Trek",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Betaab Valley",
+   "cat": "scenic",
+   "lat": 34.0504,
+   "lng": 75.3638,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadow valley 15 km from Pahalgam at 2,393 m, named after the 1983 film Betaab",
+   "wiki": "Betaab_Valley"
+  },
+  {
+   "name": "Bangus Valley",
+   "cat": "scenic",
+   "lat": 34.3811,
+   "lng": 74.07,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Remote 3,012 m meadow valley in Kupwara, about 100 km from Srinagar, ringed by the Kazinag range",
+   "wiki": "Bangus_Valley"
+  },
+  {
+   "name": "Kishtwar National Park",
+   "cat": "fauna",
+   "lat": 33.6167,
+   "lng": 75.9833,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "2,190 km\u00b2 of high Himalayan wilderness (1,700\u20134,800 m), 40 km from Kishtwar town",
+   "wiki": "Kishtwar_National_Park"
+  },
+  {
+   "name": "Bhaderwah",
+   "cat": "scenic",
+   "lat": 32.98,
+   "lng": 75.7137,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "'Chota Kashmir' \u2014 a 1,613 m valley town in Doda with Ratangarh Fort and the Vasuki Nag temple",
+   "wiki": "Bhaderwah"
+  },
+  {
+   "name": "Jai Valley",
+   "cat": "scenic",
+   "lat": 33.028,
+   "lng": 75.7728,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Meadows and waterfalls at 2,400 m, 32 km from Bhaderwah; trout on the Jai Nallah, sledging in winter",
+   "wiki": "Jai_Valley"
+  },
+  {
+   "name": "Bhal Padri",
+   "cat": "scenic",
+   "lat": 32.9439,
+   "lng": 75.8416,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "3,400 m forested hill station above the valleys of Doda's Gandoh tehsil",
+   "wiki": "Bhal_Padri"
+  },
+  {
+   "name": "Nathatop",
+   "cat": "scenic",
+   "lat": 33.0903,
+   "lng": 75.3264,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "2,133 m ridge between Patnitop and Sanasar, 121 km from Jammu, with views of the Brahma peaks",
+   "wiki": "Nathatop"
   }
  ]
 }
