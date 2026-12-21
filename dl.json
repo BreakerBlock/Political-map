@@ -74,16 +74,6 @@
    "wiki": "Jama_Masjid,_Delhi"
   },
   {
-   "name": "Old Delhi Food",
-   "cat": "cuisine",
-   "lat": 28.65,
-   "lng": 77.23,
-   "state": "Delhi",
-   "stateCode": "DL",
-   "desc": "Chandni Chowk kebabs and paranthas",
-   "wiki": "Chandni_Chowk"
-  },
-  {
    "name": "Paranthe Wali Gali",
    "cat": "cuisine",
    "lat": 28.6561,

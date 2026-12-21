@@ -765,6 +765,17 @@
    "stateCode": "KL",
    "desc": "Three-day snake-boat festival on Payippad lake near Haripad, tied to the Haripad Subrahmanya temple",
    "wiki": "Payippadu_Vallam_Kali"
+  },
+  {
+   "name": "Soochipara Falls",
+   "cat": "scenic",
+   "lat": 11.5122,
+   "lng": 76.1631,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Three-tiered 'Sentinel Rock' falls in Wayanad's forest, reached by a 1.2 km walk",
+   "wiki": "Soochipara_Falls",
+   "best": "Oct\u2013May"
   }
  ]
 }

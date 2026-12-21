@@ -745,6 +745,50 @@
    "desc": "Gold-leaf painting on camel-hide vessels by Bikaner's Usta artisans, dating to Rai Singh's reign",
    "wiki": "Usta_art",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Junagarh Fort, Bikaner",
+   "cat": "history",
+   "lat": 28.02,
+   "lng": 73.32,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Bikaner's walled palace-fort of 1589\u201394, with 37 bastions, seven gates and a museum inside",
+   "wiki": "Junagarh_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ranthambore Fort",
+   "cat": "history",
+   "lat": 26.0203,
+   "lng": 76.455,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Fort rising about 200 m above the tiger forest, with a much-loved Ganesha temple; UNESCO Hill Forts of Rajasthan",
+   "wiki": "Ranthambore_Fort",
+   "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Jal Mahal, Jaipur",
+   "cat": "scenic",
+   "lat": 26.9537,
+   "lng": 75.8463,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Five-storey sandstone palace of c. 1699 standing in Man Sagar Lake, its lower floors under water",
+   "wiki": "Jal_Mahal",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sambhar Salt Lake",
+   "cat": "scenic",
+   "lat": 26.9417,
+   "lng": 75.0764,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "India's largest inland salt lake, a Ramsar site where flamingos winter in their thousands",
+   "wiki": "Sambhar_Salt_Lake",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

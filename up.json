@@ -97,11 +97,11 @@
   {
    "name": "Vindhyachal",
    "cat": "religious",
-   "lat": 25.06,
-   "lng": 83.15,
+   "lat": 25.16,
+   "lng": 82.51,
    "state": "Uttar Pradesh",
    "stateCode": "UP",
-   "desc": "Vindhyavasini Shakti Peeth",
+   "desc": "Vindhyavasini Shakti Peeth on the Ganga, 8 km from Mirzapur; thronged at Navratri",
    "wiki": "Vindhyachal"
   },
   {
@@ -515,6 +515,39 @@
    "stateCode": "UP",
    "desc": "One of Lucknow's oldest markets (1840s) \u2014 Tunday Kababi, Wahid biryani and Prakash ki kulfi",
    "wiki": "Aminabad,_Lucknow",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kashi Vishwanath Temple",
+   "cat": "religious",
+   "lat": 25.3108,
+   "lng": 83.0106,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Varanasi's great Shiva temple, rebuilt in 1780 by Ahilyabai Holkar, its spire plated with gold",
+   "wiki": "Kashi_Vishwanath_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Deogarh Temples",
+   "cat": "history",
+   "lat": 24.526,
+   "lng": 78.238,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Gupta-era Dashavatara temple to Vishnu, and a hill fort full of Jain temples from the 8th\u20139th century on",
+   "wiki": "Deogarh,_Uttar_Pradesh",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rumi Darwaza, Lucknow",
+   "cat": "history",
+   "lat": 26.8606,
+   "lng": 80.9158,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "18 m gateway of 1784 between Lucknow's two Imambaras, modelled on Istanbul's Sublime Porte",
+   "wiki": "Rumi_Darwaza",
    "best": "Oct\u2013Mar"
   }
  ]

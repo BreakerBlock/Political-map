@@ -106,7 +106,7 @@
    "lng": 84.855,
    "state": "Bihar",
    "stateCode": "BR",
-   "desc": "One of the largest Buddhist stupas, a protected national monument",
+   "desc": "One of the largest Buddhist stupas: brick, about 32 m tall, begun under Ashoka c. 250 BCE",
    "wiki": "Kesariya_Stupa",
    "best": "Oct\u2013Mar"
   },
@@ -301,17 +301,6 @@
    "desc": "Bihar's largest sanctuary (1979, 1,505 km\u00b2) on the Kaimur plateau; leopards, sloth bears",
    "wiki": "Kaimur_Wildlife_Sanctuary",
    "best": "Jul\u2013Feb"
-  },
-  {
-   "name": "Kesaria Stupa",
-   "cat": "history",
-   "lat": 26.3341,
-   "lng": 84.8548,
-   "state": "Bihar",
-   "stateCode": "BR",
-   "desc": "Brick stupa about 32 m tall, begun under Ashoka c. 250 BCE",
-   "wiki": "Kesaria_Stupa",
-   "best": "Oct\u2013Mar"
   },
   {
    "name": "Rohtasgarh Fort",

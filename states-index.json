@@ -39,37 +39,37 @@
   "name": "Delhi",
   "lat": 28.6,
   "lng": 77.2,
-  "count": 30
+  "count": 29
  },
  "RJ": {
   "name": "Rajasthan",
   "lat": 26.6,
   "lng": 73.0,
-  "count": 70
+  "count": 74
  },
  "UP": {
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 49
+  "count": 52
  },
  "BR": {
   "name": "Bihar",
   "lat": 25.7,
   "lng": 85.6,
-  "count": 34
+  "count": 33
  },
  "GJ": {
   "name": "Gujarat",
   "lat": 22.6,
   "lng": 71.6,
-  "count": 53
+  "count": 54
  },
  "MP": {
   "name": "Madhya Pradesh",
   "lat": 23.4,
   "lng": 78.6,
-  "count": 39
+  "count": 43
  },
  "CG": {
   "name": "Chhattisgarh",
@@ -93,13 +93,13 @@
   "name": "Odisha",
   "lat": 20.4,
   "lng": 84.6,
-  "count": 35
+  "count": 36
  },
  "MH": {
   "name": "Maharashtra",
   "lat": 19.3,
   "lng": 76.2,
-  "count": 101
+  "count": 103
  },
  "TS": {
   "name": "Telangana",
@@ -111,13 +111,13 @@
   "name": "Andhra Pradesh",
   "lat": 15.7,
   "lng": 79.9,
-  "count": 33
+  "count": 34
  },
  "KA": {
   "name": "Karnataka",
   "lat": 14.8,
   "lng": 76.1,
-  "count": 87
+  "count": 89
  },
  "GA": {
   "name": "Goa",
@@ -129,13 +129,13 @@
   "name": "Kerala",
   "lat": 10.4,
   "lng": 76.4,
-  "count": 72
+  "count": 73
  },
  "TN": {
   "name": "Tamil Nadu",
   "lat": 11.0,
   "lng": 78.5,
-  "count": 74
+  "count": 78
  },
  "AS": {
   "name": "Assam",

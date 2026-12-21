@@ -1082,6 +1082,28 @@
    "desc": "Pune sweet and farsan house founded in 1950, famous for its bakarwadi",
    "wiki": "Chitale_Bandhu_Mithaiwale",
    "best": "All year"
+  },
+  {
+   "name": "Chhatrapati Shivaji Terminus",
+   "cat": "history",
+   "lat": 18.9398,
+   "lng": 72.8354,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's Victorian Gothic railway station of 1878\u201388 \u2014 a World Heritage Site with 18 working platforms",
+   "wiki": "Chhatrapati_Shivaji_Terminus",
+   "best": "All year"
+  },
+  {
+   "name": "Marine Drive, Mumbai",
+   "cat": "scenic",
+   "lat": 18.944,
+   "lng": 72.823,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "3 km seafront promenade lined with Art Deco buildings; its night lights are the 'Queen's Necklace'",
+   "wiki": "Marine_Drive,_Mumbai",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

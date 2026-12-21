@@ -921,6 +921,28 @@
    "desc": "Gandhi Bazaar caf\u00e9 serving its crisp, buttery masala dosa since 1943",
    "wiki": "Vidyarthi_Bhavan",
    "best": "All year"
+  },
+  {
+   "name": "Shivanasamudra Falls",
+   "cat": "scenic",
+   "lat": 12.2917,
+   "lng": 77.175,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "The Kaveri splits and drops about 90 m in twin falls, spreading up to 300 m wide in the monsoon",
+   "wiki": "Shivanasamudra_Falls",
+   "best": "Jul\u2013Dec"
+  },
+  {
+   "name": "Lalbagh Botanical Garden",
+   "cat": "scenic",
+   "lat": 12.95,
+   "lng": 77.59,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hyder Ali's 1760 garden of 240 acres, with a glasshouse and flower shows around 26 January and 15 August",
+   "wiki": "Lal_Bagh",
+   "best": "All year"
   }
  ]
 }

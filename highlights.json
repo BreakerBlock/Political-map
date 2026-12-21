@@ -646,16 +646,6 @@
    "best": "Oct\u2013Mar"
   },
   {
-   "name": "Kalamkari",
-   "cat": "arts",
-   "lat": 13.75,
-   "lng": 79.7,
-   "state": "Tamil Nadu",
-   "stateCode": "TN",
-   "desc": "Hand-painted temple cloth art",
-   "wiki": "Kalamkari"
-  },
-  {
    "name": "Chennai South Indian",
    "cat": "cuisine",
    "lat": 13.08,
@@ -949,11 +939,11 @@
   {
    "name": "Hemis Festival",
    "cat": "festivals",
-   "lat": 33.78,
-   "lng": 77.37,
+   "lat": 33.9125,
+   "lng": 77.7028,
    "state": "Ladakh",
    "stateCode": "LA",
-   "desc": "Masked dances at monastery",
+   "desc": "Masked cham dances in the courtyard of Ladakh's great Drukpa monastery",
    "wiki": "Hemis_Monastery",
    "best": "Jun\u2013Jul"
   },
@@ -1567,16 +1557,6 @@
    "desc": "73 m victory tower",
    "wiki": "Qutb_Minar",
    "best": "Oct\u2013Mar"
-  },
-  {
-   "name": "Old Delhi Food",
-   "cat": "cuisine",
-   "lat": 28.65,
-   "lng": 77.23,
-   "state": "Delhi",
-   "stateCode": "DL",
-   "desc": "Chandni Chowk kebabs and paranthas",
-   "wiki": "Chandni_Chowk"
   },
   {
    "name": "Havelock Island",
@@ -2830,7 +2810,7 @@
    "lng": 84.855,
    "state": "Bihar",
    "stateCode": "BR",
-   "desc": "One of the largest Buddhist stupas, a protected national monument",
+   "desc": "One of the largest Buddhist stupas: brick, about 32 m tall, begun under Ashoka c. 250 BCE",
    "wiki": "Kesariya_Stupa",
    "best": "Oct\u2013Mar"
   },
@@ -4458,8 +4438,8 @@
   {
    "name": "Behdienkhlam, Jowai",
    "cat": "festivals",
-   "lat": 25.3,
-   "lng": 92.15,
+   "lat": 25.45,
+   "lng": 92.2,
    "state": "Meghalaya",
    "stateCode": "ML",
    "desc": "Pnar festival 'to drive away disease': logs are paraded and plunged into a mud pool",
@@ -8381,7 +8361,161 @@
    "stateCode": "NL",
    "desc": "One of the oldest Angami villages, 15 km south of Kohima in the foothills of Mount Japf\u00fc; Kisama, the Hornbill venue, sits on its land",
    "wiki": "Kigwema"
+  },
+  {
+   "name": "Junagarh Fort, Bikaner",
+   "cat": "history",
+   "lat": 28.02,
+   "lng": 73.32,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Bikaner's walled palace-fort of 1589\u201394, with 37 bastions, seven gates and a museum inside",
+   "wiki": "Junagarh_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ranthambore Fort",
+   "cat": "history",
+   "lat": 26.0203,
+   "lng": 76.455,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Fort rising about 200 m above the tiger forest, with a much-loved Ganesha temple; UNESCO Hill Forts of Rajasthan",
+   "wiki": "Ranthambore_Fort",
+   "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Jal Mahal, Jaipur",
+   "cat": "scenic",
+   "lat": 26.9537,
+   "lng": 75.8463,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Five-storey sandstone palace of c. 1699 standing in Man Sagar Lake, its lower floors under water",
+   "wiki": "Jal_Mahal",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sambhar Salt Lake",
+   "cat": "scenic",
+   "lat": 26.9417,
+   "lng": 75.0764,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "India's largest inland salt lake, a Ramsar site where flamingos winter in their thousands",
+   "wiki": "Sambhar_Salt_Lake",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Chhatrapati Shivaji Terminus",
+   "cat": "history",
+   "lat": 18.9398,
+   "lng": 72.8354,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Mumbai's Victorian Gothic railway station of 1878\u201388 \u2014 a World Heritage Site with 18 working platforms",
+   "wiki": "Chhatrapati_Shivaji_Terminus",
+   "best": "All year"
+  },
+  {
+   "name": "Marine Drive, Mumbai",
+   "cat": "scenic",
+   "lat": 18.944,
+   "lng": 72.823,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "3 km seafront promenade lined with Art Deco buildings; its night lights are the 'Queen's Necklace'",
+   "wiki": "Marine_Drive,_Mumbai",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kashi Vishwanath Temple",
+   "cat": "religious",
+   "lat": 25.3108,
+   "lng": 83.0106,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Varanasi's great Shiva temple, rebuilt in 1780 by Ahilyabai Holkar, its spire plated with gold",
+   "wiki": "Kashi_Vishwanath_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Raneh Falls",
+   "cat": "scenic",
+   "lat": 24.884,
+   "lng": 80.044,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Falls about 30 m high on the Ken, 20 km from Khajuraho; extra cascades appear in the monsoon",
+   "wiki": "Raneh_Falls",
+   "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Gangaikonda Cholapuram",
+   "cat": "history",
+   "lat": 11.2064,
+   "lng": 79.4483,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rajendra Chola's capital, founded c. 1025, and its temple of 1035 \u2014 a UNESCO Great Living Chola Temple",
+   "wiki": "Gangaikonda_Cholapuram",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Airavatesvara Temple, Darasuram",
+   "cat": "religious",
+   "lat": 10.9484,
+   "lng": 79.3567,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rajaraja II's 12th-century stone temple with 'singing steps', one of UNESCO's Great Living Chola Temples",
+   "wiki": "Airavatesvara_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Pichavaram Mangroves",
+   "cat": "scenic",
+   "lat": 11.4325,
+   "lng": 79.7808,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Vast mangrove forest between the Vellar and Coleroon estuaries, with about 177 bird species",
+   "wiki": "Pichavaram",
+   "best": "Nov\u2013Jan"
+  },
+  {
+   "name": "Dhanushkodi",
+   "cat": "scenic",
+   "lat": 9.154,
+   "lng": 79.444,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Ghost town at the tip of Pamban Island, wrecked by the 1964 cyclone \u2014 the road out runs between two seas",
+   "wiki": "Dhanushkodi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Shivanasamudra Falls",
+   "cat": "scenic",
+   "lat": 12.2917,
+   "lng": 77.175,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "The Kaveri splits and drops about 90 m in twin falls, spreading up to 300 m wide in the monsoon",
+   "wiki": "Shivanasamudra_Falls",
+   "best": "Jul\u2013Dec"
+  },
+  {
+   "name": "Qutb Shahi Tombs",
+   "cat": "history",
+   "lat": 17.395,
+   "lng": 78.396,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Domed royal tombs near Golconda, begun in 1543 and restored from 2013",
+   "wiki": "Qutb_Shahi_tombs",
+   "best": "Oct\u2013Mar"
   }
  ],
- "total": 1435
+ "total": 1456
 }

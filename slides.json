@@ -1342,6 +1342,16 @@
      "line": "Climb with the yatra to a sacred lake beneath Chamba's Kailash on Radhashtami.",
      "season": "Aug\u2013Sep",
      "title": "Manimahesh Yatra"
+    },
+    {
+     "key": "UP|Kashi Vishwanath Temple",
+     "line": "Join the pre-dawn queue for Mangala aarti at Varanasi's gold-spired Shiva temple.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MP|Chausath Yogini Temple, Mitaoli",
+     "line": "A perfect stone ring on a hilltop: 65 chambers around an open-air Shiva shrine.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1549,6 +1559,21 @@
      "line": "Step into 1,500-year-old laterite caves near Sanquelim, the 'Pandava Caves'.",
      "season": "Oct\u2013Mar",
      "title": "Arvalem Caves"
+    },
+    {
+     "key": "RJ|Junagarh Fort, Bikaner",
+     "line": "Four centuries of Bikaner palaces behind 37 bastions and seven gates.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TN|Gangaikonda Cholapuram",
+     "line": "Rajendra Chola's lost capital, where the great temple of 1035 still stands in the fields.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TS|Qutb Shahi Tombs",
+     "line": "A garden of domes where the sultans of Golconda lie.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1729,6 +1754,36 @@
     {
      "key": "JK|Bhaderwah",
      "line": "Doda's 'Chota Kashmir' \u2014 meadows, a hill fort and the Vasuki Nag temple."
+    },
+    {
+     "key": "RJ|Jal Mahal, Jaipur",
+     "line": "A palace in the middle of Man Sagar Lake, its lower floors hidden under the water.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "RJ|Sambhar Salt Lake",
+     "line": "White salt pans to the horizon, and pink clouds of flamingos in winter.",
+     "season": "Nov\u2013Feb"
+    },
+    {
+     "key": "TN|Dhanushkodi",
+     "line": "Drive out to the tip of Pamban Island: a ghost town on a spit of sand between two seas.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TN|Pichavaram Mangroves",
+     "line": "Channels winding under a mangrove canopy where the Vellar and Coleroon meet the sea.",
+     "season": "Nov\u2013Jan"
+    },
+    {
+     "key": "KA|Shivanasamudra Falls",
+     "line": "The Kaveri at full monsoon roar, dropping about 90 m over a rock wall.",
+     "season": "Jul\u2013Dec"
+    },
+    {
+     "key": "MH|Marine Drive, Mumbai",
+     "line": "Sunset on the sea wall, then watch the Queen's Necklace light up.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -2288,6 +2343,355 @@
      "line": "Meet the Pather casters of Natchiarkoil, makers of GI-tagged brass temple lamps.",
      "season": "Oct\u2013Mar",
      "title": "Brass lamps of Nachiarkoil"
+    }
+   ]
+  },
+  {
+   "id": "worldheritage",
+   "title": "World Heritage India",
+   "kicker": "All 44 UNESCO sites, in the order they were listed",
+   "slides": [
+    {
+     "key": "MH|Ajanta Caves",
+     "yr": 1983,
+     "type": "Cultural",
+     "line": "Buddhist cave halls painted and carved into a horseshoe gorge \u2014 among the first sites India listed."
+    },
+    {
+     "key": "MH|Ellora Caves",
+     "yr": 1983,
+     "type": "Cultural",
+     "line": "Thirty-four rock-cut temples and monasteries, crowned by the Kailasa temple."
+    },
+    {
+     "key": "UP|Agra Fort",
+     "yr": 1983,
+     "type": "Cultural",
+     "line": "The Mughals' red sandstone citadel, upriver from the Taj."
+    },
+    {
+     "key": "UP|Taj Mahal",
+     "yr": 1983,
+     "type": "Cultural",
+     "line": "Marble, minarets and a garden on the Yamuna, built by Shah Jahan for Mumtaz Mahal."
+    },
+    {
+     "key": "OD|Konark Sun Temple",
+     "yr": 1984,
+     "type": "Cultural",
+     "line": "A 13th-century temple shaped as the Sun God's colossal stone chariot."
+    },
+    {
+     "key": "TN|Mahabalipuram",
+     "yr": 1984,
+     "type": "Cultural",
+     "title": "Group of Monuments at Mahabalipuram",
+     "line": "Rathas, rock reliefs and the Shore Temple, cut by the Pallavas beside the sea."
+    },
+    {
+     "key": "AS|Kaziranga NP",
+     "yr": 1985,
+     "type": "Natural",
+     "title": "Kaziranga National Park",
+     "line": "Floodplain grassland that is home to about two-thirds of the world's greater one-horned rhinos."
+    },
+    {
+     "key": "AS|Manas NP",
+     "yr": 1985,
+     "type": "Natural",
+     "title": "Manas Wildlife Sanctuary",
+     "line": "Himalayan foothill forest and grassland, refuge of the pygmy hog and golden langur."
+    },
+    {
+     "key": "RJ|Keoladeo Ghana NP",
+     "yr": 1985,
+     "type": "Natural",
+     "title": "Keoladeo National Park",
+     "line": "Bharatpur's former royal duck-shooting marsh, now one of Asia's great bird havens."
+    },
+    {
+     "key": "GA|Basilica of Bom Jesus",
+     "yr": 1986,
+     "type": "Cultural",
+     "title": "Churches and Convents of Goa",
+     "line": "Seven churches and convents of Old Goa, including the basilica that holds St Francis Xavier's remains.",
+     "also": [
+      "GA|Se Cathedral"
+     ]
+    },
+    {
+     "key": "MP|Khajuraho",
+     "yr": 1986,
+     "type": "Cultural",
+     "title": "Khajuraho Group of Monuments",
+     "line": "Chandela temples whose walls teem with sculpture; 23 Hindu and Jain temples survive."
+    },
+    {
+     "key": "KA|Hampi",
+     "yr": 1986,
+     "type": "Cultural",
+     "title": "Group of Monuments at Hampi",
+     "line": "The boulder-strewn ruins of the Vijayanagara capital on the Tungabhadra."
+    },
+    {
+     "key": "UP|Fatehpur Sikri",
+     "yr": 1986,
+     "type": "Cultural",
+     "line": "Akbar's short-lived capital, entered through the towering Buland Darwaza."
+    },
+    {
+     "key": "KA|Pattadakal",
+     "yr": 1987,
+     "type": "Cultural",
+     "title": "Group of Monuments at Pattadakal",
+     "line": "Nine Hindu temples and a Jain one, where northern and southern temple styles meet."
+    },
+    {
+     "key": "MH|Elephanta Caves",
+     "yr": 1987,
+     "type": "Cultural",
+     "line": "Rock-cut Shiva cave temples on an island in Mumbai harbour."
+    },
+    {
+     "key": "TN|Brihadisvara Temple",
+     "yr": 1987,
+     "type": "Cultural",
+     "title": "Great Living Chola Temples",
+     "line": "Three Chola temples still in worship: Thanjavur, Gangaikonda Cholapuram and Darasuram.",
+     "also": [
+      "TN|Gangaikonda Cholapuram",
+      "TN|Airavatesvara Temple, Darasuram"
+     ]
+    },
+    {
+     "key": "WB|Sundarbans",
+     "yr": 1987,
+     "type": "Natural",
+     "title": "Sundarbans National Park",
+     "line": "Tidal mangroves of the Ganga delta, where the tigers swim."
+    },
+    {
+     "key": "UK|Valley of Flowers",
+     "yr": 1988,
+     "type": "Natural",
+     "title": "Nanda Devi & Valley of Flowers",
+     "line": "High meadows that bloom through the monsoon, paired with the wilderness around Nanda Devi.",
+     "also": [
+      "UK|Nanda Devi National Park"
+     ]
+    },
+    {
+     "key": "MP|Sanchi Stupa",
+     "yr": 1989,
+     "type": "Cultural",
+     "title": "Buddhist Monuments at Sanchi",
+     "line": "The Great Stupa and its carved gateways, one of the oldest Buddhist sanctuaries standing."
+    },
+    {
+     "key": "DL|Humayun's Tomb",
+     "yr": 1993,
+     "type": "Cultural",
+     "line": "The garden tomb that set the pattern for the Taj."
+    },
+    {
+     "key": "DL|Qutub Minar",
+     "yr": 1993,
+     "type": "Cultural",
+     "title": "Qutb Minar complex",
+     "line": "Delhi's soaring sandstone minaret, with the Iron Pillar and Alai Darwaza at its foot."
+    },
+    {
+     "key": "WB|Batasia Loop",
+     "yr": 1999,
+     "type": "Cultural",
+     "title": "Mountain Railways of India",
+     "wiki": "Darjeeling_Himalayan_Railway",
+     "line": "Darjeeling's toy train coils round this spiral; the Nilgiri and Kalka\u2013Shimla lines share the listing."
+    },
+    {
+     "key": "BR|Bodh Gaya",
+     "yr": 2002,
+     "type": "Cultural",
+     "title": "Mahabodhi Temple Complex",
+     "line": "The Mahabodhi Temple, beside the Bodhi tree where the Buddha attained enlightenment."
+    },
+    {
+     "key": "MP|Bhimbetka Caves",
+     "yr": 2003,
+     "type": "Cultural",
+     "title": "Rock Shelters of Bhimbetka",
+     "line": "Prehistoric paintings across five clusters of rock shelters in the Vindhyan foothills."
+    },
+    {
+     "key": "MH|Chhatrapati Shivaji Terminus",
+     "yr": 2004,
+     "type": "Cultural",
+     "line": "Domes, turrets and commuter trains: Mumbai's Victorian Gothic station, finished in 1888."
+    },
+    {
+     "key": "GJ|Champaner-Pavagadh",
+     "yr": 2004,
+     "type": "Cultural",
+     "title": "Champaner-Pavagadh Archaeological Park",
+     "line": "A pre-Mughal city of mosques and forts below the hilltop Kalika Mata temple."
+    },
+    {
+     "key": "DL|Red Fort",
+     "yr": 2007,
+     "type": "Cultural",
+     "title": "Red Fort Complex",
+     "line": "Shah Jahan's palace-fort, where the Prime Minister raises the flag each Independence Day."
+    },
+    {
+     "key": "RJ|Jantar Mantar Jaipur",
+     "yr": 2010,
+     "type": "Cultural",
+     "title": "Jantar Mantar, Jaipur",
+     "line": "Sawai Jai Singh's observatory of giant masonry instruments for reading the sky."
+    },
+    {
+     "key": "MH|Kaas Plateau",
+     "yr": 2012,
+     "type": "Natural",
+     "title": "Western Ghats",
+     "line": "Thirty-nine sites along the mountains from Maharashtra to Tamil Nadu \u2014 this one erupts in wildflowers after the rains.",
+     "also": [
+      "MH|Chandoli National Park",
+      "KL|Eravikulam NP",
+      "KL|Silent Valley NP"
+     ]
+    },
+    {
+     "key": "RJ|Amber Fort",
+     "yr": 2013,
+     "type": "Cultural",
+     "title": "Hill Forts of Rajasthan",
+     "line": "Six Rajput forts: Amber, Chittorgarh, Kumbhalgarh, Ranthambore, Gagron and Jaisalmer.",
+     "also": [
+      "RJ|Chittorgarh Fort",
+      "RJ|Kumbhalgarh Fort",
+      "RJ|Ranthambore Fort",
+      "RJ|Gagron Fort",
+      "RJ|Jaisalmer Fort"
+     ]
+    },
+    {
+     "key": "GJ|Rani ki Vav",
+     "yr": 2014,
+     "type": "Cultural",
+     "title": "Rani-ki-Vav, the Queen's Stepwell",
+     "line": "Patan's stepwell, an inverted temple of sculpture sinking seven levels into the earth."
+    },
+    {
+     "key": "HP|Great Himalayan NP",
+     "yr": 2014,
+     "type": "Natural",
+     "title": "Great Himalayan National Park",
+     "line": "Kullu's alpine peaks, meadows and forests, haunt of the western tragopan."
+    },
+    {
+     "key": "BR|Nalanda",
+     "yr": 2016,
+     "type": "Cultural",
+     "title": "Nalanda Mahavihara",
+     "line": "Ruins of the great Buddhist monastic university of ancient India."
+    },
+    {
+     "key": "SK|Khangchendzonga NP",
+     "yr": 2016,
+     "type": "Mixed",
+     "title": "Khangchendzonga National Park",
+     "line": "India's only 'mixed' site: a sacred landscape beneath the world's third-highest mountain."
+    },
+    {
+     "key": "CH|Capitol Complex",
+     "yr": 2016,
+     "type": "Cultural",
+     "title": "The Architectural Work of Le Corbusier",
+     "line": "Chandigarh's government quarter, India's share of a listing across seven countries.",
+     "also": [
+      "CH|Open Hand Monument"
+     ]
+    },
+    {
+     "key": "GJ|Manek Chowk Night Market",
+     "yr": 2017,
+     "type": "Cultural",
+     "title": "Historic City of Ahmadabad",
+     "wiki": "Ahmedabad",
+     "line": "The walled city of pols, mosques and carved havelis, with Manek Chowk at its heart."
+    },
+    {
+     "key": "MH|Marine Drive, Mumbai",
+     "yr": 2018,
+     "type": "Cultural",
+     "title": "Victorian Gothic & Art Deco Ensembles of Mumbai",
+     "line": "Two facing eras: Victorian Gothic civic buildings and the Art Deco sweep towards the sea."
+    },
+    {
+     "key": "RJ|Hawa Mahal",
+     "yr": 2019,
+     "type": "Cultural",
+     "title": "Jaipur City",
+     "line": "Sawai Jai Singh's planned pink city of straight streets and bazaars.",
+     "also": [
+      "RJ|City Palace Jaipur"
+     ]
+    },
+    {
+     "key": "TS|Ramappa Temple",
+     "yr": 2021,
+     "type": "Cultural",
+     "title": "Kakatiya Rudreshwara (Ramappa) Temple",
+     "line": "A Kakatiya temple of floating bricks, with dancers carved in stone."
+    },
+    {
+     "key": "GJ|Dholavira",
+     "yr": 2021,
+     "type": "Cultural",
+     "title": "Dholavira: a Harappan City",
+     "line": "A Harappan city on an island in the Rann, with remarkable reservoirs."
+    },
+    {
+     "key": "WB|Poush Mela, Santiniketan",
+     "yr": 2023,
+     "type": "Cultural",
+     "title": "Santiniketan",
+     "line": "Rabindranath Tagore's open-air university town, busiest at the December Poush Mela."
+    },
+    {
+     "key": "KA|Halebidu-Belur",
+     "yr": 2023,
+     "type": "Cultural",
+     "title": "Sacred Ensembles of the Hoysalas",
+     "line": "Star-shaped, lace-carved temples at Belur, Halebidu and Somanathapura.",
+     "also": [
+      "KA|Chennakeshava Temple, Somanathapura"
+     ]
+    },
+    {
+     "key": "AS|Charaideo Moidams",
+     "yr": 2024,
+     "type": "Cultural",
+     "title": "Moidams of the Ahom Dynasty",
+     "line": "Grassy burial mounds of the Ahom kings, who ruled Assam for some 600 years."
+    },
+    {
+     "key": "MH|Raigad Fort",
+     "yr": 2025,
+     "type": "Cultural",
+     "title": "Maratha Military Landscapes of India",
+     "line": "Twelve Maratha forts, from Shivaji's capital at Raigad to Gingee in Tamil Nadu \u2014 India's newest listing.",
+     "also": [
+      "MH|Rajgad Fort Trek",
+      "MH|Lohagad Fort Trek",
+      "MH|Shivneri Fort",
+      "MH|Pratapgad",
+      "MH|Panhala Fort",
+      "MH|Vijaydurg Fort",
+      "MH|Sindhudurg Fort",
+      "TN|Gingee Fort"
+     ]
     }
    ]
   },

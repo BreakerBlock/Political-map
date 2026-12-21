@@ -96,7 +96,7 @@ header h1 span{color:var(--accent)}
 /* ── State filter ── */
 .state-filter{padding:8px 14px;border-bottom:1px solid var(--border-light);display:flex;gap:8px;align-items:center}
 .state-filter label{font-size:0.68rem;color:var(--ink-dim);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;white-space:nowrap}
-.state-filter select{flex:1;padding:7px 10px;border-radius:7px;border:1px solid var(--border);background:var(--parchment);color:var(--ink);font-family:inherit;font-size:0.78rem;outline:none;cursor:pointer}
+.state-filter select{flex:1;min-width:0;text-overflow:ellipsis;padding:7px 10px;border-radius:7px;border:1px solid var(--border);background:var(--parchment);color:var(--ink);font-family:inherit;font-size:0.78rem;outline:none;cursor:pointer}
 .state-filter select:focus{border-color:var(--accent)}
 
 /* ── Search ── */
@@ -189,6 +189,12 @@ header h1 span{color:var(--accent)}
 .pop-desc{font-size:12.5px;color:var(--ink-dim);line-height:1.5}
 .pop-best{display:inline-flex;align-items:center;gap:5px;margin-top:7px;padding:3px 9px 3px 7px;border-radius:20px;background:rgba(232,119,34,.1);color:#9a4a0c;font-size:11px;font-weight:600}
 .pop-best svg{width:12px;height:12px}
+.pop-whs{display:flex;align-items:center;gap:8px;width:100%;margin-top:9px;padding:7px 10px;border:1px solid rgba(31,107,92,.28);border-radius:11px;background:linear-gradient(120deg,rgba(31,107,92,.12),rgba(201,162,39,.12));color:#17584b;font:600 11.5px/1.3 'DM Sans',sans-serif;text-align:left;cursor:pointer;transition:background .15s,border-color .15s}
+.pop-whs:hover{border-color:#1F6B5C;background:linear-gradient(120deg,rgba(31,107,92,.2),rgba(201,162,39,.18))}
+.pop-whs svg{width:20px;height:20px;flex-shrink:0;color:#1F6B5C}
+.pop-whs small{display:block;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.pop-whs em{margin-left:auto;font-style:normal;font-weight:700;font-size:10.5px;white-space:nowrap}
+.pc-whs{color:#1F6B5C;font-weight:700;flex-shrink:0}
 .pop-best b{font-weight:800}
 .pop-links{display:flex;gap:4px;margin-top:9px}
 .pop-links a{white-space:nowrap;flex:1 1 auto;justify-content:center;min-width:0;overflow:hidden}
@@ -352,6 +358,7 @@ body.tl-dragging .tl-day{opacity:.25;transition:opacity .15s}
 .btn-hl svg{width:15px;height:15px;flex-shrink:0}
 .mustdo{display:flex;align-items:center;gap:6px;margin-top:6px;overflow-x:auto;scrollbar-width:none;padding:4px 4px 4px 1px}
 .mustdo::-webkit-scrollbar{display:none}
+@media(min-width:761px){.mustdo{flex-wrap:wrap;row-gap:9px;overflow:visible}}
 .mustdo-lbl{font-size:0.6rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-dim);white-space:nowrap;margin-right:2px;display:flex;align-items:center;gap:4px}
 .mustdo-lbl svg{width:11px;height:11px;color:#C73E6B}
 .md-chip{flex-shrink:0;width:24px;height:24px;border-radius:50%;border:none;background:var(--c);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px var(--surface),0 0 0 3.5px color-mix(in srgb,var(--c) 45%,transparent);transition:transform .15s}
@@ -557,7 +564,8 @@ body.flying .leaflet-control-scale{opacity:0;transition:opacity .3s}
 .md-chip.md-dice{background:linear-gradient(135deg,#138808,#0E7C86);--c:#0E7C86;color:#fff}
 .md-chip.md-toy{background:linear-gradient(135deg,#B8862B,#8A2B2B);--c:#B8862B;color:#fff}
 .md-chip.md-gt{background:linear-gradient(135deg,#1F5F8B,#2C1810);--c:#1F5F8B;color:#fff}
-.md-chip.md-fly svg,.md-chip.md-dice svg,.md-chip.md-toy svg,.md-chip.md-gt svg{width:14px;height:14px}
+.md-chip.md-whs{background:linear-gradient(135deg,#1F6B5C,#C9A227);--c:#1F6B5C;color:#fff}
+.md-chip.md-whs svg,.md-chip.md-fly svg,.md-chip.md-dice svg,.md-chip.md-toy svg,.md-chip.md-gt svg{width:14px;height:14px}
 /* State stories: closing "Getting there" slide */
 .st-hubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:16px;max-width:760px}
 .st-hub{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;background:rgba(20,12,6,.32);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;text-align:left;font:500 .8rem 'DM Sans',sans-serif;cursor:pointer;transition:background .15s,transform .12s}
@@ -1463,7 +1471,7 @@ function popupHTML(p,img,done){
     +(p.wiki?`<a href="https://en.wikipedia.org/wiki/${wikiEnc(p.wiki)}" target="_blank" rel="noopener">${LINK_ICONS.wiki}Wikipedia</a>`:'')
     +`<a href="${editMailto(p)}" title="Email a correction to BharatYatra">${LINK_ICONS.edit}Suggest edit</a></div>`;
   const best=p.best?`<div class="pop-best" title="Best time to visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Best time <b>${esc(p.best)}</b></div>`:'';
-  return `${hero}<div class="pop-body"><div class="pop-desc">${esc(p.desc)}</div>${best}${gettingThereHTML(p)}${links}<div class="pop-acts">${tripBtnHTML(p)}<button class="pop-near" data-near="${encodeURIComponent(placeKey(p))}" title="Show places near ${esc(p.name)}">${NEAR_SVG}Nearby</button></div></div>`;
+  return `${hero}<div class="pop-body"><div class="pop-desc">${esc(p.desc)}</div>${best}${whsHTML(p)}${gettingThereHTML(p)}${links}<div class="pop-acts">${tripBtnHTML(p)}<button class="pop-near" data-near="${encodeURIComponent(placeKey(p))}" title="Show places near ${esc(p.name)}">${NEAR_SVG}Nearby</button></div></div>`;
 }
 /* ── Wikipedia photos ──
    Why images used to fail on desktop: the code rewrote every thumbnail URL to an arbitrary width
@@ -1580,7 +1588,7 @@ function render(){
     const card=document.createElement('div');
     card.className='place-card';card.style.setProperty('--c',c.color);card.style.animationDelay=Math.min(listEl.childElementCount,12)*18+'ms';
     const k=placeKey(p);card.dataset.key=k;
-    card.innerHTML=`<div class="pc-swatch" style="background:${c.color}">${ICONS[p.cat]||ICONS.scenic}</div><div class="pc-text"><h3>${esc(p.name)}</h3><div class="pc-meta"><span class="pc-cat">${c.label}</span><i></i><span>${esc(p.state)}</span>${p.best?`<i></i><span class="pc-best" title="Best time to visit">${esc(p.best)}</span>`:''}</div>${near?`<div class="pc-near" title="Straight-line distance from ${esc(near.name)}">${PIN_SVG}${nd.get(p)<1?'Under 1 km':'~'+fmtKm(nd.get(p))} from ${esc(near.me?'you':near.name)}</div>`:''}<p>${esc(p.desc)}</p>${cardHubsHTML(p)}</div><button class="pc-add" aria-label="Add to trip"></button>`;
+    card.innerHTML=`<div class="pc-swatch" style="background:${c.color}">${ICONS[p.cat]||ICONS.scenic}</div><div class="pc-text"><h3>${esc(p.name)}</h3><div class="pc-meta"><span class="pc-cat">${c.label}</span><i></i><span>${esc(p.state)}</span>${p.best?`<i></i><span class="pc-best" title="Best time to visit">${esc(p.best)}</span>`:''}${whsTag(p)}</div>${near?`<div class="pc-near" title="Straight-line distance from ${esc(near.name)}">${PIN_SVG}${nd.get(p)<1?'Under 1 km':'~'+fmtKm(nd.get(p))} from ${esc(near.me?'you':near.name)}</div>`:''}<p>${esc(p.desc)}</p>${cardHubsHTML(p)}</div><button class="pc-add" aria-label="Add to trip"></button>`;
     card.onclick=()=>focusPlace(p);
     card.querySelector('.pc-add').onclick=e=>{e.stopPropagation();toggleTrip(k)};
     listEl.appendChild(card);
@@ -1840,6 +1848,8 @@ const TRIP_LS='bharatyatra.trip.v1';
 let trip=[];
 const tripLayer=L.layerGroup().addTo(map);
 let _pIdx=null,_pIdxSrc=null,_pIdxLen=-1;
+/* Duplicate entries merged on 2026-12-21: saved trips and old shared links still resolve */
+const MERGED={'BR|Kesaria Stupa':'BR|Kesariya Stupa','DL|Old Delhi Food':'DL|Old Delhi Food Trail','TS|Pembarthy Brassware':'TS|Pembarthi Metal Craft','TN|Kalamkari':'AP|Kalamkari Srikalahasti'};
 const findPlace=k=>{if(_pIdxSrc!==allPlaces||_pIdxLen!==allPlaces.length){_pIdx=new Map();for(const p of allPlaces){const k=placeKey(p);if(!_pIdx.has(k))_pIdx.set(k,p)}_pIdxSrc=allPlaces;_pIdxLen=allPlaces.length}return _pIdx.get(k)};
 const inTrip=p=>trip.includes(placeKey(p));
 function tripBtnHTML(p){
@@ -2285,7 +2295,7 @@ document.getElementById('map').addEventListener('click',e=>{
   e.preventDefault();e.stopPropagation();toggleTrip(decodeURIComponent(b.dataset.trip));
 },true); // capture: Leaflet stops click propagation out of popups
 async function initTrip(){
-  const clean=keys=>Array.isArray(keys)?[...new Set(keys.filter(k=>typeof k==='string'))].slice(0,60):[];
+  const clean=keys=>Array.isArray(keys)?[...new Set(keys.filter(k=>typeof k==='string').map(k=>MERGED[k]||k))].slice(0,60):[];
   // Stops can be non-highlight places, so load their states before resolving them
   async function resolve(keys){
     const states=[...new Set(keys.map(k=>k.split('|')[0]))].filter(sc=>statesIndex[sc]&&!loadedStates[sc]);
@@ -2346,7 +2356,7 @@ function bestMonths(b){
   }
   return out;
 }
-const curatedLine=key=>{for(const d of storyDecks){if(d.gen)continue;const s=d.slides.find(x=>x.key===key);if(s)return s}return null};
+const curatedLine=key=>{for(const d of storyDecks){if(d.gen||d.id==='worldheritage')continue;const s=d.slides.find(x=>x.key===key);if(s)return s}return null};
 const hlKeys=()=>new Set(highlightPlaces.map(placeKey));
 // Every place in the repo, without putting them all on the map (state files are fetched once and cached)
 const peekCache={};
@@ -2460,6 +2470,7 @@ async function loadStories(){
   md.innerHTML=`<span class="mustdo-lbl">${SVG_PLAY}Must-do</span>`
     +`<button class="md-chip md-fly" title="Fly over India" aria-label="Fly over India: a short tour of the highlights" onclick="startFlyover()">${SVG_PLANE}</button>`
     +`<button class="md-chip md-dice" title="Surprise me: random places as stories" aria-label="Surprise me: random places as stories" onclick="openSurpriseStory()">${SVG_DICE}</button>`
+    +(storyDecks.some(d=>d.id==='worldheritage')?`<button class="md-chip md-whs" title="World Heritage India: all UNESCO sites" aria-label="World Heritage India: all of India's UNESCO sites as stories" onclick="openStory('worldheritage')">${SVG_WHS}</button>`:'')
     +(storyDecks.some(d=>d.id==='toytrains')?`<button class="md-chip md-toy" title="Heritage toy trains" aria-label="Heritage toy trains: India's mountain railways as stories" onclick="openStory('toytrains')">${SVG_TOY}</button>`:'')
     +(storyDecks.some(d=>d.id==='greattrains')?`<button class="md-chip md-gt" title="Great train journeys" aria-label="Great train journeys: famous trains and rail routes as stories" onclick="openStory('greattrains')">${SVG_TRAIN}</button>`:'')
     +`<button class="md-chip md-season" title="Best in ${MONTHS[seasonDeck().month]}" aria-label="Best in ${MONTHS[seasonDeck().month]}" onclick="openStory('season')">${SVG_CAL}</button>`
@@ -2531,7 +2542,7 @@ function renderStoryChrome(){
   document.getElementById('stTitle').textContent=d.title;
   document.getElementById('stTabs').innerHTML=storyDecks.map((x,i)=>{
     const c=CATS[x.cat]||{color:'#E2622B',label:'Highlights'};
-    const [ico,lbl,col]=x.gen==='season'?[SVG_CAL,'Best in '+MONTHS[x.month].slice(0,3),'#C73E6B']:x.gen==='surprise'?[SVG_DICE,'Surprise me','#0E7C86']:x.gen==='trip'?[SVG_ROUTE_S,'Your trip','#2C1810']:x.gen==='state'?[PIN_SVG,x.title,'#5A4432']:x.id==='toytrains'?[SVG_TOY,'Toy trains','#B8862B']:x.id==='greattrains'?[SVG_TRAIN,'Great trains','#1F5F8B']:[x.cat?ICONS[x.cat]:SVG_SPARK,x.cat?c.label:'Highlights',c.color];
+    const [ico,lbl,col]=x.gen==='season'?[SVG_CAL,'Best in '+MONTHS[x.month].slice(0,3),'#C73E6B']:x.gen==='surprise'?[SVG_DICE,'Surprise me','#0E7C86']:x.gen==='trip'?[SVG_ROUTE_S,'Your trip','#2C1810']:x.gen==='state'?[PIN_SVG,x.title,'#5A4432']:x.id==='worldheritage'?[SVG_WHS,'World Heritage','#1F6B5C']:x.id==='toytrains'?[SVG_TOY,'Toy trains','#B8862B']:x.id==='greattrains'?[SVG_TRAIN,'Great trains','#1F5F8B']:[x.cat?ICONS[x.cat]:SVG_SPARK,x.cat?c.label:'Highlights',c.color];
     return `<button class="st-tab${i===story.deck?' on':''}" style="--c:${col}" onclick="event.stopPropagation();gotoStory(${i},0,1)"><span>${ico}</span>${esc(lbl)}</button>`}).join('');
   document.getElementById('stMon').hidden=d.gen!=='season';
   document.getElementById('stShuf').hidden=d.gen!=='surprise';
@@ -2568,7 +2579,7 @@ async function gotoStory(di,i,dir){
   const season=rail?(s.season||''):(s.season||p.best||'');
   if(rail||s.kind==='go'){bg.style.setProperty('--c',d.id==='toytrains'?'#B8862B':'#1F5F8B');bg.querySelector('.st-glyph').innerHTML=d.id==='toytrains'?SVG_TOY:SVG_TRAIN}
   if(s.kind==='go')card.innerHTML=stateGoHTML(s.state);
-  else card.innerHTML=`<div>${rail?`<span class="st-chip" style="--c:${d.id==='toytrains'?'#B8862B':'#1F5F8B'}"><span>${d.id==='toytrains'?SVG_TOY:SVG_TRAIN}</span>${d.id==='toytrains'?'Heritage toy train':'Great train journey'}</span>`:`<span class="st-chip" style="--c:${c.color}"><span>${ICONS[p.cat]||ICONS.scenic}</span>${esc(c.label)}</span>`}${s.why?`<span class="st-why">${SVG_CAL}${esc(s.why)}</span>`:''}</div>`
+  else card.innerHTML=`<div>${rail?`<span class="st-chip" style="--c:${d.id==='toytrains'?'#B8862B':'#1F5F8B'}"><span>${d.id==='toytrains'?SVG_TOY:SVG_TRAIN}</span>${d.id==='toytrains'?'Heritage toy train':'Great train journey'}</span>`:d.id==='worldheritage'?`<span class="st-chip" style="--c:#1F6B5C"><span>${SVG_WHS}</span>UNESCO ${s.yr} · ${esc(s.type)}</span>`:`<span class="st-chip" style="--c:${c.color}"><span>${ICONS[p.cat]||ICONS.scenic}</span>${esc(c.label)}</span>`}${s.why?`<span class="st-why">${SVG_CAL}${esc(s.why)}</span>`:''}</div>`
     +`<h2>${esc(s.title||p.name)}</h2>`
     +`<div class="st-line">${esc(s.line||p.desc)}</div>`
     +`<div class="st-meta"><div>${PIN_SVG}${rail?'On the map: ':''}${s.title&&s.title!==p.name?esc(p.name)+', ':''}${esc(p.state)}</div>${season?`<div>${SVG_CAL}Best <b>${esc(season)}</b></div>`:''}${storyHubsHTML(p)}</div>`
@@ -2923,6 +2934,28 @@ function nearestHubs(p){
 const SVG_TOY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V9h6v8M9 12h7l2 5M3 9l1-3h4l1 3M5 6V3.5"/><circle cx="6" cy="18.5" r="2" fill="currentColor"/><circle cx="14" cy="18.5" r="2" fill="currentColor"/><path d="M18 6.5c1.2-.8 2.4-.8 3.5 0"/></svg>';
 /* Heritage mountain railways ("toy trains") near a place: within 30 km of a verified station on the line */
 const TOY_REACH=30,toyMemo={};
+/* UNESCO World Heritage: the "worldheritage" deck in slides.json holds all of India's sites (yr, type);
+   a slide's `also` lists other places on the map that belong to the same listing. */
+const SVG_WHS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M6.5 10.2L12 6.4l5.5 3.8M8.2 10.6v5.6M12 10.6v5.6M15.8 10.6v5.6M6.6 16.8h10.8"/></svg>';
+let whsMap=null;
+function whsOf(p){
+  const d=storyDecks.find(x=>x.id==='worldheritage');if(!d)return null;
+  if(!whsMap){whsMap=new Map();d.slides.forEach((s,i)=>[s.key,...(s.also||[])].forEach(k=>{if(!whsMap.has(k))whsMap.set(k,{s,i})}))}
+  return whsMap.get(placeKey(p))||null;
+}
+function whsHTML(p){
+  const w=whsOf(p);if(!w)return '';
+  return `<button type="button" class="pop-whs" onclick="openWhs(${w.i})" title="Open the World Heritage story">${SVG_WHS}<span><small>UNESCO site · ${w.s.yr}</small>${esc(w.s.title||p.name)}</span><em>Story ›</em></button>`;
+}
+const whsTag=p=>{const w=whsOf(p);return w?`<i class="whs-i"></i><span class="pc-whs" title="UNESCO World Heritage: ${esc(w.s.title||p.name)} (${w.s.yr})">UNESCO</span>`:''};
+function openWhs(i){map.closePopup();openStory('worldheritage',i)}
+/* Cards rendered before slides.json loaded: add the UNESCO tag in place */
+function tagWhsCards(){
+  document.querySelectorAll('#placeList .place-card').forEach(c=>{
+    const m=c.querySelector('.pc-meta'),p=findPlace(c.dataset.key);if(!m||!p||m.querySelector('.pc-whs'))return;
+    m.insertAdjacentHTML('beforeend',whsTag(p));
+  });
+}
 function nearToyTrain(p){
   if(!heritage.length)return null;
   const k=p.lat.toFixed(4)+','+p.lng.toFixed(4);if(k in toyMemo)return toyMemo[k];
@@ -3783,7 +3816,7 @@ function closeDesigner(){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.getElementById('designer').hidden&&document.getElementById('story').hidden)closeDesigner()});
 
-init().then(initTrip).then(loadStories).then(()=>{tagGreatTrainCards();if(location.hash==='#design')openDesigner()});
+init().then(initTrip).then(loadStories).then(()=>{tagGreatTrainCards();tagWhsCards();if(location.hash==='#design')openDesigner()});
 </script>
 </body>
 </html>

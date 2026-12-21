@@ -172,17 +172,6 @@
    "best": "All year"
   },
   {
-   "name": "Pembarthy Brassware",
-   "cat": "arts",
-   "lat": 17.69,
-   "lng": 79.117,
-   "state": "Telangana",
-   "stateCode": "TS",
-   "desc": "Village famed for embossed brass and sheet-metal art",
-   "wiki": "Pembarthy",
-   "best": "Oct\u2013Feb"
-  },
-  {
    "name": "Ananthagiri Hills",
    "cat": "adventure",
    "lat": 17.312,
@@ -381,6 +370,17 @@
    "desc": "Telangana's nine-day flower festival \u2014 women stack flowers like a temple gopuram, ending on Durgashtami",
    "wiki": "Bathukamma",
    "best": "Sep\u2013Oct"
+  },
+  {
+   "name": "Qutb Shahi Tombs",
+   "cat": "history",
+   "lat": 17.395,
+   "lng": 78.396,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Domed royal tombs near Golconda, begun in 1543 and restored from 2013",
+   "wiki": "Qutb_Shahi_tombs",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

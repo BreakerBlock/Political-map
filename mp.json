@@ -411,6 +411,50 @@
    "desc": "Ujjain's Kumbh Mela on the Shipra, held once in 12 years \u2014 the next is in 2028",
    "wiki": "Ujjain_Simhastha",
    "best": "Apr\u2013May"
+  },
+  {
+   "name": "Udayagiri Caves, Vidisha",
+   "cat": "history",
+   "lat": 23.5364,
+   "lng": 77.7722,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Twenty rock-cut caves of the Gupta age, famed for the colossal Varaha \u2014 Vishnu as a boar \u2014 in Cave 5",
+   "wiki": "Udayagiri_Caves",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Raneh Falls",
+   "cat": "scenic",
+   "lat": 24.884,
+   "lng": 80.044,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Falls about 30 m high on the Ken, 20 km from Khajuraho; extra cascades appear in the monsoon",
+   "wiki": "Raneh_Falls",
+   "best": "Jul\u2013Feb"
+  },
+  {
+   "name": "Asirgarh Fort",
+   "cat": "history",
+   "lat": 21.47,
+   "lng": 76.29,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Satpura hill fort near Burhanpur, the 'key to the Deccan', which Akbar took in January 1601",
+   "wiki": "Asirgarh_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chausath Yogini Temple, Mitaoli",
+   "cat": "religious",
+   "lat": 26.4368,
+   "lng": 78.2352,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "11th-century circular hilltop temple: 65 chambers ringing an open Shiva pavilion",
+   "wiki": "Chausath_Yogini_Temple,_Mitaoli",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

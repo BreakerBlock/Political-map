@@ -76,16 +76,6 @@
    "best": "Oct\u2013Mar"
   },
   {
-   "name": "Kalamkari",
-   "cat": "arts",
-   "lat": 13.75,
-   "lng": 79.7,
-   "state": "Tamil Nadu",
-   "stateCode": "TN",
-   "desc": "Hand-painted temple cloth art",
-   "wiki": "Kalamkari"
-  },
-  {
    "name": "Thanjavur Painting",
    "cat": "arts",
    "lat": 10.78,
@@ -789,6 +779,61 @@
    "stateCode": "TN",
    "desc": "GI-tagged brass kuthuvilakku lamps cast by Pather artisans in Natchiarkoil near Kumbakonam",
    "wiki": "Nachiarkoil_lamp",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gangaikonda Cholapuram",
+   "cat": "history",
+   "lat": 11.2064,
+   "lng": 79.4483,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rajendra Chola's capital, founded c. 1025, and its temple of 1035 \u2014 a UNESCO Great Living Chola Temple",
+   "wiki": "Gangaikonda_Cholapuram",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Airavatesvara Temple, Darasuram",
+   "cat": "religious",
+   "lat": 10.9484,
+   "lng": 79.3567,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Rajaraja II's 12th-century stone temple with 'singing steps', one of UNESCO's Great Living Chola Temples",
+   "wiki": "Airavatesvara_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Pichavaram Mangroves",
+   "cat": "scenic",
+   "lat": 11.4325,
+   "lng": 79.7808,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Vast mangrove forest between the Vellar and Coleroon estuaries, with about 177 bird species",
+   "wiki": "Pichavaram",
+   "best": "Nov\u2013Jan"
+  },
+  {
+   "name": "Thirumalai Nayakkar Mahal",
+   "cat": "history",
+   "lat": 9.9148,
+   "lng": 78.1243,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Madurai's grand 1636 palace of giant pillars, with a sound-and-light show",
+   "wiki": "Thirumalai_Nayakkar_Mahal",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Dhanushkodi",
+   "cat": "scenic",
+   "lat": 9.154,
+   "lng": 79.444,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Ghost town at the tip of Pamban Island, wrecked by the 1964 cyclone \u2014 the road out runs between two seas",
+   "wiki": "Dhanushkodi",
    "best": "Oct\u2013Mar"
   }
  ]
