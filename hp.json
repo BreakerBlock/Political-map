@@ -792,6 +792,28 @@
    "stateCode": "HP",
    "desc": "Himachal's second-largest sanctuary (378 km\u00b2, 2,195\u20135,040 m) above Bharmour \u2014 Himalayan tahr and snow leopard country",
    "wiki": "Kugti_Sanctuary"
+  },
+  {
+   "name": "Jakhu Temple",
+   "cat": "religious",
+   "lat": 31.1012,
+   "lng": 77.1818,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Hilltop Hanuman temple in Shimla with a 108-ft statue unveiled in 2010",
+   "wiki": "Jakhu_Temple",
+   "best": "Mar\u2013Jun"
+  },
+  {
+   "name": "Atal Tunnel",
+   "cat": "adventure",
+   "lat": 32.4013,
+   "lng": 77.1483,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Drive the 9.02 km highway tunnel under the Rohtang Pass into Lahaul",
+   "wiki": "Atal_Tunnel",
+   "best": "May\u2013Oct"
   }
  ]
 }

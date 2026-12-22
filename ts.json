@@ -381,6 +381,17 @@
    "desc": "Domed royal tombs near Golconda, begun in 1543 and restored from 2013",
    "wiki": "Qutb_Shahi_tombs",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Hussain Sagar",
+   "cat": "scenic",
+   "lat": 17.4248,
+   "lng": 78.4733,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Hyderabad's lake of 1562, built under Ibrahim Quli Qutb Shah",
+   "wiki": "Hussain_Sagar",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

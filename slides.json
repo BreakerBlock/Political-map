@@ -496,6 +496,15 @@
     {
      "key": "HP|Chanderkhani Pass",
      "line": "Cross a 3,660 m pass from Naggar to the old village of Malana."
+    },
+    {
+     "key": "HP|Atal Tunnel",
+     "line": "Drive 9.02 km beneath the Rohtang Pass and come out in Lahaul.",
+     "season": "May\u2013Oct"
+    },
+    {
+     "key": "MH|Salher Fort Trek",
+     "line": "Climb Salher, 1,566 m up, where the Marathas beat the Mughals in 1672."
     }
    ]
   },
@@ -901,6 +910,11 @@
      "line": "Sambalpur's streets turn into a wedding procession for Shiva and Parvati.",
      "season": "May\u2013Jun",
      "title": "Sitalsasthi carnival"
+    },
+    {
+     "key": "LA|Matho Nagrang",
+     "line": "Watch Matho's oracles in trance on the 14th and 15th days of the first Tibetan month.",
+     "season": "Feb\u2013Mar"
     }
    ]
   },
@@ -1352,6 +1366,16 @@
      "key": "MP|Chausath Yogini Temple, Mitaoli",
      "line": "A perfect stone ring on a hilltop: 65 chambers around an open-air Shiva shrine.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "UP|Shravasti",
+     "line": "Visit the ancient city where the Buddha spent 25 monsoon retreats.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MP|Taj-ul-Masajid, Bhopal",
+     "line": "Look up at the twin 67 m minarets of Bhopal's great mosque.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1574,6 +1598,26 @@
      "key": "TS|Qutb Shahi Tombs",
      "line": "A garden of domes where the sultans of Golconda lie.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "UP|Akbar's Tomb, Sikandra",
+     "line": "Walk through Sikandra's great gateway to the tomb Jahangir built for his father Akbar.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DL|Jantar Mantar, New Delhi",
+     "line": "Stand among Jai Singh II's giant stone instruments of 1724, built to track the sun and stars.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MH|Aga Khan Palace, Pune",
+     "line": "Walk the 1892 palace where Gandhi was interned from 1942 to 1944.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "TN|Vellore Fort",
+     "line": "Explore the 1566 fort where the Vellore Mutiny broke out in 1806.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -1783,6 +1827,16 @@
     {
      "key": "MH|Marine Drive, Mumbai",
      "line": "Sunset on the sea wall, then watch the Queen's Necklace light up.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "UP|Mehtab Bagh, Agra",
+     "line": "See the Taj Mahal from across the Yamuna, from the Mughal garden laid out in line with it.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DL|Sunder Nursery",
+     "line": "Wander restored Mughal-era tombs in Delhi's 90-acre heritage park.",
      "season": "Oct\u2013Mar"
     }
    ]
@@ -2343,6 +2397,11 @@
      "line": "Meet the Pather casters of Natchiarkoil, makers of GI-tagged brass temple lamps.",
      "season": "Oct\u2013Mar",
      "title": "Brass lamps of Nachiarkoil"
+    },
+    {
+     "key": "GA|Anjuna Flea Market",
+     "line": "Browse Goa's famous Wednesday flea market beside Anjuna beach.",
+     "season": "Oct\u2013Apr"
     }
    ]
   },

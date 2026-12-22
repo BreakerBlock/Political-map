@@ -943,6 +943,17 @@
    "desc": "Hyder Ali's 1760 garden of 240 acres, with a glasshouse and flower shows around 26 January and 15 August",
    "wiki": "Lal_Bagh",
    "best": "All year"
+  },
+  {
+   "name": "Bangalore Palace",
+   "cat": "history",
+   "lat": 12.9987,
+   "lng": 77.592,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Wadiyar palace commissioned by Maharaja Chamarajendra Wadiyar X, 1873\u201378",
+   "wiki": "Bengaluru_Palace",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

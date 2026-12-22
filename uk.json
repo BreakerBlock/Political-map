@@ -695,6 +695,17 @@
    "stateCode": "UK",
    "desc": "Kumaon trek via Loharkhet, Dhakuri Pass and Khati to a ~3 km glacier you can walk right up to",
    "wiki": "Kafni_Glacier"
+  },
+  {
+   "name": "Lakshman Jhula",
+   "cat": "history",
+   "lat": 30.1264,
+   "lng": 78.3299,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Rishikesh's landmark Ganges suspension bridge of 1929\u201330",
+   "wiki": "Lakshman_Jhula",
+   "best": "Sep\u2013Jun"
   }
  ]
 }

@@ -776,6 +776,17 @@
    "desc": "Three-tiered 'Sentinel Rock' falls in Wayanad's forest, reached by a 1.2 km walk",
    "wiki": "Soochipara_Falls",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Ashtamudi Lake",
+   "cat": "scenic",
+   "lat": 8.9595,
+   "lng": 76.593,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kollam's backwater lake, a Ramsar wetland since 2002, home of the President's Trophy Boat Race",
+   "wiki": "Ashtamudi_Lake",
+   "best": "Sep\u2013Mar"
   }
  ]
 }

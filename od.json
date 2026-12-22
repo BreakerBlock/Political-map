@@ -391,6 +391,28 @@
    "desc": "Tiny roofless ring of a 9th-century sandstone temple with 56 surviving yogini figures, near Bhubaneswar",
    "wiki": "Chausath_Yogini_Temple,_Hirapur",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mukteshvara Temple, Bhubaneswar",
+   "cat": "religious",
+   "lat": 20.2427,
+   "lng": 85.8404,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "10th-century temple famed for its arched torana gateway",
+   "wiki": "Mukteshvara_Temple,_Bhubaneswar",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gopalpur-on-Sea",
+   "cat": "scenic",
+   "lat": 19.2667,
+   "lng": 84.9167,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Quiet beach town on a former East India Company port",
+   "wiki": "Gopalpur,_Odisha",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

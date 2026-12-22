@@ -549,6 +549,50 @@
    "desc": "18 m gateway of 1784 between Lucknow's two Imambaras, modelled on Istanbul's Sublime Porte",
    "wiki": "Rumi_Darwaza",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Akbar's Tomb, Sikandra",
+   "cat": "history",
+   "lat": 27.2204,
+   "lng": 77.9503,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Mughal emperor Akbar's tomb at Sikandra, built 1605\u20131613 by his son Jahangir",
+   "wiki": "Akbar's_tomb",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Shravasti",
+   "cat": "religious",
+   "lat": 27.5171,
+   "lng": 82.0506,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Ancient Kosala capital where the Buddha spent 25 monsoon retreats",
+   "wiki": "Savatthi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mehtab Bagh, Agra",
+   "cat": "scenic",
+   "lat": 27.1797,
+   "lng": 78.0419,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Mughal garden across the Yamuna, laid out in line with the Taj Mahal",
+   "wiki": "Mehtab_Bagh",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chhota Imambara, Lucknow",
+   "cat": "history",
+   "lat": 26.8738,
+   "lng": 80.9044,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Chandelier-lit imambara built in 1838 by Nawab Muhammad Ali Shah",
+   "wiki": "Chota_Imambara",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

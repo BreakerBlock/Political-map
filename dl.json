@@ -311,6 +311,39 @@
    "stateCode": "DL",
    "desc": "Three museums at Anandagram (1990): everyday art, Indian terracotta and textiles",
    "wiki": "Sanskriti_Museums"
+  },
+  {
+   "name": "Jantar Mantar, New Delhi",
+   "cat": "history",
+   "lat": 28.6271,
+   "lng": 77.2164,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Giant stone observatory built in 1724 by Maharaja Jai Singh II",
+   "wiki": "Jantar_Mantar,_New_Delhi",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sunder Nursery",
+   "cat": "scenic",
+   "lat": 28.5969,
+   "lng": 77.2453,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "90-acre heritage park of Mughal tombs and gardens, reopened in 2018 after restoration",
+   "wiki": "Sunder_Nursery",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Raj Ghat",
+   "cat": "history",
+   "lat": 28.6405,
+   "lng": 77.2493,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Black marble platform where Mahatma Gandhi was cremated on 31 January 1948",
+   "wiki": "Raj_Ghat_and_associated_memorials",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

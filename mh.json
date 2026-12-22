@@ -1104,6 +1104,38 @@
    "desc": "3 km seafront promenade lined with Art Deco buildings; its night lights are the 'Queen's Necklace'",
    "wiki": "Marine_Drive,_Mumbai",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Aga Khan Palace, Pune",
+   "cat": "history",
+   "lat": 18.5523,
+   "lng": 73.9015,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "1892 palace where Gandhi was interned in 1942\u201344, now a memorial",
+   "wiki": "Aga_Khan_Palace",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Salher Fort Trek",
+   "cat": "adventure",
+   "lat": 20.7223,
+   "lng": 73.9455,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Climb to a 1,566 m Sahyadri fort where the Marathas beat the Mughals in 1672",
+   "wiki": "Salher"
+  },
+  {
+   "name": "Panchgani",
+   "cat": "scenic",
+   "lat": 17.925,
+   "lng": 73.8,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill town ringed by five hills, 1,293 m up in the Sahyadris",
+   "wiki": "Panchgani",
+   "best": "Oct\u2013May"
   }
  ]
 }

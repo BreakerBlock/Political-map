@@ -367,6 +367,28 @@
    "desc": "Island museum of Buddhist relics saved from the waters of Nagarjuna Sagar, reached by ferry",
    "wiki": "Nagarjunakonda",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Yaganti Temple",
+   "cat": "religious",
+   "lat": 15.3508,
+   "lng": 78.1394,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "15th-century Vijayanagara temple whose stone Nandi is said to keep growing",
+   "wiki": "Yaganti_temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Srikalahasteeswara Temple",
+   "cat": "religious",
+   "lat": 13.7494,
+   "lng": 79.6983,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Shiva's Vayu (wind) linga, one of the five Pancha Bhuta Sthalams",
+   "wiki": "Srikalahasteeswara_temple",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

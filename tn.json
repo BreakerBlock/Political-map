@@ -835,6 +835,27 @@
    "desc": "Ghost town at the tip of Pamban Island, wrecked by the 1964 cyclone \u2014 the road out runs between two seas",
    "wiki": "Dhanushkodi",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Vellore Fort",
+   "cat": "history",
+   "lat": 12.9208,
+   "lng": 79.1283,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Vijayanagara-era fort of 1566, scene of the 1806 Vellore Mutiny",
+   "wiki": "Vellore_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Courtallam Falls",
+   "cat": "scenic",
+   "lat": 8.9342,
+   "lng": 77.2778,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Waterfalls of the Chittar River in Tenkasi district",
+   "wiki": "Courtallam"
   }
  ]
 }
