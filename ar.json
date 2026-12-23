@@ -342,6 +342,17 @@
    "desc": "The Tagin people's festival of Si (Earth) and Donyi (Sun), centred on Daporijo",
    "wiki": "Si-Donyi_Festival",
    "best": "Jan (4\u20136)"
+  },
+  {
+   "name": "Myoko, Ziro",
+   "cat": "festivals",
+   "lat": 27.6333,
+   "lng": 93.8333,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Apatani festival of friendship between villages: the host village feasts its guests",
+   "wiki": "Apatani_people",
+   "best": "Mar"
   }
  ]
 }

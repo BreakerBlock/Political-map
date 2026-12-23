@@ -356,6 +356,26 @@
    "desc": "Bindi-inspired hand-painted art of Patna, kept alive by artisan families in Digha, Danapur and Gai Ghat",
    "wiki": "Painting_in_Bihar",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sujini Embroidery, Muzaffarpur",
+   "cat": "arts",
+   "lat": 26.1225,
+   "lng": 85.3906,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Story quilts in running stitch, made by women of 15 villages of Bhusra; GI since 2006",
+   "wiki": "Sujini_embroidery"
+  },
+  {
+   "name": "Sikki Grass Craft, Mithila",
+   "cat": "arts",
+   "lat": 26.3519,
+   "lng": 86.0719,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Golden sikki grass woven into toys, dolls and baskets; GI as Sikki Grass Products of Bihar",
+   "wiki": "Sikki_grass_craft"
   }
  ]
 }

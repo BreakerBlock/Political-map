@@ -412,6 +412,16 @@
    "desc": "Oracles in trance at Matho Monastery, on the 14th\u201315th days of the first Tibetan month",
    "wiki": "Matho_Monastery",
    "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Losar, Leh",
+   "cat": "festivals",
+   "lat": 34.1642,
+   "lng": 77.5847,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "New Year of the Tibetan calendar, kept by Ladakh's Buddhists",
+   "wiki": "Losar"
   }
  ]
 }

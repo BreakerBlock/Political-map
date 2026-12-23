@@ -505,6 +505,19 @@
     {
      "key": "MH|Salher Fort Trek",
      "line": "Climb Salher, 1,566 m up, where the Marathas beat the Mughals in 1672."
+    },
+    {
+     "key": "MH|Alang\u2013Madan\u2013Kulang Trek",
+     "line": "Rope up Madan's rock patch on the Sahyadris' hardest three-fort trek.",
+     "title": "The AMK trek"
+    },
+    {
+     "key": "JK|Sheshnag Lake",
+     "line": "Trek past Chandanwari to a 3,590 m glacial lake on the Amarnath route."
+    },
+    {
+     "key": "UK|Adi Kailash",
+     "line": "Stand below the 5,945 m Adi Kailash, a sacred peak of the Panch Kailash."
     }
    ]
   },
@@ -915,6 +928,27 @@
      "key": "LA|Matho Nagrang",
      "line": "Watch Matho's oracles in trance on the 14th and 15th days of the first Tibetan month.",
      "season": "Feb\u2013Mar"
+    },
+    {
+     "key": "LA|Losar, Leh",
+     "line": "Ring in the Tibetan New Year with Ladakh's Buddhist families.",
+     "title": "Losar in Ladakh"
+    },
+    {
+     "key": "MN|Cheiraoba (Sajibu Nongma Panba), Imphal",
+     "line": "Share an odd-numbered feast, then climb a hillock for the Meitei New Year.",
+     "season": "Mar\u2013Apr",
+     "title": "Cheiraoba, Imphal"
+    },
+    {
+     "key": "PB|Lohri, Punjab",
+     "line": "Toss sesame and jaggery into Punjab's bonfires and sing for Dulla Bhatti.",
+     "season": "Jan (13\u201314)"
+    },
+    {
+     "key": "MZ|Mim Kut, Aizawl",
+     "line": "Join the oldest Zo festival, when first maize is offered to the ancestors.",
+     "season": "Aug\u2013Sep"
     }
    ]
   },
@@ -2144,6 +2178,17 @@
      "line": "Pick up a box of bakarwadi from the Pune shop that has made it since 1970.",
      "season": "All year",
      "title": "Bakarwadi, Pune"
+    },
+    {
+     "key": "JK|Harisa, Srinagar",
+     "line": "Queue at dawn in Srinagar for harisa and girda through the deep Kashmir winter.",
+     "season": "Dec\u2013Jan",
+     "title": "Winter harisa, Srinagar"
+    },
+    {
+     "key": "HP|Kangri Dham, Kangra",
+     "line": "Sit on the floor for a Kangri Dham feast cooked by botis and served on leaf plates.",
+     "title": "A Kangri Dham feast"
     }
    ]
   },
@@ -2402,6 +2447,20 @@
      "key": "GA|Anjuna Flea Market",
      "line": "Browse Goa's famous Wednesday flea market beside Anjuna beach.",
      "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "AP|Kuchipudi Village",
+     "line": "Visit the Krishna-delta village where the Kuchipudi dance was born.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "BR|Sujini Embroidery, Muzaffarpur",
+     "line": "See Bhusra's women stitch whole stories into Sujini quilts."
+    },
+    {
+     "key": "RJ|Meenakari, Jaipur",
+     "line": "Watch Jaipur's enamellers fuse jewel colours onto metal.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },

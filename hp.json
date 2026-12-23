@@ -814,6 +814,16 @@
    "desc": "Drive the 9.02 km highway tunnel under the Rohtang Pass into Lahaul",
    "wiki": "Atal_Tunnel",
    "best": "May\u2013Oct"
+  },
+  {
+   "name": "Kangri Dham, Kangra",
+   "cat": "cuisine",
+   "lat": 32.1031,
+   "lng": 76.2733,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Himachal's feast, cooked only by hereditary botis and served on leaf plates (pattal) to guests seated on the floor",
+   "wiki": "Dham"
   }
  ]
 }

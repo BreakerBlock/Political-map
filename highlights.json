@@ -8691,7 +8691,133 @@
    "desc": "Drive the 9.02 km highway tunnel under the Rohtang Pass into Lahaul",
    "wiki": "Atal_Tunnel",
    "best": "May\u2013Oct"
+  },
+  {
+   "name": "Losar, Leh",
+   "cat": "festivals",
+   "lat": 34.1642,
+   "lng": 77.5847,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "New Year of the Tibetan calendar, kept by Ladakh's Buddhists",
+   "wiki": "Losar"
+  },
+  {
+   "name": "Cheiraoba (Sajibu Nongma Panba), Imphal",
+   "cat": "festivals",
+   "lat": 24.8074,
+   "lng": 93.9384,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Meitei lunar New Year: an odd-numbered feast, then a climb up a hillock to honour the hill deity",
+   "wiki": "Sajibu_Nongma_Panba",
+   "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Lohri, Punjab",
+   "cat": "festivals",
+   "lat": 31.6333,
+   "lng": 74.8667,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Bonfire night: sesame and jaggery tossed into the flames, songs for the folk hero Dulla Bhatti",
+   "wiki": "Lohri",
+   "best": "Jan (13\u201314)"
+  },
+  {
+   "name": "Harisa, Srinagar",
+   "cat": "cuisine",
+   "lat": 34.09,
+   "lng": 74.79,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Mutton and rice slow-cooked to a paste by harisaguyr cooks, eaten with girda bread at breakfast",
+   "wiki": "Harisse",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Kangri Dham, Kangra",
+   "cat": "cuisine",
+   "lat": 32.1031,
+   "lng": 76.2733,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Himachal's feast, cooked only by hereditary botis and served on leaf plates (pattal) to guests seated on the floor",
+   "wiki": "Dham"
+  },
+  {
+   "name": "Sikki Grass Craft, Mithila",
+   "cat": "arts",
+   "lat": 26.3519,
+   "lng": 86.0719,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Golden sikki grass woven into toys, dolls and baskets; GI as Sikki Grass Products of Bihar",
+   "wiki": "Sikki_grass_craft"
+  },
+  {
+   "name": "Kuchipudi Village",
+   "cat": "arts",
+   "lat": 16.257,
+   "lng": 80.9126,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "The Krishna-district village that gave its name to the Kuchipudi classical dance",
+   "wiki": "Kuchipudi,_Krishna_district",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Meenakari, Jaipur",
+   "cat": "arts",
+   "lat": 26.915,
+   "lng": 75.82,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Jewel-bright enamel fused onto metal, one of Jaipur's crafts alongside kundan jewellery",
+   "wiki": "M\u012bn\u0101k\u0101r\u012b",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nakshi Kantha, Santiniketan",
+   "cat": "arts",
+   "lat": 23.68,
+   "lng": 87.68,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Running-stitch quilts on soft old saris; Tagore's circle trained Santali women in the craft in 1940; GI 2008",
+   "wiki": "Nakshi_kantha",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Adi Kailash",
+   "cat": "adventure",
+   "lat": 30.3191,
+   "lng": 80.6326,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "5,945 m sacred peak of the Panch Kailash; a 2020 road cut the trek to about two hours, permits at Dharchula",
+   "wiki": "Adi_Kailash"
+  },
+  {
+   "name": "Alang\u2013Madan\u2013Kulang Trek",
+   "cat": "adventure",
+   "lat": 19.5828,
+   "lng": 73.6611,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Three Kalsubai-range forts, Maharashtra's toughest trek; ropes up Madan's 40 ft rock patch",
+   "wiki": "Alang_Fort"
+  },
+  {
+   "name": "Sheshnag Lake",
+   "cat": "adventure",
+   "lat": 34.0937,
+   "lng": 75.4967,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "3,590 m glacial lake on the Amarnath track, a 7 km trek beyond Chandanwari; frozen Dec\u2013Mar",
+   "wiki": "Sheshnag_Lake"
   }
  ],
- "total": 1482
+ "total": 1500
 }

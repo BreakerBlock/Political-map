@@ -702,6 +702,27 @@
    "desc": "Tibetan Buddhist monastery opened in 1990 beside the Neora reservoir at Lava",
    "wiki": "Kagyu_Thekchen_Ling_Monastery",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Shital Pati, Ghughumari",
+   "cat": "arts",
+   "lat": 26.2858,
+   "lng": 89.4703,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Cool mats woven from murta cane; about 14,000 families weave sitalpati around Ghughumari",
+   "wiki": "Shital_Pati"
+  },
+  {
+   "name": "Nakshi Kantha, Santiniketan",
+   "cat": "arts",
+   "lat": 23.68,
+   "lng": 87.68,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Running-stitch quilts on soft old saris; Tagore's circle trained Santali women in the craft in 1940; GI 2008",
+   "wiki": "Nakshi_kantha",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

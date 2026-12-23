@@ -521,6 +521,27 @@
    "stateCode": "JK",
    "desc": "2,133 m ridge between Patnitop and Sanasar, 121 km from Jammu, with views of the Brahma peaks",
    "wiki": "Nathatop"
+  },
+  {
+   "name": "Harisa, Srinagar",
+   "cat": "cuisine",
+   "lat": 34.09,
+   "lng": 74.79,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Mutton and rice slow-cooked to a paste by harisaguyr cooks, eaten with girda bread at breakfast",
+   "wiki": "Harisse",
+   "best": "Dec\u2013Jan"
+  },
+  {
+   "name": "Sheshnag Lake",
+   "cat": "adventure",
+   "lat": 34.0937,
+   "lng": 75.4967,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "3,590 m glacial lake on the Amarnath track, a 7 km trek beyond Chandanwari; frozen Dec\u2013Mar",
+   "wiki": "Sheshnag_Lake"
   }
  ]
 }

@@ -706,6 +706,16 @@
    "desc": "Rishikesh's landmark Ganges suspension bridge of 1929\u201330",
    "wiki": "Lakshman_Jhula",
    "best": "Sep\u2013Jun"
+  },
+  {
+   "name": "Adi Kailash",
+   "cat": "adventure",
+   "lat": 30.3191,
+   "lng": 80.6326,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "5,945 m sacred peak of the Panch Kailash; a 2020 road cut the trek to about two hours, permits at Dharchula",
+   "wiki": "Adi_Kailash"
   }
  ]
 }

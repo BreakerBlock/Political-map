@@ -789,6 +789,17 @@
    "desc": "India's largest inland salt lake, a Ramsar site where flamingos winter in their thousands",
    "wiki": "Sambhar_Salt_Lake",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Meenakari, Jaipur",
+   "cat": "arts",
+   "lat": 26.915,
+   "lng": 75.82,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Jewel-bright enamel fused onto metal, one of Jaipur's crafts alongside kundan jewellery",
+   "wiki": "M\u012bn\u0101k\u0101r\u012b",
+   "best": "Oct\u2013Mar"
   }
  ]
 }
