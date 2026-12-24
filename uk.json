@@ -716,6 +716,26 @@
    "stateCode": "UK",
    "desc": "5,945 m sacred peak of the Panch Kailash; a 2020 road cut the trek to about two hours, permits at Dharchula",
    "wiki": "Adi_Kailash"
+  },
+  {
+   "name": "Borasu Pass",
+   "cat": "adventure",
+   "lat": 31.2333,
+   "lng": 78.4833,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "5,450 m old trade crossing from Har Ki Dun into Kinnaur, on the Uttarakhand\u2013Himachal border",
+   "wiki": "Borasu_Pass"
+  },
+  {
+   "name": "Tiger Falls, Chakrata",
+   "cat": "scenic",
+   "lat": 30.7049,
+   "lng": 77.8939,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "312 ft waterfall in the Chakrata hills, reached by a short trek; 98 km from Dehradun",
+   "wiki": "Tiger_Falls"
   }
  ]
 }

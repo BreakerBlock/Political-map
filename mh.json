@@ -1146,6 +1146,17 @@
    "stateCode": "MH",
    "desc": "Three Kalsubai-range forts, Maharashtra's toughest trek; ropes up Madan's 40 ft rock patch",
    "wiki": "Alang_Fort"
+  },
+  {
+   "name": "Mahabaleshwar Strawberries",
+   "cat": "cuisine",
+   "lat": 17.925,
+   "lng": 73.6575,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "GI-tagged (2010) berries of the Mahabaleshwar\u2013Panchgani belt, about 85% of India's crop",
+   "wiki": "Mahabaleshwar_strawberry",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

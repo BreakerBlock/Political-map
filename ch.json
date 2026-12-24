@@ -119,6 +119,26 @@
    "desc": "Le Corbusier's car-free city centre \u2014 tree-lined pedestrian plaza with fountains and the Parade Ground",
    "wiki": "Sector-17,_Chandigarh",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chandigarh Bird Park",
+   "cat": "fauna",
+   "lat": 30.7486,
+   "lng": 76.8103,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Walk-through aviary by Sukhna Lake, opened 2021: about 1,200 birds of 48 species",
+   "wiki": "Chandigarh_Bird_Park"
+  },
+  {
+   "name": "Garden of Springs",
+   "cat": "scenic",
+   "lat": 30.723,
+   "lng": 76.736,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Landscaped Sector 53 garden opened in December 2015, one of the city's newest",
+   "wiki": "Garden_of_Springs,_Chandigarh"
   }
  ]
 }

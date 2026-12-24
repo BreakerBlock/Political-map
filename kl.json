@@ -787,6 +787,26 @@
    "desc": "Kollam's backwater lake, a Ramsar wetland since 2002, home of the President's Trophy Boat Race",
    "wiki": "Ashtamudi_Lake",
    "best": "Sep\u2013Mar"
+  },
+  {
+   "name": "Marayoor Jaggery",
+   "cat": "cuisine",
+   "lat": 10.2762,
+   "lng": 77.1615,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Hand-rolled 'unda sharkara' cane jaggery of Marayoor and Kanthalloor, GI since 2019; also Kerala's only natural sandalwood forest",
+   "wiki": "Marayoor_jaggery"
+  },
+  {
+   "name": "Tirur Betel Leaf",
+   "cat": "cuisine",
+   "lat": 10.9,
+   "lng": 75.92,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Thick, pungent Tirur vettila of Malappuram's betel gardens, Kerala's first GI betel leaf (2019)",
+   "wiki": "Tirur_Betel_Leaf"
   }
  ]
 }

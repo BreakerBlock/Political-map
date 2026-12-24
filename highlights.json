@@ -8817,7 +8817,151 @@
    "stateCode": "JK",
    "desc": "3,590 m glacial lake on the Amarnath track, a 7 km trek beyond Chandanwari; frozen Dec\u2013Mar",
    "wiki": "Sheshnag_Lake"
+  },
+  {
+   "name": "Tulian Lake",
+   "cat": "adventure",
+   "lat": 33.99,
+   "lng": 75.39,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Small alpine lake at 3,684 m, a trek 16 km southwest of Pahalgam via Baisaran; frozen Nov\u2013Feb",
+   "wiki": "Tulian_Lake"
+  },
+  {
+   "name": "Gadsar Lake",
+   "cat": "adventure",
+   "lat": 34.4217,
+   "lng": 75.0573,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Flower-ringed lake at 3,600 m on the Kashmir Great Lakes route, 108 km northeast of Srinagar",
+   "wiki": "Gadsar_Lake",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Deo Tibba",
+   "cat": "adventure",
+   "lat": 32.1975,
+   "lng": 77.3825,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "6,001 m Pir Panjal summit southwest of Manali, first climbed in 1952",
+   "wiki": "Deo_Tibba"
+  },
+  {
+   "name": "Tiger Falls, Chakrata",
+   "cat": "scenic",
+   "lat": 30.7049,
+   "lng": 77.8939,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "312 ft waterfall in the Chakrata hills, reached by a short trek; 98 km from Dehradun",
+   "wiki": "Tiger_Falls"
+  },
+  {
+   "name": "Lungser Kangri",
+   "cat": "adventure",
+   "lat": 32.9315,
+   "lng": 78.4568,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "6,666 m peak above Tso Moriri, climbed from Karzok; first ascent 1995 by Harish Kapadia",
+   "wiki": "Lungser_Kangri"
+  },
+  {
+   "name": "Nathang Valley",
+   "cat": "scenic",
+   "lat": 27.3001,
+   "lng": 88.8201,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "High plateau on the old Silk Route road, 92 km from Gangtok; site of an 1888 Tibetan\u2013British clash",
+   "wiki": "Nathang_Valley"
+  },
+  {
+   "name": "Marayoor Jaggery",
+   "cat": "cuisine",
+   "lat": 10.2762,
+   "lng": 77.1615,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Hand-rolled 'unda sharkara' cane jaggery of Marayoor and Kanthalloor, GI since 2019; also Kerala's only natural sandalwood forest",
+   "wiki": "Marayoor_jaggery"
+  },
+  {
+   "name": "Mahabaleshwar Strawberries",
+   "cat": "cuisine",
+   "lat": 17.925,
+   "lng": 73.6575,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "GI-tagged (2010) berries of the Mahabaleshwar\u2013Panchgani belt, about 85% of India's crop",
+   "wiki": "Mahabaleshwar_strawberry",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Chhena Jhili, Nimapada",
+   "cat": "cuisine",
+   "lat": 20.07,
+   "lng": 86.02,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Fried chhena dumplings soaked in syrup, Odisha's sweet from Nimapada in Puri district",
+   "wiki": "Chhena_Jhili"
+  },
+  {
+   "name": "Kakori Kebab, Kakori",
+   "cat": "cuisine",
+   "lat": 26.88,
+   "lng": 80.8,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Silky Awadhi kebab said to have first been made at a dargah in Kakori, 19 km from Lucknow",
+   "wiki": "Kakori"
+  },
+  {
+   "name": "Moti Mahal, Daryaganj",
+   "cat": "cuisine",
+   "lat": 28.6443,
+   "lng": 77.242,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Old Delhi tandoor house founded in 1947, credited with butter chicken and dal makhani",
+   "wiki": "Moti_Mahal_(restaurant)"
+  },
+  {
+   "name": "Chandigarh Bird Park",
+   "cat": "fauna",
+   "lat": 30.7486,
+   "lng": 76.8103,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "Walk-through aviary by Sukhna Lake, opened 2021: about 1,200 birds of 48 species",
+   "wiki": "Chandigarh_Bird_Park"
+  },
+  {
+   "name": "Ungma",
+   "cat": "history",
+   "lat": 26.317,
+   "lng": 94.533,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "One of the largest Ao Naga villages, 10 km south of Mokokchung; best at Christmas",
+   "wiki": "Ungma",
+   "best": "Dec"
+  },
+  {
+   "name": "Mangani Festival, Karaikal",
+   "cat": "festivals",
+   "lat": 10.9327,
+   "lng": 79.8319,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Mangoes rain from rooftops as Bikshatanar is paraded for Karaikal Ammaiyar, in the Tamil month of Aani",
+   "wiki": "Mangani_Festival",
+   "best": "Jun\u2013Jul"
   }
  ],
- "total": 1500
+ "total": 1522
 }

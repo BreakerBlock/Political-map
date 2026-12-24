@@ -542,6 +542,27 @@
    "stateCode": "JK",
    "desc": "3,590 m glacial lake on the Amarnath track, a 7 km trek beyond Chandanwari; frozen Dec\u2013Mar",
    "wiki": "Sheshnag_Lake"
+  },
+  {
+   "name": "Tulian Lake",
+   "cat": "adventure",
+   "lat": 33.99,
+   "lng": 75.39,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Small alpine lake at 3,684 m, a trek 16 km southwest of Pahalgam via Baisaran; frozen Nov\u2013Feb",
+   "wiki": "Tulian_Lake"
+  },
+  {
+   "name": "Gadsar Lake",
+   "cat": "adventure",
+   "lat": 34.4217,
+   "lng": 75.0573,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Flower-ringed lake at 3,600 m on the Kashmir Great Lakes route, 108 km northeast of Srinagar",
+   "wiki": "Gadsar_Lake",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

@@ -422,6 +422,26 @@
    "stateCode": "LA",
    "desc": "New Year of the Tibetan calendar, kept by Ladakh's Buddhists",
    "wiki": "Losar"
+  },
+  {
+   "name": "Lungser Kangri",
+   "cat": "adventure",
+   "lat": 32.9315,
+   "lng": 78.4568,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "6,666 m peak above Tso Moriri, climbed from Karzok; first ascent 1995 by Harish Kapadia",
+   "wiki": "Lungser_Kangri"
+  },
+  {
+   "name": "Kanji Village, Sham",
+   "cat": "adventure",
+   "lat": 34.25,
+   "lng": 76.6,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Village at 3,875 m, the campsite for the Kanji La and Shilakong gorge treks",
+   "wiki": "Kanji,_Ladakh"
   }
  ]
 }

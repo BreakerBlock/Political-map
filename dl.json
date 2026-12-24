@@ -344,6 +344,16 @@
    "desc": "Black marble platform where Mahatma Gandhi was cremated on 31 January 1948",
    "wiki": "Raj_Ghat_and_associated_memorials",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Moti Mahal, Daryaganj",
+   "cat": "cuisine",
+   "lat": 28.6443,
+   "lng": 77.242,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Old Delhi tandoor house founded in 1947, credited with butter chicken and dal makhani",
+   "wiki": "Moti_Mahal_(restaurant)"
   }
  ]
 }

@@ -518,6 +518,23 @@
     {
      "key": "UK|Adi Kailash",
      "line": "Stand below the 5,945 m Adi Kailash, a sacred peak of the Panch Kailash."
+    },
+    {
+     "key": "JK|Gadsar Lake",
+     "line": "Camp by Gadsar's 3,600 m lake, ringed with flowers on the Great Lakes trail.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "LA|Lungser Kangri",
+     "line": "Climb from Karzok to a 6,666 m summit above Tso Moriri."
+    },
+    {
+     "key": "HP|Deo Tibba",
+     "line": "Eye the 6,001 m 'seat of the gods' that rises behind Manali."
+    },
+    {
+     "key": "JK|Tulian Lake",
+     "line": "Hike past Baisaran to a 3,684 m lake above Pahalgam."
     }
    ]
   },
@@ -949,6 +966,12 @@
      "key": "MZ|Mim Kut, Aizawl",
      "line": "Join the oldest Zo festival, when first maize is offered to the ancestors.",
      "season": "Aug\u2013Sep"
+    },
+    {
+     "key": "PY|Mangani Festival, Karaikal",
+     "line": "Catch mangoes tossed from Karaikal's rooftops in the Tamil month of Aani.",
+     "season": "Jun\u2013Jul",
+     "title": "Mangani, Karaikal"
     }
    ]
   },
@@ -1872,6 +1895,14 @@
      "key": "DL|Sunder Nursery",
      "line": "Wander restored Mughal-era tombs in Delhi's 90-acre heritage park.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "SK|Nathang Valley",
+     "line": "Cross the old Silk Route to a wind-swept plateau high above Gangtok."
+    },
+    {
+     "key": "UK|Tiger Falls, Chakrata",
+     "line": "Walk through deodar woods to a 312 ft waterfall near Chakrata."
     }
    ]
   },
@@ -2189,6 +2220,29 @@
      "key": "HP|Kangri Dham, Kangra",
      "line": "Sit on the floor for a Kangri Dham feast cooked by botis and served on leaf plates.",
      "title": "A Kangri Dham feast"
+    },
+    {
+     "key": "DL|Moti Mahal, Daryaganj",
+     "line": "Eat butter chicken where Old Delhi says it was born, in 1947.",
+     "title": "Moti Mahal, Delhi"
+    },
+    {
+     "key": "MH|Mahabaleshwar Strawberries",
+     "line": "Pick berries in the hills that grow about 85% of India's strawberries.",
+     "season": "Nov\u2013Apr"
+    },
+    {
+     "key": "UP|Kakori Kebab, Kakori",
+     "line": "Melt-in-the-mouth Awadhi kebabs named after a town outside Lucknow.",
+     "title": "Kakori kebab"
+    },
+    {
+     "key": "OD|Chhena Jhili, Nimapada",
+     "line": "Try Nimapada's syrup-soaked chhena dumplings on the road to Puri."
+    },
+    {
+     "key": "KL|Marayoor Jaggery",
+     "line": "Watch cane juice become hand-rolled jaggery balls in Kerala's sandalwood country."
     }
    ]
   },

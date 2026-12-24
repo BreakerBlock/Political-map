@@ -291,6 +291,27 @@
    "stateCode": "SK",
    "desc": "Hill village with Lampokhari, one of Sikkim's oldest lakes and its only boating lake",
    "wiki": "Aritar,_Sikkim"
+  },
+  {
+   "name": "Nathang Valley",
+   "cat": "scenic",
+   "lat": 27.3001,
+   "lng": 88.8201,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "High plateau on the old Silk Route road, 92 km from Gangtok; site of an 1888 Tibetan\u2013British clash",
+   "wiki": "Nathang_Valley"
+  },
+  {
+   "name": "Lachen",
+   "cat": "scenic",
+   "lat": 27.7167,
+   "lng": 88.5578,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Mountain village 129 km from Gangtok, the base for the drive to Gurudongmar Lake",
+   "wiki": "Lachen,_Sikkim",
+   "best": "Oct\u2013May"
   }
  ]
 }

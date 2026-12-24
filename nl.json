@@ -235,6 +235,17 @@
    "stateCode": "NL",
    "desc": "One of the oldest Angami villages, 15 km south of Kohima in the foothills of Mount Japf\u00fc; Kisama, the Hornbill venue, sits on its land",
    "wiki": "Kigwema"
+  },
+  {
+   "name": "Ungma",
+   "cat": "history",
+   "lat": 26.317,
+   "lng": 94.533,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "One of the largest Ao Naga villages, 10 km south of Mokokchung; best at Christmas",
+   "wiki": "Ungma",
+   "best": "Dec"
   }
  ]
 }

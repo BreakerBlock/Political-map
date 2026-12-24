@@ -824,6 +824,26 @@
    "stateCode": "HP",
    "desc": "Himachal's feast, cooked only by hereditary botis and served on leaf plates (pattal) to guests seated on the floor",
    "wiki": "Dham"
+  },
+  {
+   "name": "Hanuman Tibba",
+   "cat": "adventure",
+   "lat": 32.336,
+   "lng": 77.051,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "5,982 m, the highest peak of Kangra district on the Dhauladhar, rising northwest of Manali",
+   "wiki": "Hanuman_Tibba"
+  },
+  {
+   "name": "Deo Tibba",
+   "cat": "adventure",
+   "lat": 32.1975,
+   "lng": 77.3825,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "6,001 m Pir Panjal summit southwest of Manali, first climbed in 1952",
+   "wiki": "Deo_Tibba"
   }
  ]
 }

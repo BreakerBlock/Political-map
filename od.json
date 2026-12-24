@@ -413,6 +413,16 @@
    "desc": "Quiet beach town on a former East India Company port",
    "wiki": "Gopalpur,_Odisha",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chhena Jhili, Nimapada",
+   "cat": "cuisine",
+   "lat": 20.07,
+   "lng": 86.02,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Fried chhena dumplings soaked in syrup, Odisha's sweet from Nimapada in Puri district",
+   "wiki": "Chhena_Jhili"
   }
  ]
 }

@@ -376,6 +376,26 @@
    "stateCode": "BR",
    "desc": "Golden sikki grass woven into toys, dolls and baskets; GI as Sikki Grass Products of Bihar",
    "wiki": "Sikki_grass_craft"
+  },
+  {
+   "name": "Hajipur Bananas",
+   "cat": "cuisine",
+   "lat": 25.6925,
+   "lng": 85.2084,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Banana, litchi and mango orchards on the Gangetic plain across the river from Patna",
+   "wiki": "Hajipur,_Bihar"
+  },
+  {
+   "name": "Jardalu Mango, Bhagalpur",
+   "cat": "cuisine",
+   "lat": 25.2444,
+   "lng": 86.9719,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "GI-tagged Jardalu (Zardalu) mango: light yellow skin, golden pulp and a special aroma",
+   "wiki": "Bhagalpur_district"
   }
  ]
 }
