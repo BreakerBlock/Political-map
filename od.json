@@ -423,6 +423,77 @@
    "stateCode": "OD",
    "desc": "Fried chhena dumplings soaked in syrup, Odisha's sweet from Nimapada in Puri district",
    "wiki": "Chhena_Jhili"
+  },
+  {
+   "name": "Chandipur Beach",
+   "cat": "scenic",
+   "lat": 21.47,
+   "lng": 87.02,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Balasore beach where the sea retreats up to 5 km at low tide, leaving horseshoe crabs on the sands",
+   "wiki": "Chandipur,_Odisha",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Khandadhar Falls",
+   "cat": "scenic",
+   "lat": 21.761295,
+   "lng": 85.11721,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "244 m single-drop horsetail fall on the Kora Nala near Bonaigarh, Odisha's second highest",
+   "wiki": "Khandadhar_Falls_(Sundargarh)"
+  },
+  {
+   "name": "Barehipani Falls",
+   "cat": "scenic",
+   "lat": 21.933576,
+   "lng": 86.380343,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Two-tier 399 m waterfall inside Simlipal \u2014 the highest in Odisha, with a 259 m main drop",
+   "wiki": "Barehipani_Falls"
+  },
+  {
+   "name": "Barabati Fort, Cuttack",
+   "cat": "history",
+   "lat": 20.4846306,
+   "lng": 85.864425,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Moat, arched gateway and the mound of a nine-storeyed palace from Cuttack's 10th-century Somavamshi fort",
+   "wiki": "Barabati_fort"
+  },
+  {
+   "name": "Duduma Falls",
+   "cat": "scenic",
+   "lat": 18.5185222,
+   "lng": 82.4535639,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "The Machkund river plunges over 150 m on the Odisha\u2013Andhra border, 92 km from Koraput",
+   "wiki": "Duduma_Waterfalls"
+  },
+  {
+   "name": "Tara Tarini Temple",
+   "cat": "religious",
+   "lat": 19.489675,
+   "lng": 84.8997861,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Shakti pitha on the Kumari Hills near Berhampur; the Chaitra Jatra fills it on the Tuesdays of Chaitra",
+   "wiki": "Tara_Tarini_Temple"
+  },
+  {
+   "name": "Gupteswar Cave",
+   "cat": "religious",
+   "lat": 18.822571,
+   "lng": 82.167325,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Limestone cave shrine to Shiva near Jeypore, up 200 steps; over 2 lakh devotees come at Mahashivaratri",
+   "wiki": "Gupteswar_Cave"
   }
  ]
 }

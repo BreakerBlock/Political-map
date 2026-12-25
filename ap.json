@@ -400,6 +400,16 @@
    "desc": "The Krishna-district village that gave its name to the Kuchipudi classical dance",
    "wiki": "Kuchipudi,_Krishna_district",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kailasagiri, Visakhapatnam",
+   "cat": "scenic",
+   "lat": 17.748992,
+   "lng": 83.342236,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Hilltop park 173 m above Visakhapatnam with a ropeway and a 55 m glass skybridge over the coast",
+   "wiki": "Kailasagiri"
   }
  ]
 }

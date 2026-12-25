@@ -8961,7 +8961,128 @@
    "desc": "Mangoes rain from rooftops as Bikshatanar is paraded for Karaikal Ammaiyar, in the Tamil month of Aani",
    "wiki": "Mangani_Festival",
    "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Bhojtal (Upper Lake), Bhopal",
+   "cat": "scenic",
+   "lat": 23.25,
+   "lng": 77.34,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Bhopal's 31 km\u00b2 Upper Lake, credited in folklore to Raja Bhoj; sailing and boating on its east shore",
+   "wiki": "Bhojtal"
+  },
+  {
+   "name": "Van Vihar National Park",
+   "cat": "fauna",
+   "lat": 23.23,
+   "lng": 77.36639,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Drive-through park in Bhopal with a vulture breeding centre and about 200 bird species; closed on Fridays",
+   "wiki": "Van_Vihar_National_Park"
+  },
+  {
+   "name": "Madhav National Park",
+   "cat": "fauna",
+   "lat": 25.5,
+   "lng": 77.82,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Shivpuri forest park founded in 1956, named for Madho Rao Scindia; its Sakhya Sagar lake is a Ramsar site (2022)",
+   "wiki": "Madhav_National_Park"
+  },
+  {
+   "name": "Teli ka Mandir, Gwalior",
+   "cat": "history",
+   "lat": 26.220889,
+   "lng": 78.164889,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "8th\u20139th-century temple inside Gwalior Fort, its unusual rectangular tower rising about 24 m",
+   "wiki": "Teli_ka_Mandir"
+  },
+  {
+   "name": "Pahari Mandir, Ranchi",
+   "cat": "religious",
+   "lat": 23.375,
+   "lng": 85.311,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Hilltop Shiva temple 350 ft above Ranchi; packed at Shivratri and in Sawan, and the tricolour flies on 15 Aug and 26 Jan",
+   "wiki": "Pahari_Mandir"
+  },
+  {
+   "name": "Trikut Hill",
+   "cat": "scenic",
+   "lat": 24.499,
+   "lng": 86.837,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Three-peaked 753 m pilgrim hill 15 km from Deoghar, climbed by stairs (the ropeway halted after a 2022 accident); misty in the monsoon",
+   "wiki": "Trikut_Hill"
+  },
+  {
+   "name": "Chandipur Beach",
+   "cat": "scenic",
+   "lat": 21.47,
+   "lng": 87.02,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Balasore beach where the sea retreats up to 5 km at low tide, leaving horseshoe crabs on the sands",
+   "wiki": "Chandipur,_Odisha",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Barehipani Falls",
+   "cat": "scenic",
+   "lat": 21.933576,
+   "lng": 86.380343,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Two-tier 399 m waterfall inside Simlipal \u2014 the highest in Odisha, with a 259 m main drop",
+   "wiki": "Barehipani_Falls"
+  },
+  {
+   "name": "Tara Tarini Temple",
+   "cat": "religious",
+   "lat": 19.489675,
+   "lng": 84.8997861,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Shakti pitha on the Kumari Hills near Berhampur; the Chaitra Jatra fills it on the Tuesdays of Chaitra",
+   "wiki": "Tara_Tarini_Temple"
+  },
+  {
+   "name": "Gupteswar Cave",
+   "cat": "religious",
+   "lat": 18.822571,
+   "lng": 82.167325,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Limestone cave shrine to Shiva near Jeypore, up 200 steps; over 2 lakh devotees come at Mahashivaratri",
+   "wiki": "Gupteswar_Cave"
+  },
+  {
+   "name": "Kareng Ghar",
+   "cat": "history",
+   "lat": 26.9366,
+   "lng": 94.7452083,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Seven-storied Ahom royal palace at Garhgaon near Sivasagar, rebuilt around 1752 under Suremphaa",
+   "wiki": "Kareng_Ghar"
+  },
+  {
+   "name": "Kailasagiri, Visakhapatnam",
+   "cat": "scenic",
+   "lat": 17.748992,
+   "lng": 83.342236,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Hilltop park 173 m above Visakhapatnam with a ropeway and a 55 m glass skybridge over the coast",
+   "wiki": "Kailasagiri"
   }
  ],
- "total": 1522
+ "total": 1543
 }

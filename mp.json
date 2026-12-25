@@ -466,6 +466,46 @@
    "desc": "Bhopal's great mosque, finished in 1958, with twin 67 m minarets",
    "wiki": "Taj-ul-Masajid",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bhojtal (Upper Lake), Bhopal",
+   "cat": "scenic",
+   "lat": 23.25,
+   "lng": 77.34,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Bhopal's 31 km\u00b2 Upper Lake, credited in folklore to Raja Bhoj; sailing and boating on its east shore",
+   "wiki": "Bhojtal"
+  },
+  {
+   "name": "Van Vihar National Park",
+   "cat": "fauna",
+   "lat": 23.23,
+   "lng": 77.36639,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Drive-through park in Bhopal with a vulture breeding centre and about 200 bird species; closed on Fridays",
+   "wiki": "Van_Vihar_National_Park"
+  },
+  {
+   "name": "Madhav National Park",
+   "cat": "fauna",
+   "lat": 25.5,
+   "lng": 77.82,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Shivpuri forest park founded in 1956, named for Madho Rao Scindia; its Sakhya Sagar lake is a Ramsar site (2022)",
+   "wiki": "Madhav_National_Park"
+  },
+  {
+   "name": "Teli ka Mandir, Gwalior",
+   "cat": "history",
+   "lat": 26.220889,
+   "lng": 78.164889,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "8th\u20139th-century temple inside Gwalior Fort, its unusual rectangular tower rising about 24 m",
+   "wiki": "Teli_ka_Mandir"
   }
  ]
 }

@@ -69,19 +69,19 @@
   "name": "Madhya Pradesh",
   "lat": 23.4,
   "lng": 78.6,
-  "count": 44
+  "count": 48
  },
  "CG": {
   "name": "Chhattisgarh",
   "lat": 21.5,
   "lng": 82.0,
-  "count": 25
+  "count": 26
  },
  "JH": {
   "name": "Jharkhand",
   "lat": 23.6,
   "lng": 85.5,
-  "count": 27
+  "count": 33
  },
  "WB": {
   "name": "West Bengal",
@@ -93,7 +93,7 @@
   "name": "Odisha",
   "lat": 20.4,
   "lng": 84.6,
-  "count": 39
+  "count": 46
  },
  "MH": {
   "name": "Maharashtra",
@@ -111,7 +111,7 @@
   "name": "Andhra Pradesh",
   "lat": 15.7,
   "lng": 79.9,
-  "count": 37
+  "count": 38
  },
  "KA": {
   "name": "Karnataka",
@@ -141,7 +141,7 @@
   "name": "Assam",
   "lat": 26.3,
   "lng": 92.9,
-  "count": 37
+  "count": 39
  },
  "ML": {
   "name": "Meghalaya",

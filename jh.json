@@ -287,6 +287,66 @@
    "desc": "Tata Steel reservoir (1944) below the Dalma hills, 15 km from Jamshedpur",
    "wiki": "Dimna_Lake",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Pahari Mandir, Ranchi",
+   "cat": "religious",
+   "lat": 23.375,
+   "lng": 85.311,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Hilltop Shiva temple 350 ft above Ranchi; packed at Shivratri and in Sawan, and the tricolour flies on 15 Aug and 26 Jan",
+   "wiki": "Pahari_Mandir"
+  },
+  {
+   "name": "Basukinath",
+   "cat": "religious",
+   "lat": 24.39,
+   "lng": 87.08,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Dumka temple town of Baba Basukinath, thronged by Bol Bam pilgrims during the Shravan mela (Jul\u2013Aug)",
+   "wiki": "Basukinath"
+  },
+  {
+   "name": "Tagore Hill, Ranchi",
+   "cat": "history",
+   "lat": 23.401,
+   "lng": 85.338,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Morabadi hill where Jyotirindranath Tagore settled in 1912 and built Shanti Dham; a Ramakrishna Mission ashram stands on it",
+   "wiki": "Tagore_Hill"
+  },
+  {
+   "name": "Trikut Hill",
+   "cat": "scenic",
+   "lat": 24.499,
+   "lng": 86.837,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Three-peaked 753 m pilgrim hill 15 km from Deoghar, climbed by stairs (the ropeway halted after a 2022 accident); misty in the monsoon",
+   "wiki": "Trikut_Hill"
+  },
+  {
+   "name": "Massanjore Dam",
+   "cat": "scenic",
+   "lat": 24.1068,
+   "lng": 87.3084,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "'Canada Dam' on the Mayurakshi near Dumka, opened 1955 with Canadian funds; 47 m high above Massanjore Lake",
+   "wiki": "Massanjore_Dam"
+  },
+  {
+   "name": "Panchghagh Falls",
+   "cat": "scenic",
+   "lat": 22.94472,
+   "lng": 85.25472,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "The Banai River splits into five streams \u2014 the safest falls near Ranchi for a family picnic, 8 km from Khunti",
+   "wiki": "Panchghagh_Falls"
   }
  ]
 }

@@ -1205,6 +1205,14 @@
     {
      "key": "HP|Kugti Wildlife Sanctuary",
      "line": "Look for Himalayan tahr on the slopes above Bharmour."
+    },
+    {
+     "key": "MP|Madhav National Park",
+     "line": "Drive Madhav's forests and Ramsar-listed Sakhya Sagar lake at Shivpuri."
+    },
+    {
+     "key": "MP|Van Vihar National Park",
+     "line": "Spot vultures and some 200 bird species beside Bhopal's lakes."
     }
    ]
   },
@@ -1433,6 +1441,18 @@
      "key": "MP|Taj-ul-Masajid, Bhopal",
      "line": "Look up at the twin 67 m minarets of Bhopal's great mosque.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "OD|Tara Tarini Temple",
+     "line": "Join Chaitra Jatra pilgrims on the Kumari Hills at the Tara Tarini shrine."
+    },
+    {
+     "key": "OD|Gupteswar Cave",
+     "line": "Climb 200 steps to a Shiva shrine hidden in a limestone cave."
+    },
+    {
+     "key": "JH|Pahari Mandir, Ranchi",
+     "line": "Climb to the hilltop Pahari Mandir for a sweep over Ranchi."
     }
    ]
   },
@@ -1675,6 +1695,14 @@
      "key": "TN|Vellore Fort",
      "line": "Explore the 1566 fort where the Vellore Mutiny broke out in 1806.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "AS|Kareng Ghar",
+     "line": "Climb into the seven-storied palace of the Ahom kings at Garhgaon."
+    },
+    {
+     "key": "MP|Teli ka Mandir, Gwalior",
+     "line": "Stand beneath Gwalior Fort's 24 m Teli ka Mandir, over a thousand years old."
     }
    ]
   },
@@ -1903,6 +1931,19 @@
     {
      "key": "UK|Tiger Falls, Chakrata",
      "line": "Walk through deodar woods to a 312 ft waterfall near Chakrata."
+    },
+    {
+     "key": "OD|Barehipani Falls",
+     "line": "Watch a 399 m two-tier waterfall pour through the Simlipal forest."
+    },
+    {
+     "key": "OD|Chandipur Beach",
+     "line": "Walk out onto the seabed when Chandipur's tide retreats up to 5 km.",
+     "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "AP|Kailasagiri, Visakhapatnam",
+     "line": "Ride the ropeway up Kailasagiri and step onto a glass skybridge above the Bay."
     }
    ]
   },

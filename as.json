@@ -390,6 +390,26 @@
    "stateCode": "AS",
    "desc": "Called the world's oldest tea research institute \u2014 founded in 1911 at Jorhat (pinned at the city)",
    "wiki": "Tocklai_Tea_Research_Institute"
+  },
+  {
+   "name": "Agnigarh, Tezpur",
+   "cat": "history",
+   "lat": 26.61722,
+   "lng": 92.80222,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Brahmaputra hillock tied to the legend of Usha and Aniruddha, with a sculpted stairway and a viewing tower over Tezpur",
+   "wiki": "Agnigarh"
+  },
+  {
+   "name": "Kareng Ghar",
+   "cat": "history",
+   "lat": 26.9366,
+   "lng": 94.7452083,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Seven-storied Ahom royal palace at Garhgaon near Sivasagar, rebuilt around 1752 under Suremphaa",
+   "wiki": "Kareng_Ghar"
   }
  ]
 }
