@@ -51,13 +51,13 @@
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 58
+  "count": 70
  },
  "BR": {
   "name": "Bihar",
   "lat": 25.7,
   "lng": 85.6,
-  "count": 37
+  "count": 44
  },
  "GJ": {
   "name": "Gujarat",
@@ -105,7 +105,7 @@
   "name": "Telangana",
   "lat": 17.9,
   "lng": 79.1,
-  "count": 37
+  "count": 45
  },
  "AP": {
   "name": "Andhra Pradesh",

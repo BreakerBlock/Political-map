@@ -613,6 +613,138 @@
    "stateCode": "UP",
    "desc": "Silky Awadhi kebab said to have first been made at a dargah in Kakori, 19 km from Lucknow",
    "wiki": "Kakori"
+  },
+  {
+   "name": "Banke Bihari Temple, Vrindavan",
+   "cat": "religious",
+   "lat": 27.5798,
+   "lng": 77.6905,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Vrindavan's beloved Krishna shrine (c. 1862), where a curtain is drawn over the deity every few minutes",
+   "wiki": "Banke_Bihari_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Radha Rani Temple, Barsana",
+   "cat": "religious",
+   "lat": 27.6503,
+   "lng": 77.3736,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Hilltop Radha temple (1675) on Bhanugarh hill, heart of Barsana's Lathmar Holi and Radhashtami",
+   "wiki": "Radha_Rani_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Krishna Janmasthan, Mathura",
+   "cat": "religious",
+   "lat": 27.5047,
+   "lng": 77.6698,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Temple complex at Krishna's traditional birthplace, Mathura's focus on Janmashtami night",
+   "wiki": "Krishna_Janmasthan_Temple_Complex",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kanak Bhawan, Ayodhya",
+   "cat": "religious",
+   "lat": 26.7985,
+   "lng": 82.1993,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "One of Ayodhya's best-known temples, to Rama and Sita, renovated in 1891 by a Bundela Maharaja",
+   "wiki": "Kanak_Bhawan",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Manikarnika Ghat, Varanasi",
+   "cat": "religious",
+   "lat": 25.3109,
+   "lng": 83.0141,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Varanasi's holiest cremation ghat, one of its oldest, named in a 5th-century Gupta inscription",
+   "wiki": "Manikarnika_Ghat",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bateshwar, Agra",
+   "cat": "religious",
+   "lat": 26.936,
+   "lng": 78.542,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Village of riverside Shiva temples, also home to one of India's biggest animal fairs each Oct\u2013Nov",
+   "wiki": "Bateshwar,_Uttar_Pradesh",
+   "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Anand Bhavan, Prayagraj",
+   "cat": "history",
+   "lat": 25.4594,
+   "lng": 81.86,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "The Nehru family home, a museum since Indira Gandhi gave it to the nation in 1970",
+   "wiki": "Anand_Bhavan",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Khusro Bagh, Prayagraj",
+   "cat": "history",
+   "lat": 25.4423,
+   "lng": 81.8209,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Forty-acre walled Mughal garden with four sandstone mausoleums",
+   "wiki": "Khusro_Bagh",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Chini Ka Rauza, Agra",
+   "cat": "history",
+   "lat": 27.2009,
+   "lng": 78.0344,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Glazed-tile tomb (1635) of Shah Jahan's grand vizier Afzal Khan Shirazi, 2 km from the Taj",
+   "wiki": "Chini_Ka_Rauza",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nawabganj Bird Sanctuary",
+   "cat": "fauna",
+   "lat": 26.6192,
+   "lng": 80.6531,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Ramsar wetland (2019) on the Kanpur\u2013Lucknow road, alive with migrant birds in winter",
+   "wiki": "Nawabganj_Bird_Sanctuary",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Hastinapur Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 29.167,
+   "lng": 78.1,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "2,073 km\u00b2 of Ganga floodplain near Meerut, with 117 bird species recorded",
+   "wiki": "Hastinapur_Wildlife_Sanctuary",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Kishanpur Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 28.4002,
+   "lng": 80.367,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Part of Dudhwa Tiger Reserve: tigers, leopards and elephants in 227 km\u00b2 of sal and grassland",
+   "wiki": "Kishanpur_Wildlife_Sanctuary",
+   "best": "Nov\u2013May"
   }
  ]
 }

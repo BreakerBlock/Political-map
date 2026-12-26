@@ -396,6 +396,83 @@
    "stateCode": "BR",
    "desc": "GI-tagged Jardalu (Zardalu) mango: light yellow skin, golden pulp and a special aroma",
    "wiki": "Bhagalpur_district"
+  },
+  {
+   "name": "Mundeshwari Temple",
+   "cat": "religious",
+   "lat": 24.9834,
+   "lng": 83.5647,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Hilltop shrine in Kaimur claimed as the oldest functioning Hindu temple in the world",
+   "wiki": "Mundeshwari_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mahavir Mandir, Patna",
+   "cat": "religious",
+   "lat": 25.6039,
+   "lng": 85.1364,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Patna's much-loved Hanuman temple, rebuilt in marble in 1987",
+   "wiki": "Mahavir_Mandir",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Deo Sun Temple",
+   "cat": "religious",
+   "lat": 24.6588,
+   "lng": 84.437,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Surya temple that faces the setting sun, thronged by devotees at Chhath",
+   "wiki": "Deo_Sun_Temple",
+   "best": "Oct\u2013Nov"
+  },
+  {
+   "name": "Agam Kuan, Patna",
+   "cat": "history",
+   "lat": 25.5981,
+   "lng": 85.1967,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Ancient circular well that legend ties to Emperor Ashoka",
+   "wiki": "Agam_Kuan",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Kumhrar, Patna",
+   "cat": "history",
+   "lat": 25.5989,
+   "lng": 85.1847,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Excavated ruins of Mauryan Pataliputra, including an 80-pillared hall",
+   "wiki": "Kumhrar",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Lauriya Nandangarh",
+   "cat": "history",
+   "lat": 26.9952,
+   "lng": 84.4058,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "A single polished Ashokan pillar over 10 m high, still crowned by its lion",
+   "wiki": "Lauriya_Nandangarh",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bhimbandh Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.23,
+   "lng": 86.28,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Forested Munger hills known for birdlife and hot springs of 52\u201365 \u00b0C",
+   "wiki": "Bhimbandh_Wildlife_Sanctuary",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

@@ -392,6 +392,94 @@
    "desc": "Hyderabad's lake of 1562, built under Ibrahim Quli Qutb Shah",
    "wiki": "Hussain_Sagar",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Birla Mandir, Hyderabad",
+   "cat": "religious",
+   "lat": 17.4062,
+   "lng": 78.4691,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Hilltop temple (1976) built of 2,000 tons of white Makrana marble",
+   "wiki": "Birla_Mandir,_Hyderabad",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Nehru Zoological Park",
+   "cat": "fauna",
+   "lat": 17.3511,
+   "lng": 78.4497,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Hyderabad's 380-acre zoo, open to the public since 1963",
+   "wiki": "Nehru_Zoological_Park",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Bogatha Waterfall",
+   "cat": "scenic",
+   "lat": 18.4761,
+   "lng": 80.5,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "The 'Telangana Niagara', the state's second-largest waterfall, fullest after the monsoon",
+   "wiki": "Bogatha_Waterfall",
+   "best": "Jun\u2013Nov"
+  },
+  {
+   "name": "Pochera Falls",
+   "cat": "scenic",
+   "lat": 19.3431,
+   "lng": 78.3869,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Stepped falls dropping 20 m, the largest step 12 m, in Adilabad",
+   "wiki": "Pochera_Falls",
+   "best": "Jul\u2013Oct"
+  },
+  {
+   "name": "Paigah Tombs",
+   "cat": "history",
+   "lat": 17.3439,
+   "lng": 78.5041,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Intricate marble and stucco tombs of Hyderabad's Paigah nobles, some 200 years old",
+   "wiki": "Paigah_Tombs",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Taramati Baradari",
+   "cat": "history",
+   "lat": 17.3761,
+   "lng": 78.3781,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "Qutb Shahi pavilion with 12 doorways, built for cross-breezes, near Golconda",
+   "wiki": "Taramati_Baradari",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Kinnerasani Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 17.775,
+   "lng": 80.559,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "635 km\u00b2 of forest around the picturesque Kinnerasani Lake",
+   "wiki": "Kinnerasani_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "KBR National Park",
+   "cat": "fauna",
+   "lat": 17.4206,
+   "lng": 78.4193,
+   "state": "Telangana",
+   "stateCode": "TS",
+   "desc": "390-acre forest in the middle of Hyderabad, around the 1940 Chiran Palace",
+   "wiki": "Kasu_Brahmananda_Reddy_National_Park",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

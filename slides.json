@@ -1213,6 +1213,14 @@
     {
      "key": "MP|Van Vihar National Park",
      "line": "Spot vultures and some 200 bird species beside Bhopal's lakes."
+    },
+    {
+     "key": "UP|Nawabganj Bird Sanctuary",
+     "line": "Count winter migrants on the lake at Nawabganj, an hour from Lucknow."
+    },
+    {
+     "key": "UP|Kishanpur Wildlife Sanctuary",
+     "line": "Search Kishanpur's grasslands for tigers on Dudhwa's quieter side."
     }
    ]
   },
@@ -1453,6 +1461,22 @@
     {
      "key": "JH|Pahari Mandir, Ranchi",
      "line": "Climb to the hilltop Pahari Mandir for a sweep over Ranchi."
+    },
+    {
+     "key": "UP|Banke Bihari Temple, Vrindavan",
+     "line": "Join the crush of devotees for a glimpse of Banke Bihari between the curtains."
+    },
+    {
+     "key": "UP|Radha Rani Temple, Barsana",
+     "line": "Climb Bhanugarh hill to Radha's temple above Barsana."
+    },
+    {
+     "key": "UP|Manikarnika Ghat, Varanasi",
+     "line": "Watch the eternal pyres of Manikarnika from a boat on the Ganga."
+    },
+    {
+     "key": "BR|Mundeshwari Temple",
+     "line": "Climb to Mundeshwari, said to be the oldest working Hindu temple on earth."
     }
    ]
   },
@@ -1703,6 +1727,18 @@
     {
      "key": "MP|Teli ka Mandir, Gwalior",
      "line": "Stand beneath Gwalior Fort's 24 m Teli ka Mandir, over a thousand years old."
+    },
+    {
+     "key": "UP|Chini Ka Rauza, Agra",
+     "line": "Find the last glazed tiles of Chini Ka Rauza, Agra's quiet Persian tomb."
+    },
+    {
+     "key": "BR|Lauriya Nandangarh",
+     "line": "Stand beneath an Ashokan pillar that still wears its lion after 2,200 years."
+    },
+    {
+     "key": "TS|Taramati Baradari",
+     "line": "Catch the breeze through Taramati Baradari's twelve doors near Golconda."
     }
    ]
   },
@@ -1944,6 +1980,10 @@
     {
      "key": "AP|Kailasagiri, Visakhapatnam",
      "line": "Ride the ropeway up Kailasagiri and step onto a glass skybridge above the Bay."
+    },
+    {
+     "key": "TS|Bogatha Waterfall",
+     "line": "Feel the spray of the 'Telangana Niagara' after the monsoon."
     }
    ]
   },
