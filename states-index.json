@@ -21,13 +21,13 @@
   "name": "Punjab",
   "lat": 31.0,
   "lng": 75.4,
-  "count": 32
+  "count": 39
  },
  "HR": {
   "name": "Haryana",
   "lat": 29.2,
   "lng": 76.1,
-  "count": 26
+  "count": 30
  },
  "UK": {
   "name": "Uttarakhand",
@@ -75,7 +75,7 @@
   "name": "Chhattisgarh",
   "lat": 21.5,
   "lng": 82.0,
-  "count": 26
+  "count": 31
  },
  "JH": {
   "name": "Jharkhand",
@@ -111,7 +111,7 @@
   "name": "Andhra Pradesh",
   "lat": 15.7,
   "lng": 79.9,
-  "count": 38
+  "count": 47
  },
  "KA": {
   "name": "Karnataka",
@@ -147,7 +147,7 @@
   "name": "Meghalaya",
   "lat": 25.5,
   "lng": 91.2,
-  "count": 25
+  "count": 33
  },
  "AR": {
   "name": "Arunachal Pradesh",
@@ -165,7 +165,7 @@
   "name": "Manipur",
   "lat": 24.7,
   "lng": 93.9,
-  "count": 26
+  "count": 30
  },
  "MZ": {
   "name": "Mizoram",

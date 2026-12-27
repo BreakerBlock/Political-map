@@ -9247,7 +9247,265 @@
    "desc": "Intricate marble and stucco tombs of Hyderabad's Paigah nobles, some 200 years old",
    "wiki": "Paigah_Tombs",
    "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Papikondalu, Godavari Gorge",
+   "cat": "scenic",
+   "lat": 17.4833,
+   "lng": 81.4856,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "The Godavari squeezes through an Eastern Ghats gorge in Papikonda NP; river boats run in the dry months",
+   "wiki": "Papikonda_National_Park",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Chandragiri Fort",
+   "cat": "history",
+   "lat": 13.5825,
+   "lng": 79.3056,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Hill fort near Tirupati that became the fourth capital of Vijayanagara; its Raja Mahal is now an ASI museum",
+   "wiki": "Chandragiri_Fort,_Andhra_Pradesh"
+  },
+  {
+   "name": "Gooty Fort",
+   "cat": "history",
+   "lat": 15.1134,
+   "lng": 77.6515,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Rambling hill fort of Murari Rao, besieged by Hyder Ali in 1775 \u2014 said to hold 108 wells",
+   "wiki": "Gooty_Fort"
+  },
+  {
+   "name": "Bobbili Veena",
+   "cat": "arts",
+   "lat": 18.5667,
+   "lng": 83.3667,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Veenas carved from a single block of jackwood in Bobbili, GI-tagged in 2011",
+   "wiki": "Bobbili_veena"
+  },
+  {
+   "name": "Gangamma Jatara, Tirupati",
+   "cat": "festivals",
+   "lat": 13.6355,
+   "lng": 79.4236,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Week-long folk festival for Gangamma, Tirupati's village goddess, at the Tataiahgunta temple",
+   "wiki": "Tirupati_Ganga_Jatara",
+   "best": "May"
+  },
+  {
+   "name": "Araku Coffee, Araku Valley",
+   "cat": "cuisine",
+   "lat": 18.3333,
+   "lng": 82.8667,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Tribal-grown Arabica from the Eastern Ghats, GI-tagged in 2019, with a coffee museum in Araku",
+   "wiki": "Araku_Valley"
+  },
+  {
+   "name": "Lambasingi",
+   "cat": "scenic",
+   "lat": 17.8189,
+   "lng": 82.4931,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Misty Eastern Ghats village at about 1,000 m, billed as the one place in South India that sees snowfall",
+   "wiki": "Lambasingi"
+  },
+  {
+   "name": "Rajiv Lochan Temple, Rajim",
+   "cat": "religious",
+   "lat": 20.964,
+   "lng": 81.8775,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Early brick Vishnu temple at the river confluence of Rajim, focus of the Maha Shivratri mela",
+   "wiki": "Rajiv_Lochan_Temple"
+  },
+  {
+   "name": "Sitabenga & Jogimara Caves, Ramgarh",
+   "cat": "history",
+   "lat": 22.8929,
+   "lng": 82.9064,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Rock-cut caves of the 3rd\u20131st c. BCE with Brahmi inscriptions; Sitabenga is called one of the oldest theatres in India",
+   "wiki": "Jogimara_and_Sitabenga_Caves"
+  },
+  {
+   "name": "Purkhouti Muktangan",
+   "cat": "arts",
+   "lat": 21.134,
+   "lng": 81.759,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "60-acre open-air museum of Chhattisgarh's tribal life and art in Nava Raipur, opened in 2006",
+   "wiki": "Purkhouti_Muktangan"
+  },
+  {
+   "name": "Madai Festival, Narayanpur",
+   "cat": "festivals",
+   "lat": 19.7189,
+   "lng": 81.243,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Travelling Gond festival that moves from town to town across Bastar, Kanker and Narayanpur",
+   "wiki": "Madai_Festival",
+   "best": "Dec\u2013Mar"
+  },
+  {
+   "name": "Don Bosco Museum, Shillong",
+   "cat": "arts",
+   "lat": 25.5928,
+   "lng": 91.8779,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Seven-storey museum of the Northeast's indigenous cultures (2004) with a rooftop skywalk",
+   "best": "Mar\u2013Jun"
+  },
+  {
+   "name": "Nartiang Monoliths",
+   "cat": "history",
+   "lat": 25.5738,
+   "lng": 92.2162,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "The largest cluster of monoliths in India, raised by the Jaintia kings between c. 1500 and 1835",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Kynrem Falls",
+   "cat": "scenic",
+   "lat": 25.227,
+   "lng": 91.716,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Three-tiered 305 m waterfall in Thangkharang Park near Sohra",
+   "wiki": "Kynrem_Falls"
+  },
+  {
+   "name": "Krang Suri Falls",
+   "cat": "scenic",
+   "lat": 25.2873,
+   "lng": 92.1235,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Waterfall over a turquoise pool near Amlarem in the West Jaintia Hills",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Shillong Peak",
+   "cat": "scenic",
+   "lat": 25.5474,
+   "lng": 91.8724,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "About 1,965 m, the high point above Shillong with views over the city (Air Force area, photo ID needed)",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sendra Island, Loktak",
+   "cat": "scenic",
+   "lat": 24.5151,
+   "lng": 93.795,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Hillock island joined to Moirang by causeways, looking over Loktak's floating phumdis"
+  },
+  {
+   "name": "Kang (Rath Yatra), Imphal",
+   "cat": "festivals",
+   "lat": 24.7978,
+   "lng": 93.9485,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's chariot festival, centred on the Shree Govindajee Temple in June\u2013July",
+   "wiki": "Shree_Govindajee_Temple",
+   "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Tikkar Taal, Morni",
+   "cat": "scenic",
+   "lat": 30.6566,
+   "lng": 77.0799,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Twin lakes in the Morni Hills, separated by a hillock yet said to keep the same water level",
+   "wiki": "Morni"
+  },
+  {
+   "name": "Asigarh Fort, Hansi",
+   "cat": "history",
+   "lat": 29.1053,
+   "lng": 75.9631,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "11th-century fort spread over 30 acres with 52 ft walls, protected by the ASI",
+   "wiki": "Asigarh_Fort"
+  },
+  {
+   "name": "Dera Baba Nanak",
+   "cat": "religious",
+   "lat": 32.032,
+   "lng": 75.029,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Gurdwara town of Guru Nanak; the Kartarpur Corridor starts here (suspended from India since May 2025)",
+   "wiki": "Dera_Baba_Nanak",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Hussainiwala National Martyrs Memorial",
+   "cat": "history",
+   "lat": 30.9975,
+   "lng": 74.5505,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Where Bhagat Singh, Rajguru and Sukhdev were cremated in 1931; a flag-lowering ceremony is held near the border",
+   "wiki": "Hussainiwala_National_Martyrs_Memorial",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sheesh Mahal, Patiala",
+   "cat": "history",
+   "lat": 30.3065,
+   "lng": 76.3961,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Mirror-work palace behind Old Moti Bagh with frescoes, a medal gallery and a suspension bridge over the lake",
+   "wiki": "Patiala",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ram Tirath, Amritsar",
+   "cat": "religious",
+   "lat": 31.6742,
+   "lng": 74.7558,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Revered as Valmiki's ashram and the birthplace of Luv and Kush; a four-day fair from November's full moon",
+   "wiki": "Bhagwan_Valmiki_Tirath_Sthal",
+   "best": "Nov"
+  },
+  {
+   "name": "Nangal Wetland",
+   "cat": "fauna",
+   "lat": 31.383,
+   "lng": 76.367,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Ramsar-listed (2019) lake behind the Nangal barrage on the Sutlej, with 150+ bird species",
+   "wiki": "Nangal_Wildlife_Sanctuary",
+   "best": "Nov\u2013Apr"
   }
  ],
- "total": 1570
+ "total": 1607
 }

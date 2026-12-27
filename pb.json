@@ -344,6 +344,83 @@
    "desc": "Bonfire night: sesame and jaggery tossed into the flames, songs for the folk hero Dulla Bhatti",
    "wiki": "Lohri",
    "best": "Jan (13\u201314)"
+  },
+  {
+   "name": "Dera Baba Nanak",
+   "cat": "religious",
+   "lat": 32.032,
+   "lng": 75.029,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Gurdwara town of Guru Nanak; the Kartarpur Corridor starts here (suspended from India since May 2025)",
+   "wiki": "Dera_Baba_Nanak",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Hussainiwala National Martyrs Memorial",
+   "cat": "history",
+   "lat": 30.9975,
+   "lng": 74.5505,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Where Bhagat Singh, Rajguru and Sukhdev were cremated in 1931; a flag-lowering ceremony is held near the border",
+   "wiki": "Hussainiwala_National_Martyrs_Memorial",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sheesh Mahal, Patiala",
+   "cat": "history",
+   "lat": 30.3065,
+   "lng": 76.3961,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Mirror-work palace behind Old Moti Bagh with frescoes, a medal gallery and a suspension bridge over the lake",
+   "wiki": "Patiala",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Ram Tirath, Amritsar",
+   "cat": "religious",
+   "lat": 31.6742,
+   "lng": 74.7558,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Revered as Valmiki's ashram and the birthplace of Luv and Kush; a four-day fair from November's full moon",
+   "wiki": "Bhagwan_Valmiki_Tirath_Sthal",
+   "best": "Nov"
+  },
+  {
+   "name": "Pul Kanjri",
+   "cat": "history",
+   "lat": 31.633,
+   "lng": 74.562,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Ranjit Singh-era village near Attari with a temple, gurdwara, mosque, tank and baradari",
+   "wiki": "Pul_Kanjri",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Anglo-Sikh War Memorial, Ferozeshah",
+   "cat": "history",
+   "lat": 30.8628,
+   "lng": 74.8167,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Memorial museum (1976) to the battles of Mudki, Ferozeshah and Sabraon of 1845\u201346",
+   "wiki": "Anglo-Sikh_War_Memorial",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nangal Wetland",
+   "cat": "fauna",
+   "lat": 31.383,
+   "lng": 76.367,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Ramsar-listed (2019) lake behind the Nangal barrage on the Sutlej, with 150+ bird species",
+   "wiki": "Nangal_Wildlife_Sanctuary",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

@@ -283,6 +283,46 @@
    "desc": "Firoz Shah Tughlaq's palace complex (begun 1354) with the red-sandstone Lat ki Masjid",
    "wiki": "Firoz_Shah_palace_complex",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tikkar Taal, Morni",
+   "cat": "scenic",
+   "lat": 30.6566,
+   "lng": 77.0799,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Twin lakes in the Morni Hills, separated by a hillock yet said to keep the same water level",
+   "wiki": "Morni"
+  },
+  {
+   "name": "Asigarh Fort, Hansi",
+   "cat": "history",
+   "lat": 29.1053,
+   "lng": 75.9631,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "11th-century fort spread over 30 acres with 52 ft walls, protected by the ASI",
+   "wiki": "Asigarh_Fort"
+  },
+  {
+   "name": "Kurukshetra Panorama & Science Centre",
+   "cat": "history",
+   "lat": 29.966,
+   "lng": 76.8341,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Lifelike panorama of the Mahabharata war (2001) beside the Shrikrishna Museum",
+   "wiki": "Kurukshetra_Panorama_and_Science_Centre"
+  },
+  {
+   "name": "Panipat Textiles, City of Weavers",
+   "cat": "arts",
+   "lat": 29.3875,
+   "lng": 76.97,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Panipat's looms make it India's 'City of Weavers', and a world centre of textile recycling",
+   "wiki": "Panipat"
   }
  ]
 }

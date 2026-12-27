@@ -280,6 +280,45 @@
    "desc": "Meitei lunar New Year: an odd-numbered feast, then a climb up a hillock to honour the hill deity",
    "wiki": "Sajibu_Nongma_Panba",
    "best": "Mar\u2013Apr"
+  },
+  {
+   "name": "Sendra Island, Loktak",
+   "cat": "scenic",
+   "lat": 24.5151,
+   "lng": 93.795,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Hillock island joined to Moirang by causeways, looking over Loktak's floating phumdis"
+  },
+  {
+   "name": "Leimaram Falls",
+   "cat": "scenic",
+   "lat": 24.9882,
+   "lng": 93.8721,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Forest waterfall in the hills of Bishnupur district, a day out from Imphal"
+  },
+  {
+   "name": "Kang (Rath Yatra), Imphal",
+   "cat": "festivals",
+   "lat": 24.7978,
+   "lng": 93.9485,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's chariot festival, centred on the Shree Govindajee Temple in June\u2013July",
+   "wiki": "Shree_Govindajee_Temple",
+   "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Thangjing Hill",
+   "cat": "adventure",
+   "lat": 24.4682,
+   "lng": 93.6624,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "2,109 m sacred hill above Moirang, climbed each year by Meitei pilgrims",
+   "wiki": "Thangjing_Hill"
   }
  ]
 }

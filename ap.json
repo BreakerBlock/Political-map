@@ -410,6 +410,99 @@
    "stateCode": "AP",
    "desc": "Hilltop park 173 m above Visakhapatnam with a ropeway and a 55 m glass skybridge over the coast",
    "wiki": "Kailasagiri"
+  },
+  {
+   "name": "Papikondalu, Godavari Gorge",
+   "cat": "scenic",
+   "lat": 17.4833,
+   "lng": 81.4856,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "The Godavari squeezes through an Eastern Ghats gorge in Papikonda NP; river boats run in the dry months",
+   "wiki": "Papikonda_National_Park",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Chandragiri Fort",
+   "cat": "history",
+   "lat": 13.5825,
+   "lng": 79.3056,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Hill fort near Tirupati that became the fourth capital of Vijayanagara; its Raja Mahal is now an ASI museum",
+   "wiki": "Chandragiri_Fort,_Andhra_Pradesh"
+  },
+  {
+   "name": "Gooty Fort",
+   "cat": "history",
+   "lat": 15.1134,
+   "lng": 77.6515,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Rambling hill fort of Murari Rao, besieged by Hyder Ali in 1775 \u2014 said to hold 108 wells",
+   "wiki": "Gooty_Fort"
+  },
+  {
+   "name": "Bobbili Veena",
+   "cat": "arts",
+   "lat": 18.5667,
+   "lng": 83.3667,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Veenas carved from a single block of jackwood in Bobbili, GI-tagged in 2011",
+   "wiki": "Bobbili_veena"
+  },
+  {
+   "name": "Budithi Bell & Brass Craft",
+   "cat": "arts",
+   "lat": 18.5269,
+   "lng": 83.9928,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Srikakulam village whose temple bells, lamps and brass vessels carry a GI tag (2008)",
+   "wiki": "Budithi_bell_and_brass_craft"
+  },
+  {
+   "name": "Gangamma Jatara, Tirupati",
+   "cat": "festivals",
+   "lat": 13.6355,
+   "lng": 79.4236,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Week-long folk festival for Gangamma, Tirupati's village goddess, at the Tataiahgunta temple",
+   "wiki": "Tirupati_Ganga_Jatara",
+   "best": "May"
+  },
+  {
+   "name": "Araku Coffee, Araku Valley",
+   "cat": "cuisine",
+   "lat": 18.3333,
+   "lng": 82.8667,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Tribal-grown Arabica from the Eastern Ghats, GI-tagged in 2019, with a coffee museum in Araku",
+   "wiki": "Araku_Valley"
+  },
+  {
+   "name": "Lambasingi",
+   "cat": "scenic",
+   "lat": 17.8189,
+   "lng": 82.4931,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Misty Eastern Ghats village at about 1,000 m, billed as the one place in South India that sees snowfall",
+   "wiki": "Lambasingi"
+  },
+  {
+   "name": "Ethipothala Falls",
+   "cat": "scenic",
+   "lat": 16.5369,
+   "lng": 79.4075,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "The Chandravanka drops 21 m into a gorge near Nagarjuna Sagar on its way to the Krishna",
+   "wiki": "Ethipothala_Falls",
+   "best": "Jun\u2013Oct"
   }
  ]
 }

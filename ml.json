@@ -269,6 +269,86 @@
    "desc": "Reputedly the wettest place on Earth \u2014 over 11,000 mm of rain a year",
    "wiki": "Mawsynram",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Don Bosco Museum, Shillong",
+   "cat": "arts",
+   "lat": 25.5928,
+   "lng": 91.8779,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Seven-storey museum of the Northeast's indigenous cultures (2004) with a rooftop skywalk",
+   "best": "Mar\u2013Jun"
+  },
+  {
+   "name": "Nartiang Monoliths",
+   "cat": "history",
+   "lat": 25.5738,
+   "lng": 92.2162,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "The largest cluster of monoliths in India, raised by the Jaintia kings between c. 1500 and 1835",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Kynrem Falls",
+   "cat": "scenic",
+   "lat": 25.227,
+   "lng": 91.716,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Three-tiered 305 m waterfall in Thangkharang Park near Sohra",
+   "wiki": "Kynrem_Falls"
+  },
+  {
+   "name": "Arwah Cave, Sohra",
+   "cat": "adventure",
+   "lat": 25.2986,
+   "lng": 91.7264,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Limestone cave with marine fossils in its walls, opened to visitors in 2014",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Tura Peak",
+   "cat": "adventure",
+   "lat": 25.495,
+   "lng": 90.198,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "872 m peak above Tura with a watchtower over the Garo Hills, an hour or so on foot",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Mawkdok Dympep Valley",
+   "cat": "adventure",
+   "lat": 25.4217,
+   "lng": 91.789,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Deep V-shaped valley on the Shillong\u2013Sohra road, with a zipline across it",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Krang Suri Falls",
+   "cat": "scenic",
+   "lat": 25.2873,
+   "lng": 92.1235,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Waterfall over a turquoise pool near Amlarem in the West Jaintia Hills",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Shillong Peak",
+   "cat": "scenic",
+   "lat": 25.5474,
+   "lng": 91.8724,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "About 1,965 m, the high point above Shillong with views over the city (Air Force area, photo ID needed)",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

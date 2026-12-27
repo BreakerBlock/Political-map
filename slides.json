@@ -535,6 +535,18 @@
     {
      "key": "JK|Tulian Lake",
      "line": "Hike past Baisaran to a 3,684 m lake above Pahalgam."
+    },
+    {
+     "key": "ML|Arwah Cave, Sohra",
+     "line": "Torch your way past sea fossils set in the walls of a Sohra cave.",
+     "season": "Oct\u2013May",
+     "title": "Caves of Arwah"
+    },
+    {
+     "key": "ML|Mawkdok Dympep Valley",
+     "line": "Zipline across a deep green valley on the road to Sohra.",
+     "season": "Oct\u2013Apr",
+     "title": "Zipline, Mawkdok"
     }
    ]
   },
@@ -972,6 +984,24 @@
      "line": "Catch mangoes tossed from Karaikal's rooftops in the Tamil month of Aani.",
      "season": "Jun\u2013Jul",
      "title": "Mangani, Karaikal"
+    },
+    {
+     "key": "MN|Kang (Rath Yatra), Imphal",
+     "line": "Follow Imphal's chariots out of the Govindajee temple in the monsoon.",
+     "season": "Jun\u2013Jul",
+     "title": "Kang in Imphal"
+    },
+    {
+     "key": "CG|Madai Festival, Narayanpur",
+     "line": "Catch the travelling Madai as it reaches the market towns of Bastar.",
+     "season": "Dec\u2013Mar",
+     "title": "Madai of Bastar"
+    },
+    {
+     "key": "AP|Gangamma Jatara, Tirupati",
+     "line": "Join a week of folk processions for Tirupati's own goddess.",
+     "season": "May",
+     "title": "Gangamma Jatara"
     }
    ]
   },
@@ -1739,6 +1769,18 @@
     {
      "key": "TS|Taramati Baradari",
      "line": "Catch the breeze through Taramati Baradari's twelve doors near Golconda."
+    },
+    {
+     "key": "ML|Nartiang Monoliths",
+     "line": "Stand among India's largest cluster of Jaintia standing stones.",
+     "season": "Oct\u2013Apr",
+     "title": "Monoliths of Nartiang"
+    },
+    {
+     "key": "PB|Hussainiwala National Martyrs Memorial",
+     "line": "Pay respects where Bhagat Singh, Rajguru and Sukhdev were cremated.",
+     "season": "Oct\u2013Mar",
+     "title": "Hussainiwala"
     }
    ]
   },
@@ -1984,6 +2026,17 @@
     {
      "key": "TS|Bogatha Waterfall",
      "line": "Feel the spray of the 'Telangana Niagara' after the monsoon."
+    },
+    {
+     "key": "AP|Papikondalu, Godavari Gorge",
+     "line": "Cruise the Godavari as it narrows between the Papi Hills.",
+     "season": "Oct\u2013Feb",
+     "title": "Godavari gorge cruise"
+    },
+    {
+     "key": "ML|Kynrem Falls",
+     "line": "Watch a 305 m, three-step waterfall pour off the Sohra plateau.",
+     "title": "Kynrem Falls"
     }
    ]
   },
@@ -2324,6 +2377,11 @@
     {
      "key": "KL|Marayoor Jaggery",
      "line": "Watch cane juice become hand-rolled jaggery balls in Kerala's sandalwood country."
+    },
+    {
+     "key": "AP|Araku Coffee, Araku Valley",
+     "line": "Taste GI-tagged Arabica where tribal farmers grow it in the Eastern Ghats.",
+     "title": "Coffee in Araku"
     }
    ]
   },
@@ -2596,6 +2654,16 @@
      "key": "RJ|Meenakari, Jaipur",
      "line": "Watch Jaipur's enamellers fuse jewel colours onto metal.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "ML|Don Bosco Museum, Shillong",
+     "line": "Walk seven floors of the Northeast's cultures, then out onto the skywalk.",
+     "title": "Don Bosco Museum"
+    },
+    {
+     "key": "AP|Bobbili Veena",
+     "line": "See a veena carved from one block of jackwood in Bobbili.",
+     "title": "Bobbili veena makers"
     }
    ]
   },

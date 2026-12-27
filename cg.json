@@ -278,6 +278,57 @@
    "stateCode": "CG",
    "desc": "1979 Mahanadi dam near Dhamtari holding a 95 km\u00b2 reservoir; Onakona on its banks is a favourite outing",
    "wiki": "Gangrel_Dam"
+  },
+  {
+   "name": "Rajiv Lochan Temple, Rajim",
+   "cat": "religious",
+   "lat": 20.964,
+   "lng": 81.8775,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Early brick Vishnu temple at the river confluence of Rajim, focus of the Maha Shivratri mela",
+   "wiki": "Rajiv_Lochan_Temple"
+  },
+  {
+   "name": "Sitabenga & Jogimara Caves, Ramgarh",
+   "cat": "history",
+   "lat": 22.8929,
+   "lng": 82.9064,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Rock-cut caves of the 3rd\u20131st c. BCE with Brahmi inscriptions; Sitabenga is called one of the oldest theatres in India",
+   "wiki": "Jogimara_and_Sitabenga_Caves"
+  },
+  {
+   "name": "Purkhouti Muktangan",
+   "cat": "arts",
+   "lat": 21.134,
+   "lng": 81.759,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "60-acre open-air museum of Chhattisgarh's tribal life and art in Nava Raipur, opened in 2006",
+   "wiki": "Purkhouti_Muktangan"
+  },
+  {
+   "name": "Madai Festival, Narayanpur",
+   "cat": "festivals",
+   "lat": 19.7189,
+   "lng": 81.243,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "Travelling Gond festival that moves from town to town across Bastar, Kanker and Narayanpur",
+   "wiki": "Madai_Festival",
+   "best": "Dec\u2013Mar"
+  },
+  {
+   "name": "Barsur Temples",
+   "cat": "history",
+   "lat": 19.1371,
+   "lng": 81.3825,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "11th-century temples of the Chhindaka Nagas \u2014 Mama Bhanja and the 32-pillared Battisa (1109 CE)",
+   "wiki": "Mama_Bhanja_Temple"
   }
  ]
 }
