@@ -1157,6 +1157,50 @@
    "desc": "GI-tagged (2010) berries of the Mahabaleshwar\u2013Panchgani belt, about 85% of India's crop",
    "wiki": "Mahabaleshwar_strawberry",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Banganga Tank, Malabar Hill",
+   "cat": "religious",
+   "lat": 18.9469,
+   "lng": 72.7936,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Ancient temple tank said to date to 1127, rebuilt in 1715, ringed by temples on Malabar Hill",
+   "wiki": "Banganga_Tank",
+   "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Yazdani Bakery, Fort",
+   "cat": "cuisine",
+   "lat": 18.9331,
+   "lng": 72.8331,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Irani caf\u00e9 founded 1953, baking bun maska and brun pav in diesel ovens",
+   "wiki": "Yazdani_Bakery",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Korigad Fort Trek",
+   "cat": "adventure",
+   "lat": 18.6203,
+   "lng": 73.3856,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "923 m fort near Lonavala whose walls are still intact \u2014 a 2 km walk round the top",
+   "wiki": "Korigad",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Sajjangad",
+   "cat": "religious",
+   "lat": 17.6497,
+   "lng": 73.9119,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill fort near Satara with the samadhi of Sant Ramdas",
+   "wiki": "Sajjangad",
+   "best": "Jun\u2013Feb"
   }
  ]
 }

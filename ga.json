@@ -320,6 +320,17 @@
    "desc": "Goa's famous Wednesday flea market by Anjuna beach, with a Saturday night market too",
    "wiki": "Anjuna",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Fort Tiracol",
+   "cat": "history",
+   "lat": 15.7306,
+   "lng": 73.6819,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "17th-century fort at Goa's northern tip, taken by the Portuguese in 1746, now a heritage hotel",
+   "wiki": "Fort_Tiracol",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

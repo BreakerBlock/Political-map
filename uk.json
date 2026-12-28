@@ -736,6 +736,28 @@
    "stateCode": "UK",
    "desc": "312 ft waterfall in the Chakrata hills, reached by a short trek; 98 km from Dehradun",
    "wiki": "Tiger_Falls"
+  },
+  {
+   "name": "Kempty Falls",
+   "cat": "scenic",
+   "lat": 30.4873,
+   "lng": 78.0362,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Falls 13 km from Mussoorie on the Chakrata road, a resort since the 1830s",
+   "wiki": "Kempty_Falls",
+   "best": "Mar\u2013Jun"
+  },
+  {
+   "name": "Ardh Kumbh Mela, Haridwar 2027",
+   "cat": "festivals",
+   "lat": 29.9567,
+   "lng": 78.1708,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Haridwar's Ardh Kumbh, Jan\u2013Apr 2027; Amrit Snan days 6 and 8 Mar and 14 Apr",
+   "wiki": "Kumbh_Mela",
+   "best": "Jan\u2013Apr"
   }
  ]
 }

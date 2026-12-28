@@ -807,6 +807,17 @@
    "stateCode": "KL",
    "desc": "Thick, pungent Tirur vettila of Malappuram's betel gardens, Kerala's first GI betel leaf (2019)",
    "wiki": "Tirur_Betel_Leaf"
+  },
+  {
+   "name": "Hill Palace, Tripunithura",
+   "cat": "history",
+   "lat": 9.9526,
+   "lng": 76.3642,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "The Cochin royal family's 1865 palace: 49 buildings on 54 acres, now Kerala's largest archaeological museum",
+   "wiki": "Hill_Palace,_Kochi",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

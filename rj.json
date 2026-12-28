@@ -800,6 +800,28 @@
    "desc": "Jewel-bright enamel fused onto metal, one of Jaipur's crafts alongside kundan jewellery",
    "wiki": "M\u012bn\u0101k\u0101r\u012b",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Umaid Bhawan Palace, Jodhpur",
+   "cat": "history",
+   "lat": 26.2808,
+   "lng": 73.0469,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Maharaja Umaid Singh's Art Deco palace by H. V. Lanchester, begun 1929 and finished 1943",
+   "wiki": "Umaid_Bhawan_Palace",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Nakki Lake, Mount Abu",
+   "cat": "scenic",
+   "lat": 24.5961,
+   "lng": 72.7031,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Mount Abu's lake (max depth 35 m) for boating, with Toad Rock and Sunset Point close by",
+   "wiki": "Nakki_Lake",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

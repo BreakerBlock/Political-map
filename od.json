@@ -494,6 +494,28 @@
    "stateCode": "OD",
    "desc": "Limestone cave shrine to Shiva near Jeypore, up 200 steps; over 2 lakh devotees come at Mahashivaratri",
    "wiki": "Gupteswar_Cave"
+  },
+  {
+   "name": "Kalinga Mahotsav, Dhauli",
+   "cat": "festivals",
+   "lat": 20.1924,
+   "lng": 85.8395,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Classical and martial dance below the Dhauli peace pagoda, on the theme of peace after the Kalinga War",
+   "wiki": "Dhauli",
+   "best": "Feb"
+  },
+  {
+   "name": "Mukteswar Dance Festival",
+   "cat": "festivals",
+   "lat": 20.2427,
+   "lng": 85.8404,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Three evenings of Odissi in the grounds of Bhubaneswar's 10th-century Mukteshvara Temple",
+   "wiki": "Mukteshvara_Temple,_Bhubaneswar",
+   "best": "Jan"
   }
  ]
 }

@@ -856,6 +856,17 @@
    "stateCode": "TN",
    "desc": "Waterfalls of the Chittar River in Tenkasi district",
    "wiki": "Courtallam"
+  },
+  {
+   "name": "Marina Beach, Chennai",
+   "cat": "scenic",
+   "lat": 13.0542,
+   "lng": 80.2837,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Chennai's 13 km urban beach; its seafront promenade dates from 1884",
+   "wiki": "Marina_Beach",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

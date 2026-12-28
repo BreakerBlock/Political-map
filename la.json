@@ -442,6 +442,17 @@
    "stateCode": "LA",
    "desc": "Village at 3,875 m, the campsite for the Kanji La and Shilakong gorge treks",
    "wiki": "Kanji,_Ladakh"
+  },
+  {
+   "name": "Ladakh Festival, Leh",
+   "cat": "festivals",
+   "lat": 34.1642,
+   "lng": 77.5847,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "A procession through Leh market opens days of archery, polo and Cham mask dances",
+   "wiki": "Cham_dance",
+   "best": "Sep"
   }
  ]
 }

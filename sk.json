@@ -312,6 +312,17 @@
    "desc": "Mountain village 129 km from Gangtok, the base for the drive to Gurudongmar Lake",
    "wiki": "Lachen,_Sikkim",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Tendong Hill",
+   "cat": "scenic",
+   "lat": 27.2061,
+   "lng": 88.4081,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Hilltop near Ravangla with a 1955 Lepcha monastery and Himalayan views",
+   "wiki": "Tendong_Gumpa",
+   "best": "Oct\u2013May"
   }
  ]
 }

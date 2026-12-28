@@ -349,6 +349,17 @@
    "stateCode": "ML",
    "desc": "About 1,965 m, the high point above Shillong with views over the city (Air Force area, photo ID needed)",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mawmluh Cave",
+   "cat": "adventure",
+   "lat": 25.254,
+   "lng": 91.7028,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "7 km cave near Sohra that gave its name to the Meghalayan Age \u2014 wading in places",
+   "wiki": "Mawmluh_Cave",
+   "best": "Nov\u2013Feb"
   }
  ]
 }

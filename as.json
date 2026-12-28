@@ -410,6 +410,17 @@
    "stateCode": "AS",
    "desc": "Seven-storied Ahom royal palace at Garhgaon near Sivasagar, rebuilt around 1752 under Suremphaa",
    "wiki": "Kareng_Ghar"
+  },
+  {
+   "name": "Dehing Patkai Festival, Lekhapani",
+   "cat": "festivals",
+   "lat": 27.3167,
+   "lng": 95.9,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Upper Assam festival first held in 2002: tea heritage, tribal culture and jungle trips",
+   "wiki": "Dehing_Patkai_Festival",
+   "best": "Feb"
   }
  ]
 }

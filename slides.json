@@ -547,6 +547,16 @@
      "line": "Zipline across a deep green valley on the road to Sohra.",
      "season": "Oct\u2013Apr",
      "title": "Zipline, Mawkdok"
+    },
+    {
+     "key": "ML|Mawmluh Cave",
+     "line": "Wade into the 7 km cave that named a geological age.",
+     "season": "Nov\u2013Feb"
+    },
+    {
+     "key": "MH|Korigad Fort Trek",
+     "line": "Walk the intact walls of a 923 m fort above Lonavala.",
+     "season": "Jun\u2013Feb"
     }
    ]
   },
@@ -1002,6 +1012,27 @@
      "line": "Join a week of folk processions for Tirupati's own goddess.",
      "season": "May",
      "title": "Gangamma Jatara"
+    },
+    {
+     "key": "UK|Ardh Kumbh Mela, Haridwar 2027",
+     "line": "Join the dawn bathers at Har Ki Pauri \u2014 Amrit Snan days 6 and 8 Mar and 14 Apr 2027.",
+     "season": "Jan\u2013Apr",
+     "title": "Ardh Kumbh, Haridwar 2027"
+    },
+    {
+     "key": "LA|Ladakh Festival, Leh",
+     "line": "Watch archery, polo and Cham mask dances after the parade through Leh market.",
+     "season": "Sep"
+    },
+    {
+     "key": "OD|Mukteswar Dance Festival",
+     "line": "Odissi under the stars in the grounds of a 10th-century temple.",
+     "season": "Jan"
+    },
+    {
+     "key": "OD|Kalinga Mahotsav, Dhauli",
+     "line": "Martial and classical dance below the peace pagoda at Dhauli.",
+     "season": "Feb"
     }
    ]
   },
@@ -1251,6 +1282,11 @@
     {
      "key": "UP|Kishanpur Wildlife Sanctuary",
      "line": "Search Kishanpur's grasslands for tigers on Dudhwa's quieter side."
+    },
+    {
+     "key": "UP|Pilibhit Tiger Reserve",
+     "line": "Look for tigers in Terai grassland on the Nepal border.",
+     "season": "Nov\u2013Jun"
     }
    ]
   },
@@ -1781,6 +1817,21 @@
      "line": "Pay respects where Bhagat Singh, Rajguru and Sukhdev were cremated.",
      "season": "Oct\u2013Mar",
      "title": "Hussainiwala"
+    },
+    {
+     "key": "RJ|Umaid Bhawan Palace, Jodhpur",
+     "line": "Walk the Art Deco halls of a palace finished in 1943 \u2014 part museum, part royal home.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "GJ|Lakshmi Vilas Palace, Vadodara",
+     "line": "Tour the Gaekwads' Indo-Saracenic palace, built 1878\u20131890.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "DL|Tughlaqabad Fort",
+     "line": "Climb the ramparts of a 1321 fortress city abandoned within six years.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -2037,6 +2088,11 @@
      "key": "ML|Kynrem Falls",
      "line": "Watch a 305 m, three-step waterfall pour off the Sohra plateau.",
      "title": "Kynrem Falls"
+    },
+    {
+     "key": "TN|Marina Beach, Chennai",
+     "line": "Evening sea breeze on a 13 km city beach.",
+     "season": "Nov\u2013Feb"
     }
    ]
   },
@@ -2382,6 +2438,11 @@
      "key": "AP|Araku Coffee, Araku Valley",
      "line": "Taste GI-tagged Arabica where tribal farmers grow it in the Eastern Ghats.",
      "title": "Coffee in Araku"
+    },
+    {
+     "key": "MH|Yazdani Bakery, Fort",
+     "line": "Bun maska and chai at an Irani caf\u00e9 baking since 1953.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },

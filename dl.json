@@ -354,6 +354,39 @@
    "stateCode": "DL",
    "desc": "Old Delhi tandoor house founded in 1947, credited with butter chicken and dal makhani",
    "wiki": "Moti_Mahal_(restaurant)"
+  },
+  {
+   "name": "Tughlaqabad Fort",
+   "cat": "history",
+   "lat": 28.5119,
+   "lng": 77.2608,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Ruined fortress city built in 1321 by Ghiyath al-Din Tughluq and abandoned by 1327",
+   "wiki": "Tughlaqabad_Fort",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Mehrauli Archaeological Park",
+   "cat": "history",
+   "lat": 28.5208,
+   "lng": 77.1867,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "200 acres of ruins beside the Qutb: Lal Kot, Balban's tomb (c. 1287) and Jamali Kamali",
+   "wiki": "Mehrauli_Archaeological_Park",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Qutub Festival",
+   "cat": "festivals",
+   "lat": 28.5244,
+   "lng": 77.1856,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Delhi Tourism's music and dance nights, with Sufi music, at the Qutb complex",
+   "wiki": "Qutub_Festival",
+   "best": "Nov\u2013Dec"
   }
  ]
 }

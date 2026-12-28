@@ -745,6 +745,28 @@
    "desc": "Part of Dudhwa Tiger Reserve: tigers, leopards and elephants in 227 km\u00b2 of sal and grassland",
    "wiki": "Kishanpur_Wildlife_Sanctuary",
    "best": "Nov\u2013May"
+  },
+  {
+   "name": "Pilibhit Tiger Reserve",
+   "cat": "fauna",
+   "lat": 28.6919,
+   "lng": 79.8531,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Terai forests and grasslands on the Nepal border, declared India's 46th tiger reserve in 2014",
+   "wiki": "Pilibhit_Tiger_Reserve",
+   "best": "Nov\u2013Jun"
+  },
+  {
+   "name": "Ganga Mahotsav, Varanasi",
+   "cat": "festivals",
+   "lat": 25.32,
+   "lng": 83.01,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "UP Tourism's music festival on the ghats in the days before Dev Deepawali",
+   "wiki": "Ghats_in_Varanasi",
+   "best": "Nov"
   }
  ]
 }
