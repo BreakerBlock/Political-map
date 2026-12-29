@@ -331,6 +331,17 @@
    "desc": "17th-century fort at Goa's northern tip, taken by the Portuguese in 1746, now a heritage hotel",
    "wiki": "Fort_Tiracol",
    "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Khola Chilli",
+   "cat": "cuisine",
+   "lat": 15.07,
+   "lng": 73.97,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "GI-tagged (2019) chilli grown only on the hill slopes of Khola village, Canacona",
+   "wiki": "Khola_chilli",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

@@ -216,6 +216,17 @@
    "desc": "Road-free island ~80 km north of Port Blair \u2014 Merk Bay and Lalaji Bay beaches",
    "wiki": "Long_Island_(Andaman_Islands)",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Kalapathar Beach, Swaraj Dweep",
+   "cat": "scenic",
+   "lat": 11.9766,
+   "lng": 93.0189,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Quiet Havelock beach of black rocks on white sand by turquoise water",
+   "wiki": "Havelock_Island",
+   "best": "Nov\u2013May"
   }
  ]
 }

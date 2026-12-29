@@ -506,6 +506,50 @@
    "stateCode": "MP",
    "desc": "8th\u20139th-century temple inside Gwalior Fort, its unusual rectangular tower rising about 24 m",
    "wiki": "Teli_ka_Mandir"
+  },
+  {
+   "name": "Datia Palace",
+   "cat": "history",
+   "lat": 25.6738,
+   "lng": 78.4542,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Seven-storey palace begun in 1614 by Maharaja Bir Singh Dev and finished in nine years",
+   "wiki": "Datia_Palace",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rajwada, Indore",
+   "cat": "history",
+   "lat": 22.7184,
+   "lng": 75.8552,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Seven-storey Holkar palace gateway built 1747\u20131766 in the heart of old Indore",
+   "wiki": "Rajwada",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sas-Bahu Temples, Gwalior",
+   "cat": "history",
+   "lat": 26.2239,
+   "lng": 78.1703,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Twin temples built 1090\u20131093 by King Mahipala of the Kachchhapaghata dynasty on Gwalior Fort",
+   "wiki": "Sasbahu_Temple,_Gwalior",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sarafa Bazaar, Indore",
+   "cat": "cuisine",
+   "lat": 22.7178,
+   "lng": 75.8519,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "A jewellers' street by day that turns into a street-food court after 8 pm",
+   "wiki": "Sarafa_Bazaar",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

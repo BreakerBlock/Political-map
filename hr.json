@@ -323,6 +323,17 @@
    "stateCode": "HR",
    "desc": "Panipat's looms make it India's 'City of Weavers', and a world centre of textile recycling",
    "wiki": "Panipat"
+  },
+  {
+   "name": "Jal Mahal, Narnaul",
+   "cat": "history",
+   "lat": 28.0284,
+   "lng": 76.1019,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Water palace on an artificial lake, built in 1591 by Mughal governor Shah Quli Khan",
+   "wiki": "Jal_Mahal_(Narnaul)",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

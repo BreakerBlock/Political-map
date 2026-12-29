@@ -319,6 +319,39 @@
    "stateCode": "MN",
    "desc": "2,109 m sacred hill above Moirang, climbed each year by Meitei pilgrims",
    "wiki": "Thangjing_Hill"
+  },
+  {
+   "name": "Tamenglong Orange",
+   "cat": "cuisine",
+   "lat": 24.9907,
+   "lng": 93.5009,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "GI-tagged mandarin of Tamenglong district, celebrated at an orange festival in early December",
+   "wiki": "Tamenglong_district",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Sirarakhong Hathei Chilli",
+   "cat": "cuisine",
+   "lat": 25.0794,
+   "lng": 94.2353,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "GI-tagged (2021) chilli of Sirarakhong village, Ukhrul, with an annual chilli festival since 2010",
+   "wiki": "Sirarakhong_Hathei_chilli",
+   "best": "Oct\u2013Dec"
+  },
+  {
+   "name": "Moirang Phee",
+   "cat": "arts",
+   "lat": 24.5,
+   "lng": 93.77,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "GI-tagged (2011) handloom from Moirang whose triangular motif is said to be Pakhangba's teeth",
+   "wiki": "Moirang_phee",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

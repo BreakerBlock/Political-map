@@ -563,6 +563,50 @@
    "desc": "Flower-ringed lake at 3,600 m on the Kashmir Great Lakes route, 108 km northeast of Srinagar",
    "wiki": "Gadsar_Lake",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Kokernag",
+   "cat": "scenic",
+   "lat": 33.5847,
+   "lng": 75.3086,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Botanical gardens around the largest freshwater spring in Kashmir, with a rainbow trout farm",
+   "wiki": "Kokernag",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Verinag Spring",
+   "cat": "history",
+   "lat": 33.5342,
+   "lng": 75.2498,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Spring whose octagonal stone tank Emperor Jahangir built in 1620",
+   "wiki": "Verinag",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Achabal Gardens",
+   "cat": "history",
+   "lat": 33.6831,
+   "lng": 75.2222,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Mughal spring garden laid out around 1620 by Nur Jahan, Jahangir's wife",
+   "wiki": "Achabal_Gardens",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Avantiswami Temple, Avantipora",
+   "cat": "history",
+   "lat": 33.9233,
+   "lng": 75.0128,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Ruined Vishnu temple built 853\u2013855 CE by King Avantivarman of the Utpala dynasty",
+   "wiki": "Avantiswami_Temple",
+   "best": "Apr\u2013Oct"
   }
  ]
 }

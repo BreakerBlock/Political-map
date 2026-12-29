@@ -139,6 +139,17 @@
    "stateCode": "CH",
    "desc": "Landscaped Sector 53 garden opened in December 2015, one of the city's newest",
    "wiki": "Garden_of_Springs,_Chandigarh"
+  },
+  {
+   "name": "Terraced Garden, Chandigarh",
+   "cat": "scenic",
+   "lat": 30.7144,
+   "lng": 76.7716,
+   "state": "Chandigarh",
+   "stateCode": "CH",
+   "desc": "10-acre Sector 33 garden (1979), home of the city's annual Chrysanthemum Show",
+   "wiki": "Terraced_Garden,_Chandigarh",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

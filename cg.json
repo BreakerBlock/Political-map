@@ -329,6 +329,17 @@
    "stateCode": "CG",
    "desc": "11th-century temples of the Chhindaka Nagas \u2014 Mama Bhanja and the 32-pillared Battisa (1109 CE)",
    "wiki": "Mama_Bhanja_Temple"
+  },
+  {
+   "name": "Nagri Dubraj Rice",
+   "cat": "cuisine",
+   "lat": 20.3412,
+   "lng": 81.9596,
+   "state": "Chhattisgarh",
+   "stateCode": "CG",
+   "desc": "GI-tagged (2023) aromatic rice from Nagri, Dhamtari \u2014 the 'Basmati of Chhattisgarh'",
+   "wiki": "Dubraj_rice",
+   "best": "Oct\u2013Feb"
   }
  ]
 }

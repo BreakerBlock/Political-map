@@ -240,6 +240,28 @@
    "desc": "Mangoes rain from rooftops as Bikshatanar is paraded for Karaikal Ammaiyar, in the Tamil month of Aani",
    "wiki": "Mangani_Festival",
    "best": "Jun\u2013Jul"
+  },
+  {
+   "name": "Chunnambar Boat House",
+   "cat": "adventure",
+   "lat": 11.8838,
+   "lng": 79.8007,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "Kayaks, jet skis and boats down the backwaters to Paradise Beach, 8 km south of Puducherry",
+   "wiki": "Nonankuppam",
+   "best": "Jan\u2013Mar"
+  },
+  {
+   "name": "Villianur Terracotta",
+   "cat": "arts",
+   "lat": 11.9106,
+   "lng": 79.7586,
+   "state": "Puducherry",
+   "stateCode": "PY",
+   "desc": "GI-tagged (2011) terracotta made in Villianur village and around",
+   "wiki": "Villianur_Terracotta_Works",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

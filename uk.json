@@ -758,6 +758,28 @@
    "desc": "Haridwar's Ardh Kumbh, Jan\u2013Apr 2027; Amrit Snan days 6 and 8 Mar and 14 Apr",
    "wiki": "Kumbh_Mela",
    "best": "Jan\u2013Apr"
+  },
+  {
+   "name": "Bungee Jumping, Mohan Chatti",
+   "cat": "adventure",
+   "lat": 30.064,
+   "lng": 78.4019,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Jump from a fixed platform 83 m above the Hall river, a Ganga tributary, near Rishikesh",
+   "wiki": "Bungee_jumping",
+   "best": "Sep\u2013Jun"
+  },
+  {
+   "name": "Neelkanth Mahadev Temple",
+   "cat": "religious",
+   "lat": 30.0807,
+   "lng": 78.3409,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Shiva temple 32 km from Rishikesh where Shiva is said to have drunk the Halahala poison",
+   "wiki": "Nilkanth_Mahadev",
+   "best": "Oct\u2013Jun"
   }
  ]
 }

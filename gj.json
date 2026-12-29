@@ -600,6 +600,17 @@
    "desc": "The Gaekwads' vast Indo-Saracenic palace, built 1878\u20131890 by Charles Mant and Robert Chisholm",
    "wiki": "Lakshmi_Vilas_Palace,_Vadodara",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Girnar Ropeway",
+   "cat": "adventure",
+   "lat": 21.527,
+   "lng": 70.5061,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Opened in October 2020, the ropeway lifts pilgrims up Girnar to the Ambika temple",
+   "wiki": "Girnar_ropeway",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

@@ -360,6 +360,17 @@
    "desc": "7 km cave near Sohra that gave its name to the Meghalayan Age \u2014 wading in places",
    "wiki": "Mawmluh_Cave",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Krem Liat Prah",
+   "cat": "adventure",
+   "lat": 25.374,
+   "lng": 92.5388,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "South Asia's longest natural cave, about 34 km, under Shnongrim Ridge, East Jaintia Hills",
+   "wiki": "Krem_Liat_Prah",
+   "best": "Nov\u2013Mar"
   }
  ]
 }

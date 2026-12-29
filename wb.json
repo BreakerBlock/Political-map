@@ -734,6 +734,17 @@
    "desc": "The Tagore family mansion (1784) where Rabindranath Tagore was born in 1861",
    "wiki": "Jorasanko_Thakur_Bari",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Darjeeling Ropeway",
+   "cat": "adventure",
+   "lat": 27.0614,
+   "lng": 88.2542,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Cable cars since 1968 from North Point down into the Rangeet valley tea gardens at Singla",
+   "wiki": "Darjeeling_Ropeway",
+   "best": "Mar\u2013Jun, Sep\u2013Nov"
   }
  ]
 }

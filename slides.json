@@ -557,6 +557,26 @@
      "key": "MH|Korigad Fort Trek",
      "line": "Walk the intact walls of a 923 m fort above Lonavala.",
      "season": "Jun\u2013Feb"
+    },
+    {
+     "key": "UK|Bungee Jumping, Mohan Chatti",
+     "line": "Leap 83 m off a cliff platform above a Ganga tributary.",
+     "season": "Sep\u2013Jun"
+    },
+    {
+     "key": "WB|Darjeeling Ropeway",
+     "line": "Glide down from Darjeeling to the tea gardens of the Rangeet valley.",
+     "season": "Mar\u2013Jun, Sep\u2013Nov"
+    },
+    {
+     "key": "GJ|Girnar Ropeway",
+     "line": "Ride up Girnar in minutes instead of thousands of steps.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "ML|Krem Liat Prah",
+     "line": "Go caving in South Asia's longest known cave, about 34 km.",
+     "season": "Nov\u2013Mar"
     }
    ]
   },
@@ -1832,6 +1852,26 @@
      "key": "DL|Tughlaqabad Fort",
      "line": "Climb the ramparts of a 1321 fortress city abandoned within six years.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "JK|Avantiswami Temple, Avantipora",
+     "line": "Wander the carved colonnades of a 9th-century Kashmir temple.",
+     "season": "Apr\u2013Oct"
+    },
+    {
+     "key": "MP|Datia Palace",
+     "line": "Climb seven storeys of Bir Singh Dev's 1614 palace.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MP|Sas-Bahu Temples, Gwalior",
+     "line": "Trace the 11th-century carvings of Gwalior's twin temples.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "NL|Kisama Heritage Village",
+     "line": "Walk the morungs of all 17 Naga tribes at the Hornbill venue.",
+     "season": "Oct\u2013Apr"
     }
    ]
   },
@@ -2093,6 +2133,11 @@
      "key": "TN|Marina Beach, Chennai",
      "line": "Evening sea breeze on a 13 km city beach.",
      "season": "Nov\u2013Feb"
+    },
+    {
+     "key": "JK|Kokernag",
+     "line": "Walk a Mughal-era garden around Kashmir's largest spring.",
+     "season": "Apr\u2013Oct"
     }
    ]
   },
@@ -2443,6 +2488,16 @@
      "key": "MH|Yazdani Bakery, Fort",
      "line": "Bun maska and chai at an Irani caf\u00e9 baking since 1953.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MP|Sarafa Bazaar, Indore",
+     "line": "Eat bhutte ka kees and jalebi when the jewellers close at 8 pm.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "SK|Lal Bazaar, Gangtok",
+     "line": "Try chhurpi and dried fish at Gangtok's 1956 market.",
+     "season": "Mar\u2013Jun, Oct\u2013Dec"
     }
    ]
   },
@@ -2725,6 +2780,11 @@
      "key": "AP|Bobbili Veena",
      "line": "See a veena carved from one block of jackwood in Bobbili.",
      "title": "Bobbili veena makers"
+    },
+    {
+     "key": "RJ|Molela Terracotta",
+     "line": "Watch potters shape clay deity plaques in Molela village.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },

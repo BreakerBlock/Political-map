@@ -387,6 +387,17 @@
    "desc": "Delhi Tourism's music and dance nights, with Sufi music, at the Qutb complex",
    "wiki": "Qutub_Festival",
    "best": "Nov\u2013Dec"
+  },
+  {
+   "name": "Shankar's International Dolls Museum",
+   "cat": "arts",
+   "lat": 28.6303,
+   "lng": 77.2417,
+   "state": "Delhi",
+   "stateCode": "DL",
+   "desc": "Some 6,500 dolls from about 85 countries, collected by cartoonist K. Shankar Pillai (1965)",
+   "wiki": "Shankar's_International_Dolls_Museum",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

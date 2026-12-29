@@ -323,6 +323,39 @@
    "desc": "Hilltop near Ravangla with a 1955 Lepcha monastery and Himalayan views",
    "wiki": "Tendong_Gumpa",
    "best": "Oct\u2013May"
+  },
+  {
+   "name": "Maenam Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.338,
+   "lng": 88.3856,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Forested sanctuary above Ravangla whose name means 'treasure-house of medicines'",
+   "wiki": "Maenam_Wildlife_Sanctuary",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Hanuman Tok, Gangtok",
+   "cat": "religious",
+   "lat": 27.3478,
+   "lng": 88.6286,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Hanuman temple at 2,194 m above Gangtok, set up in 1952 and kept by the Indian Army",
+   "wiki": "Hanuman_Tok",
+   "best": "Mar\u2013May, Oct\u2013Dec"
+  },
+  {
+   "name": "Lal Bazaar, Gangtok",
+   "cat": "cuisine",
+   "lat": 27.3261,
+   "lng": 88.6112,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Gangtok's market since 1956 \u2014 chhurpi cheese, dried fish and a Sunday haat",
+   "wiki": "Chhurpi",
+   "best": "Mar\u2013Jun, Oct\u2013Dec"
   }
  ]
 }

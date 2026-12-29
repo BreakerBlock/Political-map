@@ -514,6 +514,28 @@
    "desc": "A 1969 Soviet-built submarine on RK Beach, a museum since 2002",
    "wiki": "INS_Kursura_(S20)",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Talakona Falls",
+   "cat": "scenic",
+   "lat": 13.8117,
+   "lng": 79.2156,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Andhra Pradesh's highest waterfall (82 m), in Sri Venkateswara National Park",
+   "wiki": "Sri_Venkateswara_National_Park",
+   "best": "Oct\u2013Feb"
+  },
+  {
+   "name": "Pedana Kalamkari",
+   "cat": "arts",
+   "lat": 16.2667,
+   "lng": 81.1667,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "GI-tagged (2013) block-printed kalamkari in natural dyes, from Pedana near Machilipatnam",
+   "wiki": "Kalamkari",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

@@ -246,6 +246,28 @@
    "desc": "One of the largest Ao Naga villages, 10 km south of Mokokchung; best at Christmas",
    "wiki": "Ungma",
    "best": "Dec"
+  },
+  {
+   "name": "Kisama Heritage Village",
+   "cat": "history",
+   "lat": 25.6162,
+   "lng": 94.1146,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Venue of the Hornbill Festival, with morungs of all 17 Naga tribes, 12 km south of Kohima",
+   "wiki": "Kisama_Heritage_Village",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Dz\u00fcleke",
+   "cat": "scenic",
+   "lat": 25.621,
+   "lng": 93.956,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "Kohima-district village that banned hunting in 1999; eco-tourism homestays and treks",
+   "wiki": "Dz\u00fcleke",
+   "best": "Oct\u2013May"
   }
  ]
 }

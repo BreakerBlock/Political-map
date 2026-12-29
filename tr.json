@@ -238,6 +238,17 @@
    "desc": "Ramsar-listed lake at Melaghar that draws large flocks of winter waterfowl, around the Neermahal palace",
    "wiki": "Rudrasagar_Lake",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Matabari Peda, Udaipur",
+   "cat": "cuisine",
+   "lat": 23.5389,
+   "lng": 91.4917,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "GI-tagged (2024) milk-and-sugar peda offered as prasad at the Tripura Sundari temple",
+   "wiki": "Peda",
+   "best": "Oct\u2013Mar"
   }
  ]
 }
