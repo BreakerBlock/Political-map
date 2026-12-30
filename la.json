@@ -453,6 +453,17 @@
    "desc": "A procession through Leh market opens days of archery, polo and Cham mask dances",
    "wiki": "Cham_dance",
    "best": "Sep"
+  },
+  {
+   "name": "Changthang Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 33.0,
+   "lng": 78.5,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "4,000 km\u00b2 of cold desert, one of India's few homes of the kiang (Tibetan wild ass)",
+   "wiki": "Changthang_Wildlife_Sanctuary",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

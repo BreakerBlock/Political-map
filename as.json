@@ -421,6 +421,26 @@
    "desc": "Upper Assam festival first held in 2002: tea heritage, tribal culture and jungle trips",
    "wiki": "Dehing_Patkai_Festival",
    "best": "Feb"
+  },
+  {
+   "name": "Laokhowa Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.5067,
+   "lng": 92.7106,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Brahmaputra floodplain grasslands near Nagaon with over 200 bird species",
+   "wiki": "Laokhowa_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Joha Rice, Jorhat",
+   "cat": "cuisine",
+   "lat": 26.75,
+   "lng": 94.22,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Assam's aromatic short-grain rice, GI-tagged in 2017",
+   "wiki": "Joha_rice"
   }
  ]
 }

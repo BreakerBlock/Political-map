@@ -1307,6 +1307,38 @@
      "key": "UP|Pilibhit Tiger Reserve",
      "line": "Look for tigers in Terai grassland on the Nepal border.",
      "season": "Nov\u2013Jun"
+    },
+    {
+     "key": "MP|Gandhi Sagar Wildlife Sanctuary",
+     "line": "Look for India's second cheetah home in the Chambal gorges.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "AP|Rollapadu Wildlife Sanctuary",
+     "line": "Scan the grasslands for great Indian bustards and blackbuck."
+    },
+    {
+     "key": "JK|Hirpora Wildlife Sanctuary",
+     "line": "Spot the spiral-horned markhor along the Mughal Road."
+    },
+    {
+     "key": "MN|Yangoupokpi-Lokchao Wildlife Sanctuary",
+     "line": "Hear hoolock gibbons, India's only ape, call at dawn.",
+     "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "RJ|Sita Mata Wildlife Sanctuary",
+     "line": "Watch flying squirrels glide between teak trees at dusk.",
+     "season": "Feb\u2013Mar"
+    },
+    {
+     "key": "LA|Changthang Wildlife Sanctuary",
+     "line": "Find herds of kiang, the Tibetan wild ass, on the high plains.",
+     "season": "Jun\u2013Sep"
+    },
+    {
+     "key": "SK|Fambong Lho Wildlife Sanctuary",
+     "line": "Walk red panda forest just outside Gangtok."
     }
    ]
   },
@@ -1563,6 +1595,11 @@
     {
      "key": "BR|Mundeshwari Temple",
      "line": "Climb to Mundeshwari, said to be the oldest working Hindu temple on earth."
+    },
+    {
+     "key": "KA|Talakaveri",
+     "line": "Stand at the hilltop spring where the Kaveri is born.",
+     "season": "Oct"
     }
    ]
   },
@@ -2138,6 +2175,11 @@
      "key": "JK|Kokernag",
      "line": "Walk a Mughal-era garden around Kashmir's largest spring.",
      "season": "Apr\u2013Oct"
+    },
+    {
+     "key": "JK|Wular Lake",
+     "line": "Drift on one of the subcontinent's biggest freshwater lakes.",
+     "season": "Apr\u2013Oct"
     }
    ]
   },
@@ -2498,6 +2540,27 @@
      "key": "SK|Lal Bazaar, Gangtok",
      "line": "Try chhurpi and dried fish at Gangtok's 1956 market.",
      "season": "Mar\u2013Jun, Oct\u2013Dec"
+    },
+    {
+     "key": "OD|Red Ant Chutney, Mayurbhanj",
+     "line": "Taste Similipal's tangy, GI-tagged red ant chutney."
+    },
+    {
+     "key": "TN|Palani Panchamirtham",
+     "line": "Take home the hill temple's banana-and-honey prasadam."
+    },
+    {
+     "key": "ML|Lakadong Turmeric, Jaintia Hills",
+     "line": "Buy some of the world's most curcumin-rich turmeric."
+    },
+    {
+     "key": "TR|Tripura Queen Pineapple, Agartala",
+     "line": "Eat Tripura's small, sweet state fruit in season.",
+     "season": "May\u2013Jul"
+    },
+    {
+     "key": "ML|Iewduh (Bara Bazaar), Shillong",
+     "line": "Lose yourself in Meghalaya's oldest market."
     }
    ]
   },

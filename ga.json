@@ -342,6 +342,17 @@
    "desc": "GI-tagged (2019) chilli grown only on the hill slopes of Khola village, Canacona",
    "wiki": "Khola_chilli",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Bondla Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 15.4397,
+   "lng": 74.1059,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Goa's smallest sanctuary (8 km\u00b2), with the state's only zoo",
+   "wiki": "Bondla_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

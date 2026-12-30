@@ -249,6 +249,17 @@
    "desc": "GI-tagged (2024) milk-and-sugar peda offered as prasad at the Tripura Sundari temple",
    "wiki": "Peda",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tripura Queen Pineapple, Agartala",
+   "cat": "cuisine",
+   "lat": 23.8314,
+   "lng": 91.2869,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Tripura's state fruit, GI-tagged in 2015, harvested mid-May to mid-July",
+   "wiki": "Tripura_Queen_Pineapple",
+   "best": "May\u2013Jul"
   }
  ]
 }

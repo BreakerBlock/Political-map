@@ -536,6 +536,16 @@
    "desc": "GI-tagged (2013) block-printed kalamkari in natural dyes, from Pedana near Machilipatnam",
    "wiki": "Kalamkari",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Rollapadu Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 15.75,
+   "lng": 78.45,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Grasslands that are Andhra Pradesh's only home of the great Indian bustard, with blackbuck",
+   "wiki": "Rollapadu_Wildlife_Sanctuary"
   }
  ]
 }

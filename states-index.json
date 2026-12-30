@@ -3,13 +3,13 @@
   "name": "Jammu & Kashmir",
   "lat": 33.8,
   "lng": 75.5,
-  "count": 57
+  "count": 59
  },
  "LA": {
   "name": "Ladakh",
   "lat": 34.3,
   "lng": 77.6,
-  "count": 43
+  "count": 44
  },
  "HP": {
   "name": "Himachal Pradesh",
@@ -45,13 +45,13 @@
   "name": "Rajasthan",
   "lat": 26.6,
   "lng": 73.0,
-  "count": 78
+  "count": 80
  },
  "UP": {
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 72
+  "count": 74
  },
  "BR": {
   "name": "Bihar",
@@ -63,13 +63,13 @@
   "name": "Gujarat",
   "lat": 22.6,
   "lng": 71.6,
-  "count": 57
+  "count": 58
  },
  "MP": {
   "name": "Madhya Pradesh",
   "lat": 23.4,
   "lng": 78.6,
-  "count": 52
+  "count": 53
  },
  "CG": {
   "name": "Chhattisgarh",
@@ -87,13 +87,13 @@
   "name": "West Bengal",
   "lat": 24.0,
   "lng": 87.9,
-  "count": 70
+  "count": 71
  },
  "OD": {
   "name": "Odisha",
   "lat": 20.4,
   "lng": 84.6,
-  "count": 48
+  "count": 49
  },
  "MH": {
   "name": "Maharashtra",
@@ -111,19 +111,19 @@
   "name": "Andhra Pradesh",
   "lat": 15.7,
   "lng": 79.9,
-  "count": 50
+  "count": 51
  },
  "KA": {
   "name": "Karnataka",
   "lat": 14.8,
   "lng": 76.1,
-  "count": 93
+  "count": 94
  },
  "GA": {
   "name": "Goa",
   "lat": 15.4,
   "lng": 74.0,
-  "count": 32
+  "count": 33
  },
  "KL": {
   "name": "Kerala",
@@ -135,25 +135,25 @@
   "name": "Tamil Nadu",
   "lat": 11.0,
   "lng": 78.5,
-  "count": 81
+  "count": 82
  },
  "AS": {
   "name": "Assam",
   "lat": 26.3,
   "lng": 92.9,
-  "count": 40
+  "count": 42
  },
  "ML": {
   "name": "Meghalaya",
   "lat": 25.5,
   "lng": 91.2,
-  "count": 35
+  "count": 38
  },
  "AR": {
   "name": "Arunachal Pradesh",
   "lat": 28.1,
   "lng": 94.6,
-  "count": 33
+  "count": 36
  },
  "NL": {
   "name": "Nagaland",
@@ -165,7 +165,7 @@
   "name": "Manipur",
   "lat": 24.7,
   "lng": 93.9,
-  "count": 33
+  "count": 34
  },
  "MZ": {
   "name": "Mizoram",
@@ -177,19 +177,19 @@
   "name": "Tripura",
   "lat": 23.8,
   "lng": 91.7,
-  "count": 23
+  "count": 24
  },
  "SK": {
   "name": "Sikkim",
   "lat": 27.6,
   "lng": 88.5,
-  "count": 33
+  "count": 37
  },
  "AN": {
   "name": "Andaman & Nicobar",
   "lat": 11.6,
   "lng": 92.7,
-  "count": 21
+  "count": 22
  },
  "LD": {
   "name": "Lakshadweep",

@@ -353,6 +353,37 @@
    "desc": "Apatani festival of friendship between villages: the host village feasts its guests",
    "wiki": "Apatani_people",
    "best": "Mar"
+  },
+  {
+   "name": "Kamlang Tiger Reserve",
+   "cat": "fauna",
+   "lat": 27.6667,
+   "lng": 96.4333,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Forests along the Kamlang river around Glow Lake, a tiger reserve since 2017",
+   "wiki": "Kamlang_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Mehao Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 28.1575,
+   "lng": 95.94,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Hill forests near Roing with tiger, clouded leopard and red panda",
+   "wiki": "Mehao_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Talle Valley Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.5477,
+   "lng": 93.8976,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Fir and bamboo forests near Ziro, home to the clouded leopard",
+   "wiki": "Talle_Valley_Wildlife_Sanctuary"
   }
  ]
 }

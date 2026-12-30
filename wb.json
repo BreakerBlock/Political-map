@@ -745,6 +745,16 @@
    "desc": "Cable cars since 1968 from North Point down into the Rangeet valley tea gardens at Singla",
    "wiki": "Darjeeling_Ropeway",
    "best": "Mar\u2013Jun, Sep\u2013Nov"
+  },
+  {
+   "name": "Chapramari Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.8746,
+   "lng": 88.8551,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Dooars forest known for its elephants, watched from a tower; closed in the monsoon",
+   "wiki": "Chapramari_Wildlife_Sanctuary"
   }
  ]
 }

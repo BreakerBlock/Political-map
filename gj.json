@@ -611,6 +611,16 @@
    "desc": "Opened in October 2020, the ropeway lifts pilgrims up Girnar to the Ambika temple",
    "wiki": "Girnar_ropeway",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jessore Sloth Bear Sanctuary",
+   "cat": "fauna",
+   "lat": 24.2,
+   "lng": 72.3,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Aravalli hill forest protected since 1978 for the sloth bear",
+   "wiki": "Jessore_Sloth_Bear_Sanctuary"
   }
  ]
 }

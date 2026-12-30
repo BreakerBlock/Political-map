@@ -767,6 +767,26 @@
    "desc": "UP Tourism's music festival on the ghats in the days before Dev Deepawali",
    "wiki": "Ghats_in_Varanasi",
    "best": "Nov"
+  },
+  {
+   "name": "Sohagi Barwa Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.31,
+   "lng": 83.56,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "428 km\u00b2 of terai forest along the Gandak, home to tigers",
+   "wiki": "Sohagi_Barwa_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Allahabadi Surkha Guava, Prayagraj",
+   "cat": "cuisine",
+   "lat": 25.4358,
+   "lng": 81.8464,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Apple-red guava with deep pink flesh, Prayagraj's signature fruit",
+   "wiki": "Allahabadi_Surkha"
   }
  ]
 }

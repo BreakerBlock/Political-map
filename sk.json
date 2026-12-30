@@ -356,6 +356,46 @@
    "desc": "Gangtok's market since 1956 \u2014 chhurpi cheese, dried fish and a Sunday haat",
    "wiki": "Chhurpi",
    "best": "Mar\u2013Jun, Oct\u2013Dec"
+  },
+  {
+   "name": "Kyongnosla Alpine Sanctuary",
+   "cat": "fauna",
+   "lat": 27.377,
+   "lng": 88.741,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Rhododendrons and orchids among junipers and silver firs on the road to Tsomgo Lake",
+   "wiki": "Kyongnosla_Alpine_Sanctuary"
+  },
+  {
+   "name": "Fambong Lho Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.3113,
+   "lng": 88.5337,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Forest sanctuary near Gangtok, home to the red panda and satyr tragopan",
+   "wiki": "Fambong_Lho_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Dalle Khursani, Gangtok",
+   "cat": "cuisine",
+   "lat": 27.33,
+   "lng": 88.62,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Sikkim's habanero-hot round chilli, GI-tagged in 2020",
+   "wiki": "Dalle_Khursani"
+  },
+  {
+   "name": "Large Cardamom, Mangan",
+   "cat": "cuisine",
+   "lat": 27.52,
+   "lng": 88.53,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "North Sikkim's black cardamom, GI-tagged in 2015",
+   "wiki": "Black_cardamom"
   }
  ]
 }

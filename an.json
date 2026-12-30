@@ -227,6 +227,17 @@
    "desc": "Quiet Havelock beach of black rocks on white sand by turquoise water",
    "wiki": "Havelock_Island",
    "best": "Nov\u2013May"
+  },
+  {
+   "name": "Rani Jhansi Marine NP",
+   "cat": "fauna",
+   "lat": 11.7833,
+   "lng": 92.6667,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "256 km\u00b2 of reefs and mangroves in Ritchie's Archipelago, named after the Rani of Jhansi",
+   "wiki": "Rani_Jhansi_Marine_National_Park",
+   "best": "Nov\u2013Apr"
   }
  ]
 }

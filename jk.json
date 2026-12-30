@@ -607,6 +607,27 @@
    "desc": "Ruined Vishnu temple built 853\u2013855 CE by King Avantivarman of the Utpala dynasty",
    "wiki": "Avantiswami_Temple",
    "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Hirpora Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 33.5989,
+   "lng": 74.6156,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Pir Panjal forest on the Mughal Road, a refuge of the endangered markhor",
+   "wiki": "Hirpora_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Wular Lake",
+   "cat": "scenic",
+   "lat": 34.3696,
+   "lng": 74.5593,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "One of the subcontinent's largest freshwater lakes, 30 to 189 km\u00b2 by season",
+   "wiki": "Wular_Lake",
+   "best": "Apr\u2013Oct"
   }
  ]
 }

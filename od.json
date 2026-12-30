@@ -516,6 +516,16 @@
    "desc": "Three evenings of Odissi in the grounds of Bhubaneswar's 10th-century Mukteshvara Temple",
    "wiki": "Mukteshvara_Temple,_Bhubaneswar",
    "best": "Jan"
+  },
+  {
+   "name": "Red Ant Chutney, Mayurbhanj",
+   "cat": "cuisine",
+   "lat": 21.94,
+   "lng": 86.72,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Similipal's chutney of red weaver ants, GI-tagged in January 2024",
+   "wiki": "Red_ant_chutney"
   }
  ]
 }

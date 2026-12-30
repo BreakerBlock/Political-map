@@ -550,6 +550,16 @@
    "desc": "A jewellers' street by day that turns into a street-food court after 8 pm",
    "wiki": "Sarafa_Bazaar",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gandhi Sagar Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.5831,
+   "lng": 75.7119,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Chambal gorges and reservoir where cheetahs from Kuno were released in April 2025",
+   "wiki": "Gandhi_Sagar_Sanctuary"
   }
  ]
 }

@@ -986,6 +986,17 @@
    "desc": "4th-century CE Shiva temple in Dravidian style that enshrines the Atmalinga",
    "wiki": "Mahabaleshwar_Temple,_Gokarna",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Talakaveri",
+   "cat": "religious",
+   "lat": 12.3855,
+   "lng": 75.4914,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hilltop spring at 1,276 m revered as the source of the Kaveri; it wells up at Tula Sankramana",
+   "wiki": "Talakaveri",
+   "best": "Oct"
   }
  ]
 }

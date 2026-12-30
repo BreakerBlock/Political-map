@@ -10198,7 +10198,326 @@
    "desc": "GI-registered flat-relief terracotta plaques of the deities, made in Molela village, Rajsamand",
    "wiki": "Molela_Clay_Work",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Gandhi Sagar Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.5831,
+   "lng": 75.7119,
+   "state": "Madhya Pradesh",
+   "stateCode": "MP",
+   "desc": "Chambal gorges and reservoir where cheetahs from Kuno were released in April 2025",
+   "wiki": "Gandhi_Sagar_Sanctuary"
+  },
+  {
+   "name": "Kamlang Tiger Reserve",
+   "cat": "fauna",
+   "lat": 27.6667,
+   "lng": 96.4333,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Forests along the Kamlang river around Glow Lake, a tiger reserve since 2017",
+   "wiki": "Kamlang_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Rollapadu Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 15.75,
+   "lng": 78.45,
+   "state": "Andhra Pradesh",
+   "stateCode": "AP",
+   "desc": "Grasslands that are Andhra Pradesh's only home of the great Indian bustard, with blackbuck",
+   "wiki": "Rollapadu_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Bondla Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 15.4397,
+   "lng": 74.1059,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Goa's smallest sanctuary (8 km\u00b2), with the state's only zoo",
+   "wiki": "Bondla_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Jessore Sloth Bear Sanctuary",
+   "cat": "fauna",
+   "lat": 24.2,
+   "lng": 72.3,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Aravalli hill forest protected since 1978 for the sloth bear",
+   "wiki": "Jessore_Sloth_Bear_Sanctuary"
+  },
+  {
+   "name": "Rani Jhansi Marine NP",
+   "cat": "fauna",
+   "lat": 11.7833,
+   "lng": 92.6667,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "256 km\u00b2 of reefs and mangroves in Ritchie's Archipelago, named after the Rani of Jhansi",
+   "wiki": "Rani_Jhansi_Marine_National_Park",
+   "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Changthang Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 33.0,
+   "lng": 78.5,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "4,000 km\u00b2 of cold desert, one of India's few homes of the kiang (Tibetan wild ass)",
+   "wiki": "Changthang_Wildlife_Sanctuary",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Laokhowa Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.5067,
+   "lng": 92.7106,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Brahmaputra floodplain grasslands near Nagaon with over 200 bird species",
+   "wiki": "Laokhowa_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Nongkhyllem Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 25.9379,
+   "lng": 91.7875,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Lowland forest with 400+ bird species, including the rufous-necked hornbill",
+   "wiki": "Nongkhyllem_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Mehao Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 28.1575,
+   "lng": 95.94,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Hill forests near Roing with tiger, clouded leopard and red panda",
+   "wiki": "Mehao_Wildlife_Sanctuary",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Talle Valley Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.5477,
+   "lng": 93.8976,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Fir and bamboo forests near Ziro, home to the clouded leopard",
+   "wiki": "Talle_Valley_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Chapramari Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.8746,
+   "lng": 88.8551,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Dooars forest known for its elephants, watched from a tower; closed in the monsoon",
+   "wiki": "Chapramari_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Kyongnosla Alpine Sanctuary",
+   "cat": "fauna",
+   "lat": 27.377,
+   "lng": 88.741,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Rhododendrons and orchids among junipers and silver firs on the road to Tsomgo Lake",
+   "wiki": "Kyongnosla_Alpine_Sanctuary"
+  },
+  {
+   "name": "Fambong Lho Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.3113,
+   "lng": 88.5337,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Forest sanctuary near Gangtok, home to the red panda and satyr tragopan",
+   "wiki": "Fambong_Lho_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Yangoupokpi-Lokchao Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.32,
+   "lng": 94.23,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Border forests home to the hoolock gibbon, India's only ape",
+   "wiki": "Yangoupokpi-Lokchao_Wildlife_Sanctuary",
+   "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Sita Mata Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.224,
+   "lng": 74.5073,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Teak forest sanctuary (1979) famed for flying squirrels and the four-horned antelope",
+   "wiki": "Sita_Mata_Wildlife_Sanctuary",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Kailadevi Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.2997,
+   "lng": 76.932,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "676 km\u00b2 of ravines and plateaus adjoining Ranthambore, with tigers and Indian wolves",
+   "wiki": "Kailadevi_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Hirpora Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 33.5989,
+   "lng": 74.6156,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Pir Panjal forest on the Mughal Road, a refuge of the endangered markhor",
+   "wiki": "Hirpora_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Sohagi Barwa Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 27.31,
+   "lng": 83.56,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "428 km\u00b2 of terai forest along the Gandak, home to tigers",
+   "wiki": "Sohagi_Barwa_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Wular Lake",
+   "cat": "scenic",
+   "lat": 34.3696,
+   "lng": 74.5593,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "One of the subcontinent's largest freshwater lakes, 30 to 189 km\u00b2 by season",
+   "wiki": "Wular_Lake",
+   "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Talakaveri",
+   "cat": "religious",
+   "lat": 12.3855,
+   "lng": 75.4914,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Hilltop spring at 1,276 m revered as the source of the Kaveri; it wells up at Tula Sankramana",
+   "wiki": "Talakaveri",
+   "best": "Oct"
+  },
+  {
+   "name": "Red Ant Chutney, Mayurbhanj",
+   "cat": "cuisine",
+   "lat": 21.94,
+   "lng": 86.72,
+   "state": "Odisha",
+   "stateCode": "OD",
+   "desc": "Similipal's chutney of red weaver ants, GI-tagged in January 2024",
+   "wiki": "Red_ant_chutney"
+  },
+  {
+   "name": "Palani Panchamirtham",
+   "cat": "cuisine",
+   "lat": 10.45,
+   "lng": 77.5161,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Banana, ghee, honey and jaggery prasadam of the Palani hill temple, GI-tagged in 2019",
+   "wiki": "Palani_Panchamirtham"
+  },
+  {
+   "name": "Dalle Khursani, Gangtok",
+   "cat": "cuisine",
+   "lat": 27.33,
+   "lng": 88.62,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Sikkim's habanero-hot round chilli, GI-tagged in 2020",
+   "wiki": "Dalle_Khursani"
+  },
+  {
+   "name": "Allahabadi Surkha Guava, Prayagraj",
+   "cat": "cuisine",
+   "lat": 25.4358,
+   "lng": 81.8464,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Apple-red guava with deep pink flesh, Prayagraj's signature fruit",
+   "wiki": "Allahabadi_Surkha"
+  },
+  {
+   "name": "Iewduh (Bara Bazaar), Shillong",
+   "cat": "cuisine",
+   "lat": 25.5822,
+   "lng": 91.8944,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Meghalaya's oldest market and Shillong's biggest, for Khasi produce and snacks",
+   "wiki": "Shillong"
+  },
+  {
+   "name": "Lakadong Turmeric, Jaintia Hills",
+   "cat": "cuisine",
+   "lat": 25.3,
+   "lng": 92.15,
+   "state": "Meghalaya",
+   "stateCode": "ML",
+   "desc": "Jaintia Hills turmeric with 6.8\u20137.5% curcumin, GI-tagged in March 2024",
+   "wiki": "Lakadong_turmeric"
+  },
+  {
+   "name": "Mizo Chilli, Aizawl",
+   "cat": "cuisine",
+   "lat": 23.733,
+   "lng": 92.718,
+   "state": "Mizoram",
+   "stateCode": "MZ",
+   "desc": "Hmarchte, Mizoram's small, fiery bird's-eye chilli, GI-tagged in 2015",
+   "wiki": "Mizo_chilli"
+  },
+  {
+   "name": "Tripura Queen Pineapple, Agartala",
+   "cat": "cuisine",
+   "lat": 23.8314,
+   "lng": 91.2869,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Tripura's state fruit, GI-tagged in 2015, harvested mid-May to mid-July",
+   "wiki": "Tripura_Queen_Pineapple",
+   "best": "May\u2013Jul"
+  },
+  {
+   "name": "Joha Rice, Jorhat",
+   "cat": "cuisine",
+   "lat": 26.75,
+   "lng": 94.22,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Assam's aromatic short-grain rice, GI-tagged in 2017",
+   "wiki": "Joha_rice"
+  },
+  {
+   "name": "Large Cardamom, Mangan",
+   "cat": "cuisine",
+   "lat": 27.52,
+   "lng": 88.53,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "North Sikkim's black cardamom, GI-tagged in 2015",
+   "wiki": "Black_cardamom"
   }
  ],
- "total": 1670
+ "total": 1700
 }

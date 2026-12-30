@@ -867,6 +867,16 @@
    "desc": "Chennai's 13 km urban beach; its seafront promenade dates from 1884",
    "wiki": "Marina_Beach",
    "best": "Nov\u2013Feb"
+  },
+  {
+   "name": "Palani Panchamirtham",
+   "cat": "cuisine",
+   "lat": 10.45,
+   "lng": 77.5161,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Banana, ghee, honey and jaggery prasadam of the Palani hill temple, GI-tagged in 2019",
+   "wiki": "Palani_Panchamirtham"
   }
  ]
 }

@@ -833,6 +833,27 @@
    "desc": "GI-registered flat-relief terracotta plaques of the deities, made in Molela village, Rajsamand",
    "wiki": "Molela_Clay_Work",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sita Mata Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.224,
+   "lng": 74.5073,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Teak forest sanctuary (1979) famed for flying squirrels and the four-horned antelope",
+   "wiki": "Sita_Mata_Wildlife_Sanctuary",
+   "best": "Feb\u2013Mar"
+  },
+  {
+   "name": "Kailadevi Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 26.2997,
+   "lng": 76.932,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "676 km\u00b2 of ravines and plateaus adjoining Ranthambore, with tigers and Indian wolves",
+   "wiki": "Kailadevi_Wildlife_Sanctuary"
   }
  ]
 }
