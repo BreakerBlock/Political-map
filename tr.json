@@ -260,6 +260,27 @@
    "desc": "Tripura's state fruit, GI-tagged in 2015, harvested mid-May to mid-July",
    "wiki": "Tripura_Queen_Pineapple",
    "best": "May\u2013Jul"
+  },
+  {
+   "name": "Neermahal Water Festival",
+   "cat": "festivals",
+   "lat": 23.504,
+   "lng": 91.315,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Three-day August festival on Rudrasagar Lake around the Neermahal water palace",
+   "wiki": "Neermahal",
+   "best": "Aug"
+  },
+  {
+   "name": "Hojagiri Dance, Agartala",
+   "cat": "arts",
+   "lat": 23.8314,
+   "lng": 91.2869,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Reang women's folk dance, balancing props on head and hands in teams of four to six",
+   "wiki": "Hojagiri"
   }
  ]
 }

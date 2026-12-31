@@ -1201,6 +1201,16 @@
    "desc": "Hill fort near Satara with the samadhi of Sant Ramdas",
    "wiki": "Sajjangad",
    "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Mahuli Fort Trek",
+   "cat": "adventure",
+   "lat": 19.4795,
+   "lng": 73.2383,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Thane district's highest point (2,815 ft), a pinnacle fort Shivaji took from the Mughals in 1658",
+   "wiki": "Mahuli"
   }
  ]
 }

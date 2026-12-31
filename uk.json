@@ -780,6 +780,17 @@
    "desc": "Shiva temple 32 km from Rishikesh where Shiva is said to have drunk the Halahala poison",
    "wiki": "Nilkanth_Mahadev",
    "best": "Oct\u2013Jun"
+  },
+  {
+   "name": "Pangarchulla Peak Trek",
+   "cat": "adventure",
+   "lat": 30.5289,
+   "lng": 79.5703,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "15,069 ft summit climb that starts at Auli \u2014 open for about a month each spring",
+   "wiki": "Auli,_Uttarakhand",
+   "best": "Apr"
   }
  ]
 }

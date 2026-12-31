@@ -854,6 +854,57 @@
    "stateCode": "RJ",
    "desc": "676 km\u00b2 of ravines and plateaus adjoining Ranthambore, with tigers and Indian wolves",
    "wiki": "Kailadevi_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Kalbelia Dance, Pali",
+   "cat": "arts",
+   "lat": 25.77,
+   "lng": 73.33,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Serpentine dance of the Kalbelia community \u2014 UNESCO intangible heritage since 2010; their largest group lives in Pali district",
+   "wiki": "Kalbelia"
+  },
+  {
+   "name": "Mount Abu Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.6274,
+   "lng": 72.766,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "288 km\u00b2 sanctuary (1960) around Guru Shikhar, Rajasthan's highest peak, with 250+ bird species",
+   "wiki": "Mount_Abu_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Ramgarh Vishdhari Tiger Reserve",
+   "cat": "fauna",
+   "lat": 25.57,
+   "lng": 75.9,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Bundi tiger reserve (2022) that links Ranthambore with Mukundara Hills",
+   "wiki": "Ramgarh_Vishdhari_Wildlife_Sanctuary"
+  },
+  {
+   "name": "National Dussehra Fair, Kota",
+   "cat": "festivals",
+   "lat": 25.18,
+   "lng": 75.83,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Dussehra fair begun in 1723 by Maharao Durjanshal Singh Hada, now 25 days long at Dussehra Maidan",
+   "wiki": "Kota,_Rajasthan",
+   "best": "Oct"
+  },
+  {
+   "name": "Urs at Ajmer Sharif",
+   "cat": "festivals",
+   "lat": 26.4561,
+   "lng": 74.6281,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Six-day Urs of Khwaja Moinuddin Chishti in Rajab, the seventh Islamic month",
+   "wiki": "Urs_festival,_Ajmer"
   }
  ]
 }

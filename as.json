@@ -441,6 +441,16 @@
    "stateCode": "AS",
    "desc": "Assam's aromatic short-grain rice, GI-tagged in 2017",
    "wiki": "Joha_rice"
+  },
+  {
+   "name": "Sattriya at Auniati Satra",
+   "cat": "arts",
+   "lat": 26.9402,
+   "lng": 94.1238,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Classical dance born in Majuli's satras from Sankardev's tradition; recognised as classical in 2000",
+   "wiki": "Sattriya"
   }
  ]
 }

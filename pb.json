@@ -421,6 +421,17 @@
    "desc": "Ramsar-listed (2019) lake behind the Nangal barrage on the Sutlej, with 150+ bird species",
    "wiki": "Nangal_Wildlife_Sanctuary",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Baisakhi at Talwandi Sabo",
+   "cat": "festivals",
+   "lat": 29.9869,
+   "lng": 75.0786,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Baisakhi fair on 13 April at Takht Sri Damdama Sahib, where Guru Gobind Singh prepared the full Guru Granth Sahib in 1705",
+   "wiki": "Talwandi_Sabo",
+   "best": "Apr (13)"
   }
  ]
 }

@@ -844,6 +844,27 @@
    "stateCode": "HP",
    "desc": "6,001 m Pir Panjal summit southwest of Manali, first climbed in 1952",
    "wiki": "Deo_Tibba"
+  },
+  {
+   "name": "Buran Ghati Trek",
+   "cat": "adventure",
+   "lat": 31.318,
+   "lng": 78.011,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "High-pass trek (~15,000 ft) from Janglik, above Rohru, over into Kinnaur",
+   "wiki": "Rohru"
+  },
+  {
+   "name": "Manali Winter Carnival",
+   "cat": "festivals",
+   "lat": 32.2396,
+   "lng": 77.1887,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "The National Winter Carnival, held in Manali every January",
+   "wiki": "Manali,_Himachal_Pradesh",
+   "best": "Jan"
   }
  ]
 }

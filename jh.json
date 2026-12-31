@@ -347,6 +347,17 @@
    "stateCode": "JH",
    "desc": "The Banai River splits into five streams \u2014 the safest falls near Ranchi for a family picnic, 8 km from Khunti",
    "wiki": "Panchghagh_Falls"
+  },
+  {
+   "name": "Karam Festival, Ranchi",
+   "cat": "festivals",
+   "lat": 23.36,
+   "lng": 85.33,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Harvest festival honouring the Karam tree, held in the month of Bhado (Aug\u2013Sep)",
+   "wiki": "Karam_festival",
+   "best": "Aug\u2013Sep"
   }
  ]
 }

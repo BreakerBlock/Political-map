@@ -363,6 +363,26 @@
    "desc": "Border forests home to the hoolock gibbon, India's only ape",
    "wiki": "Yangoupokpi-Lokchao_Wildlife_Sanctuary",
    "best": "Oct\u2013Apr"
+  },
+  {
+   "name": "Tharon Cave",
+   "cat": "adventure",
+   "lat": 25.0833,
+   "lng": 93.55,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Limestone cave in Liangmai country, ~27 km from Tamenglong, with Hoabinhian-culture archaeological finds",
+   "wiki": "Tamenglong_district"
+  },
+  {
+   "name": "Sankirtana, Imphal",
+   "cat": "arts",
+   "lat": 24.7978,
+   "lng": 93.9485,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's ritual singing, drumming and dancing \u2014 UNESCO intangible heritage since 2013",
+   "wiki": "Meitei_Sankirtana"
   }
  ]
 }

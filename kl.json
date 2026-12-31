@@ -818,6 +818,27 @@
    "desc": "The Cochin royal family's 1865 palace: 49 buildings on 54 acres, now Kerala's largest archaeological museum",
    "wiki": "Hill_Palace,_Kochi",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "CVN Kalari, Thiruvananthapuram",
+   "cat": "arts",
+   "lat": 8.4811,
+   "lng": 76.9468,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kalaripayattu school at East Fort, founded in 1956 \u2014 watch Kerala's martial art up close",
+   "wiki": "Kalaripayattu"
+  },
+  {
+   "name": "Makaravilakku, Sabarimala",
+   "cat": "festivals",
+   "lat": 9.43,
+   "lng": 77.08,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Mid-January festival when pilgrims watch for the Makarajyothi at Ponnambalamedu",
+   "wiki": "Makaravilakku",
+   "best": "Jan"
   }
  ]
 }

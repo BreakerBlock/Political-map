@@ -577,6 +577,24 @@
      "key": "ML|Krem Liat Prah",
      "line": "Go caving in South Asia's longest known cave, about 34 km.",
      "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "AR|Siang River Rafting",
+     "line": "Ride Class 4+ rapids for a week on the Siang, ~180 km from Tuting to Pasighat.",
+     "season": "Nov\u2013Mar"
+    },
+    {
+     "key": "UK|Pangarchulla Peak Trek",
+     "line": "Summit a 15,069 ft peak in the April snow, starting from Auli.",
+     "season": "Apr"
+    },
+    {
+     "key": "MN|Tharon Cave",
+     "line": "Explore a Manipur limestone cave with Hoabinhian-era finds."
+    },
+    {
+     "key": "MH|Mahuli Fort Trek",
+     "line": "Climb to the pinnacles of Thane's highest fort, 2,815 ft up."
     }
    ]
   },
@@ -1053,6 +1071,26 @@
      "key": "OD|Kalinga Mahotsav, Dhauli",
      "line": "Martial and classical dance below the peace pagoda at Dhauli.",
      "season": "Feb"
+    },
+    {
+     "key": "GA|Serendipity Arts Festival, Panaji",
+     "line": "A week of music, theatre and art across Panaji every late December.",
+     "season": "Dec"
+    },
+    {
+     "key": "TR|Neermahal Water Festival",
+     "line": "Three August days on Rudrasagar Lake around Tripura's water palace.",
+     "season": "Aug"
+    },
+    {
+     "key": "KL|Makaravilakku, Sabarimala",
+     "line": "Join the pilgrims watching for the Makarajyothi in mid-January.",
+     "season": "Jan"
+    },
+    {
+     "key": "RJ|National Dussehra Fair, Kota",
+     "line": "Walk a Dussehra fair that has run since 1723, now 25 days long.",
+     "season": "Oct"
     }
    ]
   },
@@ -2848,6 +2886,23 @@
      "key": "RJ|Molela Terracotta",
      "line": "Watch potters shape clay deity plaques in Molela village.",
      "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "MN|Sankirtana, Imphal",
+     "line": "Hear Manipur's UNESCO-listed drumming, singing and dance."
+    },
+    {
+     "key": "RJ|Kalbelia Dance, Pali",
+     "line": "Watch the Kalbelia's serpentine, UNESCO-listed dance."
+    },
+    {
+     "key": "KA|Yakshagana, Udupi",
+     "line": "Catch a Yakshagana troupe on its November\u2013May touring season.",
+     "season": "Nov\u2013May"
+    },
+    {
+     "key": "AS|Sattriya at Auniati Satra",
+     "line": "See Sattriya, the classical dance of Majuli's monasteries."
     }
    ]
   },

@@ -36,8 +36,8 @@
   {
    "name": "Sela Pass",
    "cat": "scenic",
-   "lat": 27.5,
-   "lng": 92.1,
+   "lat": 27.5048,
+   "lng": 92.1047,
    "state": "Arunachal Pradesh",
    "stateCode": "AR",
    "desc": "Snow-covered 4,170 m pass",
@@ -384,6 +384,38 @@
    "stateCode": "AR",
    "desc": "Fir and bamboo forests near Ziro, home to the clouded leopard",
    "wiki": "Talle_Valley_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Siang River Rafting",
+   "cat": "adventure",
+   "lat": 28.07,
+   "lng": 95.33,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Multi-day Class 4+ white-water expedition on the Siang, ~180 km from Tuting down to Pasighat",
+   "wiki": "Siang_River",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Monpa Handmade Paper, Tawang",
+   "cat": "arts",
+   "lat": 27.5883,
+   "lng": 91.8653,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Centuries-old Monpa handmade paper (Mon Shugu), GI-registered in 2024",
+   "wiki": "Tawang"
+  },
+  {
+   "name": "Jaswant Garh War Memorial",
+   "cat": "history",
+   "lat": 27.5602,
+   "lng": 91.998,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Memorial at ~10,000 ft, 25 km from Tawang, to Rifleman Jaswant Singh Rawat, who held his post for 72 hours in 1962",
+   "wiki": "Jaswant_Singh_Rawat",
+   "best": "Mar\u2013May, Sep\u2013Nov"
   }
  ]
 }

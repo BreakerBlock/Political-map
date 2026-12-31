@@ -353,6 +353,17 @@
    "desc": "Goa's smallest sanctuary (8 km\u00b2), with the state's only zoo",
    "wiki": "Bondla_Wildlife_Sanctuary",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Serendipity Arts Festival, Panaji",
+   "cat": "festivals",
+   "lat": 15.4989,
+   "lng": 73.8278,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Week-long multi-arts festival \u2014 music, theatre, visual art and food \u2014 every late December since 2016",
+   "wiki": "Serendipity_Arts_Festival",
+   "best": "Dec"
   }
  ]
 }

@@ -997,6 +997,27 @@
    "desc": "Hilltop spring at 1,276 m revered as the source of the Kaveri; it wells up at Tula Sankramana",
    "wiki": "Talakaveri",
    "best": "Oct"
+  },
+  {
+   "name": "Yakshagana, Udupi",
+   "cat": "arts",
+   "lat": 13.3389,
+   "lng": 74.7451,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Coastal Karnataka's dance-drama of painted faces and towering headgear; troupes tour November to May",
+   "wiki": "Yakshagana",
+   "best": "Nov\u2013May"
+  },
+  {
+   "name": "Bhuta Kola, Mangaluru",
+   "cat": "festivals",
+   "lat": 12.8717,
+   "lng": 74.8425,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Tuluva spirit-worship ritual of costume, drums and trance, performed at night across Tulu Nadu",
+   "wiki": "Buta_Kola"
   }
  ]
 }

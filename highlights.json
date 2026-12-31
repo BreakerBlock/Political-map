@@ -8989,7 +8989,7 @@
    "lng": 77.82,
    "state": "Madhya Pradesh",
    "stateCode": "MP",
-   "desc": "Shivpuri forest park founded in 1956, named for Madho Rao Scindia; its Sakhya Sagar lake is a Ramsar site (2022)",
+   "desc": "Shivpuri forest park founded in 1956, declared India's 58th tiger reserve in March 2025; its Sakhya Sagar lake is a Ramsar site (2022)",
    "wiki": "Madhav_National_Park"
   },
   {
@@ -10517,7 +10517,269 @@
    "stateCode": "SK",
    "desc": "North Sikkim's black cardamom, GI-tagged in 2015",
    "wiki": "Black_cardamom"
+  },
+  {
+   "name": "Mahuli Fort Trek",
+   "cat": "adventure",
+   "lat": 19.4795,
+   "lng": 73.2383,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Thane district's highest point (2,815 ft), a pinnacle fort Shivaji took from the Mughals in 1658",
+   "wiki": "Mahuli"
+  },
+  {
+   "name": "CVN Kalari, Thiruvananthapuram",
+   "cat": "arts",
+   "lat": 8.4811,
+   "lng": 76.9468,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kalaripayattu school at East Fort, founded in 1956 \u2014 watch Kerala's martial art up close",
+   "wiki": "Kalaripayattu"
+  },
+  {
+   "name": "Tharon Cave",
+   "cat": "adventure",
+   "lat": 25.0833,
+   "lng": 93.55,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Limestone cave in Liangmai country, ~27 km from Tamenglong, with Hoabinhian-culture archaeological finds",
+   "wiki": "Tamenglong_district"
+  },
+  {
+   "name": "Buran Ghati Trek",
+   "cat": "adventure",
+   "lat": 31.318,
+   "lng": 78.011,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "High-pass trek (~15,000 ft) from Janglik, above Rohru, over into Kinnaur",
+   "wiki": "Rohru"
+  },
+  {
+   "name": "Pangarchulla Peak Trek",
+   "cat": "adventure",
+   "lat": 30.5289,
+   "lng": 79.5703,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "15,069 ft summit climb that starts at Auli \u2014 open for about a month each spring",
+   "wiki": "Auli,_Uttarakhand",
+   "best": "Apr"
+  },
+  {
+   "name": "Siang River Rafting",
+   "cat": "adventure",
+   "lat": 28.07,
+   "lng": 95.33,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Multi-day Class 4+ white-water expedition on the Siang, ~180 km from Tuting down to Pasighat",
+   "wiki": "Siang_River",
+   "best": "Nov\u2013Mar"
+  },
+  {
+   "name": "Serendipity Arts Festival, Panaji",
+   "cat": "festivals",
+   "lat": 15.4989,
+   "lng": 73.8278,
+   "state": "Goa",
+   "stateCode": "GA",
+   "desc": "Week-long multi-arts festival \u2014 music, theatre, visual art and food \u2014 every late December since 2016",
+   "wiki": "Serendipity_Arts_Festival",
+   "best": "Dec"
+  },
+  {
+   "name": "Neermahal Water Festival",
+   "cat": "festivals",
+   "lat": 23.504,
+   "lng": 91.315,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Three-day August festival on Rudrasagar Lake around the Neermahal water palace",
+   "wiki": "Neermahal",
+   "best": "Aug"
+  },
+  {
+   "name": "Manali Winter Carnival",
+   "cat": "festivals",
+   "lat": 32.2396,
+   "lng": 77.1887,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "The National Winter Carnival, held in Manali every January",
+   "wiki": "Manali,_Himachal_Pradesh",
+   "best": "Jan"
+  },
+  {
+   "name": "Baisakhi at Talwandi Sabo",
+   "cat": "festivals",
+   "lat": 29.9869,
+   "lng": 75.0786,
+   "state": "Punjab",
+   "stateCode": "PB",
+   "desc": "Baisakhi fair on 13 April at Takht Sri Damdama Sahib, where Guru Gobind Singh prepared the full Guru Granth Sahib in 1705",
+   "wiki": "Talwandi_Sabo",
+   "best": "Apr (13)"
+  },
+  {
+   "name": "Hojagiri Dance, Agartala",
+   "cat": "arts",
+   "lat": 23.8314,
+   "lng": 91.2869,
+   "state": "Tripura",
+   "stateCode": "TR",
+   "desc": "Reang women's folk dance, balancing props on head and hands in teams of four to six",
+   "wiki": "Hojagiri"
+  },
+  {
+   "name": "Sankirtana, Imphal",
+   "cat": "arts",
+   "lat": 24.7978,
+   "lng": 93.9485,
+   "state": "Manipur",
+   "stateCode": "MN",
+   "desc": "Manipur's ritual singing, drumming and dancing \u2014 UNESCO intangible heritage since 2013",
+   "wiki": "Meitei_Sankirtana"
+  },
+  {
+   "name": "Yakshagana, Udupi",
+   "cat": "arts",
+   "lat": 13.3389,
+   "lng": 74.7451,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Coastal Karnataka's dance-drama of painted faces and towering headgear; troupes tour November to May",
+   "wiki": "Yakshagana",
+   "best": "Nov\u2013May"
+  },
+  {
+   "name": "Bhuta Kola, Mangaluru",
+   "cat": "festivals",
+   "lat": 12.8717,
+   "lng": 74.8425,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Tuluva spirit-worship ritual of costume, drums and trance, performed at night across Tulu Nadu",
+   "wiki": "Buta_Kola"
+  },
+  {
+   "name": "Sattriya at Auniati Satra",
+   "cat": "arts",
+   "lat": 26.9402,
+   "lng": 94.1238,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Classical dance born in Majuli's satras from Sankardev's tradition; recognised as classical in 2000",
+   "wiki": "Sattriya"
+  },
+  {
+   "name": "Monpa Handmade Paper, Tawang",
+   "cat": "arts",
+   "lat": 27.5883,
+   "lng": 91.8653,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Centuries-old Monpa handmade paper (Mon Shugu), GI-registered in 2024",
+   "wiki": "Tawang"
+  },
+  {
+   "name": "Kalbelia Dance, Pali",
+   "cat": "arts",
+   "lat": 25.77,
+   "lng": 73.33,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Serpentine dance of the Kalbelia community \u2014 UNESCO intangible heritage since 2010; their largest group lives in Pali district",
+   "wiki": "Kalbelia"
+  },
+  {
+   "name": "Jaswant Garh War Memorial",
+   "cat": "history",
+   "lat": 27.5602,
+   "lng": 91.998,
+   "state": "Arunachal Pradesh",
+   "stateCode": "AR",
+   "desc": "Memorial at ~10,000 ft, 25 km from Tawang, to Rifleman Jaswant Singh Rawat, who held his post for 72 hours in 1962",
+   "wiki": "Jaswant_Singh_Rawat",
+   "best": "Mar\u2013May, Sep\u2013Nov"
+  },
+  {
+   "name": "Mount Abu Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 24.6274,
+   "lng": 72.766,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "288 km\u00b2 sanctuary (1960) around Guru Shikhar, Rajasthan's highest peak, with 250+ bird species",
+   "wiki": "Mount_Abu_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Ramgarh Vishdhari Tiger Reserve",
+   "cat": "fauna",
+   "lat": 25.57,
+   "lng": 75.9,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Bundi tiger reserve (2022) that links Ranthambore with Mukundara Hills",
+   "wiki": "Ramgarh_Vishdhari_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Makaravilakku, Sabarimala",
+   "cat": "festivals",
+   "lat": 9.43,
+   "lng": 77.08,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Mid-January festival when pilgrims watch for the Makarajyothi at Ponnambalamedu",
+   "wiki": "Makaravilakku",
+   "best": "Jan"
+  },
+  {
+   "name": "Karam Festival, Ranchi",
+   "cat": "festivals",
+   "lat": 23.36,
+   "lng": 85.33,
+   "state": "Jharkhand",
+   "stateCode": "JH",
+   "desc": "Harvest festival honouring the Karam tree, held in the month of Bhado (Aug\u2013Sep)",
+   "wiki": "Karam_festival",
+   "best": "Aug\u2013Sep"
+  },
+  {
+   "name": "Sama Chakeva, Darbhanga",
+   "cat": "festivals",
+   "lat": 26.17,
+   "lng": 85.9,
+   "state": "Bihar",
+   "stateCode": "BR",
+   "desc": "Mithila folk festival celebrated in November, in the month of Kartik",
+   "wiki": "Sama_Chakeva",
+   "best": "Nov"
+  },
+  {
+   "name": "National Dussehra Fair, Kota",
+   "cat": "festivals",
+   "lat": 25.18,
+   "lng": 75.83,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Dussehra fair begun in 1723 by Maharao Durjanshal Singh Hada, now 25 days long at Dussehra Maidan",
+   "wiki": "Kota,_Rajasthan",
+   "best": "Oct"
+  },
+  {
+   "name": "Urs at Ajmer Sharif",
+   "cat": "festivals",
+   "lat": 26.4561,
+   "lng": 74.6281,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Six-day Urs of Khwaja Moinuddin Chishti in Rajab, the seventh Islamic month",
+   "wiki": "Urs_festival,_Ajmer"
   }
  ],
- "total": 1700
+ "total": 1725
 }
