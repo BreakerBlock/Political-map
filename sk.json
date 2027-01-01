@@ -396,6 +396,17 @@
    "stateCode": "SK",
    "desc": "North Sikkim's black cardamom, GI-tagged in 2015",
    "wiki": "Black_cardamom"
+  },
+  {
+   "name": "Dzongri Trek",
+   "cat": "adventure",
+   "lat": 27.47,
+   "lng": 88.1503,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Stage of the Goecha La trek, a 10 km climb from Tshoka, below Dzongri La (4,417 m)",
+   "wiki": "Goecha_La",
+   "best": "Mar\u2013May, Oct\u2013Nov"
   }
  ]
 }

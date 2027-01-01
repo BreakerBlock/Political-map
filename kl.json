@@ -839,6 +839,16 @@
    "desc": "Mid-January festival when pilgrims watch for the Makarajyothi at Ponnambalamedu",
    "wiki": "Makaravilakku",
    "best": "Jan"
+  },
+  {
+   "name": "Vazhakulam Pineapple",
+   "cat": "cuisine",
+   "lat": 9.94736,
+   "lng": 76.63545,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kerala's 'Pineapple City'; its golden-fleshed pineapple was GI-registered in 2009",
+   "wiki": "Vazhakulam_pineapple"
   }
  ]
 }

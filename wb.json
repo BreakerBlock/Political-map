@@ -755,6 +755,17 @@
    "stateCode": "WB",
    "desc": "Dooars forest known for its elephants, watched from a tower; closed in the monsoon",
    "wiki": "Chapramari_Wildlife_Sanctuary"
+  },
+  {
+   "name": "Glenary's, Darjeeling",
+   "cat": "cuisine",
+   "lat": 27.0375,
+   "lng": 88.26306,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Raj-era bakery and cafe on Nehru Road, begun around 1885 by an Italian family as 'Vado'",
+   "wiki": "Glenary's",
+   "best": "Mar\u2013May, Oct\u2013Nov"
   }
  ]
 }

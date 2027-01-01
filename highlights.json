@@ -10779,7 +10779,185 @@
    "stateCode": "RJ",
    "desc": "Six-day Urs of Khwaja Moinuddin Chishti in Rajab, the seventh Islamic month",
    "wiki": "Urs_festival,_Ajmer"
+  },
+  {
+   "name": "Gir Kesar Mango, Talala",
+   "cat": "cuisine",
+   "lat": 21.05,
+   "lng": 70.55,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Saffron-pulped mango of the Gir foothills in Saurashtra; GI certificate 2011",
+   "wiki": "Gir_Kesar",
+   "best": "Apr\u2013May"
+  },
+  {
+   "name": "Vazhakulam Pineapple",
+   "cat": "cuisine",
+   "lat": 9.94736,
+   "lng": 76.63545,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Kerala's 'Pineapple City'; its golden-fleshed pineapple was GI-registered in 2009",
+   "wiki": "Vazhakulam_pineapple"
+  },
+  {
+   "name": "Kalanamak Rice, Siddharthnagar",
+   "cat": "cuisine",
+   "lat": 27.3005,
+   "lng": 83.0945,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Scented black-husked rice of eastern UP, grown since the Buddhist era; GI 2012",
+   "wiki": "Kalanamak_rice"
+  },
+  {
+   "name": "Nanjangud Rasabale Banana",
+   "cat": "cuisine",
+   "lat": 12.12,
+   "lng": 76.68,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Fragrant rasabale banana from Devarasanahalli near Nanjangud; GI-tagged in 2005",
+   "wiki": "Nanjanagud_banana"
+  },
+  {
+   "name": "Naga King Chilli, Kohima",
+   "cat": "cuisine",
+   "lat": 25.67,
+   "lng": 94.1,
+   "state": "Nagaland",
+   "stateCode": "NL",
+   "desc": "One of the world's hottest chillies; Nagaland's first GI-tagged product, in 2008",
+   "wiki": "Naga_Mircha"
+  },
+  {
+   "name": "Alibag White Onion",
+   "cat": "cuisine",
+   "lat": 18.641,
+   "lng": 72.89,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Sweet, mild 'pandhara kanda' of Alibag, Raigad, braided into 'veni' plaits; GI-tagged",
+   "wiki": "Alibag_White_onion"
+  },
+  {
+   "name": "Kolhapur Jaggery",
+   "cat": "cuisine",
+   "lat": 16.69167,
+   "lng": 74.23333,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Golden unrefined cane jaggery, 'Kolhapuri gul', used for tilgul at Sankranti; GI 2014",
+   "wiki": "Kolhapur_jaggery"
+  },
+  {
+   "name": "Glenary's, Darjeeling",
+   "cat": "cuisine",
+   "lat": 27.0375,
+   "lng": 88.26306,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Raj-era bakery and cafe on Nehru Road, begun around 1885 by an Italian family as 'Vado'",
+   "wiki": "Glenary's",
+   "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "Boka Chaul, Nalbari",
+   "cat": "cuisine",
+   "lat": 26.445,
+   "lng": 91.44,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Lower Assam's 'magic rice', ready to eat after a soak in cold water; GI certificate 2018",
+   "wiki": "Boka_Chaul"
+  },
+  {
+   "name": "Chidiya Tapu",
+   "cat": "scenic",
+   "lat": 11.5055,
+   "lng": 92.7006,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Southern tip of South Andaman, ~28 km from Sri Vijaya Puram: 45+ bird species and sunsets",
+   "best": "Oct\u2013May"
+  },
+  {
+   "name": "Serenity Beach Surfing, Kottakuppam",
+   "cat": "adventure",
+   "lat": 11.9691,
+   "lng": 79.8446,
+   "state": "Tamil Nadu",
+   "stateCode": "TN",
+   "desc": "Beginner surf break just north of Puducherry, where piers built after 2004 shape gentle waves",
+   "best": "Jun\u2013Feb"
+  },
+  {
+   "name": "Dzongri Trek",
+   "cat": "adventure",
+   "lat": 27.47,
+   "lng": 88.1503,
+   "state": "Sikkim",
+   "stateCode": "SK",
+   "desc": "Stage of the Goecha La trek, a 10 km climb from Tshoka, below Dzongri La (4,417 m)",
+   "wiki": "Goecha_La",
+   "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "National Cactus Garden, Panchkula",
+   "cat": "scenic",
+   "lat": 30.697688,
+   "lng": 76.850776,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "7-acre Sector 5 garden of cacti and succulents, often called Asia's largest",
+   "wiki": "National_Cactus_and_Succulent_Botanical_Garden_and_Research_Centre",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tilyar Lake, Rohtak",
+   "cat": "scenic",
+   "lat": 28.87889,
+   "lng": 76.63583,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "132-acre canal-fed lake with Rohtak Zoo in its complex, ~70 km from Delhi",
+   "wiki": "Tilyar_Lake",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sthaneshwar Mahadev Temple",
+   "cat": "religious",
+   "lat": 29.981,
+   "lng": 76.828,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Thanesar Shiva temple where the Pandavas and Krishna are said to have prayed before the war",
+   "wiki": "Sthaneshwar_Mahadev_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Adi Badri, Haryana",
+   "cat": "religious",
+   "lat": 30.27,
+   "lng": 77.27,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Sivalik-foothill temples beside ASI-excavated Buddhist stupa ruins, linked to the Saraswati",
+   "wiki": "Adi_Badri,_Haryana",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sheesh Mahal, Farrukhnagar",
+   "cat": "history",
+   "lat": 28.447,
+   "lng": 76.82,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Faujdar Khan's 'Glass Palace', named for its mirror-inlaid interiors; being restored",
+   "wiki": "Farrukhnagar",
+   "best": "Oct\u2013Mar"
   }
  ],
- "total": 1725
+ "total": 1742
 }

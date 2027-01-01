@@ -787,6 +787,16 @@
    "stateCode": "UP",
    "desc": "Apple-red guava with deep pink flesh, Prayagraj's signature fruit",
    "wiki": "Allahabadi_Surkha"
+  },
+  {
+   "name": "Kalanamak Rice, Siddharthnagar",
+   "cat": "cuisine",
+   "lat": 27.3005,
+   "lng": 83.0945,
+   "state": "Uttar Pradesh",
+   "stateCode": "UP",
+   "desc": "Scented black-husked rice of eastern UP, grown since the Buddhist era; GI 2012",
+   "wiki": "Kalanamak_rice"
   }
  ]
 }

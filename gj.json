@@ -621,6 +621,17 @@
    "stateCode": "GJ",
    "desc": "Aravalli hill forest protected since 1978 for the sloth bear",
    "wiki": "Jessore_Sloth_Bear_Sanctuary"
+  },
+  {
+   "name": "Gir Kesar Mango, Talala",
+   "cat": "cuisine",
+   "lat": 21.05,
+   "lng": 70.55,
+   "state": "Gujarat",
+   "stateCode": "GJ",
+   "desc": "Saffron-pulped mango of the Gir foothills in Saurashtra; GI certificate 2011",
+   "wiki": "Gir_Kesar",
+   "best": "Apr\u2013May"
   }
  ]
 }

@@ -451,6 +451,16 @@
    "stateCode": "AS",
    "desc": "Classical dance born in Majuli's satras from Sankardev's tradition; recognised as classical in 2000",
    "wiki": "Sattriya"
+  },
+  {
+   "name": "Boka Chaul, Nalbari",
+   "cat": "cuisine",
+   "lat": 26.445,
+   "lng": 91.44,
+   "state": "Assam",
+   "stateCode": "AS",
+   "desc": "Lower Assam's 'magic rice', ready to eat after a soak in cold water; GI certificate 2018",
+   "wiki": "Boka_Chaul"
   }
  ]
 }

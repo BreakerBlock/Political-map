@@ -1018,6 +1018,16 @@
    "stateCode": "KA",
    "desc": "Tuluva spirit-worship ritual of costume, drums and trance, performed at night across Tulu Nadu",
    "wiki": "Buta_Kola"
+  },
+  {
+   "name": "Nanjangud Rasabale Banana",
+   "cat": "cuisine",
+   "lat": 12.12,
+   "lng": 76.68,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "Fragrant rasabale banana from Devarasanahalli near Nanjangud; GI-tagged in 2005",
+   "wiki": "Nanjanagud_banana"
   }
  ]
 }

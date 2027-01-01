@@ -595,6 +595,16 @@
     {
      "key": "MH|Mahuli Fort Trek",
      "line": "Climb to the pinnacles of Thane's highest fort, 2,815 ft up."
+    },
+    {
+     "key": "TN|Serenity Beach Surfing, Kottakuppam",
+     "line": "Catch your first wave at Serenity Beach, Puducherry's gentle beginner break.",
+     "season": "Jun\u2013Feb"
+    },
+    {
+     "key": "SK|Dzongri Trek",
+     "line": "Climb to Dzongri on the Goecha La trail for a sunrise skyline of Himalayan giants.",
+     "season": "Mar\u2013May, Oct\u2013Nov"
     }
    ]
   },
@@ -1638,6 +1648,11 @@
      "key": "KA|Talakaveri",
      "line": "Stand at the hilltop spring where the Kaveri is born.",
      "season": "Oct"
+    },
+    {
+     "key": "HR|Sthaneshwar Mahadev Temple",
+     "line": "Pray where legend says the Pandavas sought Shiva's blessing before the Kurukshetra war.",
+     "season": "Oct\u2013Mar"
     }
    ]
   },
@@ -2218,6 +2233,21 @@
      "key": "JK|Wular Lake",
      "line": "Drift on one of the subcontinent's biggest freshwater lakes.",
      "season": "Apr\u2013Oct"
+    },
+    {
+     "key": "RJ|Guru Shikhar",
+     "line": "Stand at 1,722 m on Guru Shikhar, the roof of the Aravallis.",
+     "season": "Oct\u2013Mar"
+    },
+    {
+     "key": "AN|Chidiya Tapu",
+     "line": "Watch the sun go down at Chidiya Tapu, the 'bird island' at South Andaman's tip.",
+     "season": "Oct\u2013May"
+    },
+    {
+     "key": "UK|Sattal",
+     "line": "Wander the shores of seven linked lakes in oak and pine forest near Nainital.",
+     "season": "Mar\u2013Jun, Oct\u2013Nov"
     }
    ]
   },
@@ -2599,6 +2629,31 @@
     {
      "key": "ML|Iewduh (Bara Bazaar), Shillong",
      "line": "Lose yourself in Meghalaya's oldest market."
+    },
+    {
+     "key": "GJ|Gir Kesar Mango, Talala",
+     "line": "Bite into the saffron-orange Kesar, the Gir foothills' mango, when it hits the market in April\u2013May.",
+     "season": "Apr\u2013May"
+    },
+    {
+     "key": "NL|Naga King Chilli, Kohima",
+     "line": "Dare a taste of Nagaland's king chilli, one of the hottest in the world and the state's first GI product.",
+     "season": "Oct\u2013May"
+    },
+    {
+     "key": "AS|Boka Chaul, Nalbari",
+     "line": "Try Assam's 'magic rice': no cooking, just a soak in cold water, as Ahom soldiers once ate it.",
+     "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "MH|Alibag White Onion",
+     "line": "See Alibag's sweet white onions braided into 'veni' plaits that keep for up to a year.",
+     "season": "Jan\u2013Apr"
+    },
+    {
+     "key": "WB|Glenary's, Darjeeling",
+     "line": "Take tea and pastries at Glenary's, a Darjeeling bakery since about 1885.",
+     "season": "Mar\u2013May, Oct\u2013Nov"
     }
    ]
   },

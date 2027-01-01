@@ -1211,6 +1211,26 @@
    "stateCode": "MH",
    "desc": "Thane district's highest point (2,815 ft), a pinnacle fort Shivaji took from the Mughals in 1658",
    "wiki": "Mahuli"
+  },
+  {
+   "name": "Alibag White Onion",
+   "cat": "cuisine",
+   "lat": 18.641,
+   "lng": 72.89,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Sweet, mild 'pandhara kanda' of Alibag, Raigad, braided into 'veni' plaits; GI-tagged",
+   "wiki": "Alibag_White_onion"
+  },
+  {
+   "name": "Kolhapur Jaggery",
+   "cat": "cuisine",
+   "lat": 16.69167,
+   "lng": 74.23333,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Golden unrefined cane jaggery, 'Kolhapuri gul', used for tilgul at Sankranti; GI 2014",
+   "wiki": "Kolhapur_jaggery"
   }
  ]
 }

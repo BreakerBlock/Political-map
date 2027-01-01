@@ -334,6 +334,61 @@
    "desc": "Water palace on an artificial lake, built in 1591 by Mughal governor Shah Quli Khan",
    "wiki": "Jal_Mahal_(Narnaul)",
    "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "National Cactus Garden, Panchkula",
+   "cat": "scenic",
+   "lat": 30.697688,
+   "lng": 76.850776,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "7-acre Sector 5 garden of cacti and succulents, often called Asia's largest",
+   "wiki": "National_Cactus_and_Succulent_Botanical_Garden_and_Research_Centre",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Tilyar Lake, Rohtak",
+   "cat": "scenic",
+   "lat": 28.87889,
+   "lng": 76.63583,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "132-acre canal-fed lake with Rohtak Zoo in its complex, ~70 km from Delhi",
+   "wiki": "Tilyar_Lake",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sthaneshwar Mahadev Temple",
+   "cat": "religious",
+   "lat": 29.981,
+   "lng": 76.828,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Thanesar Shiva temple where the Pandavas and Krishna are said to have prayed before the war",
+   "wiki": "Sthaneshwar_Mahadev_Temple",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Adi Badri, Haryana",
+   "cat": "religious",
+   "lat": 30.27,
+   "lng": 77.27,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Sivalik-foothill temples beside ASI-excavated Buddhist stupa ruins, linked to the Saraswati",
+   "wiki": "Adi_Badri,_Haryana",
+   "best": "Oct\u2013Mar"
+  },
+  {
+   "name": "Sheesh Mahal, Farrukhnagar",
+   "cat": "history",
+   "lat": 28.447,
+   "lng": 76.82,
+   "state": "Haryana",
+   "stateCode": "HR",
+   "desc": "Faujdar Khan's 'Glass Palace', named for its mirror-inlaid interiors; being restored",
+   "wiki": "Farrukhnagar",
+   "best": "Oct\u2013Mar"
   }
  ]
 }

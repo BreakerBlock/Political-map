@@ -238,6 +238,16 @@
    "desc": "256 km\u00b2 of reefs and mangroves in Ritchie's Archipelago, named after the Rani of Jhansi",
    "wiki": "Rani_Jhansi_Marine_National_Park",
    "best": "Nov\u2013Apr"
+  },
+  {
+   "name": "Chidiya Tapu",
+   "cat": "scenic",
+   "lat": 11.5055,
+   "lng": 92.7006,
+   "state": "Andaman & Nicobar",
+   "stateCode": "AN",
+   "desc": "Southern tip of South Andaman, ~28 km from Sri Vijaya Puram: 45+ bird species and sunsets",
+   "best": "Oct\u2013May"
   }
  ]
 }

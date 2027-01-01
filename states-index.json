@@ -27,7 +27,7 @@
   "name": "Haryana",
   "lat": 29.2,
   "lng": 76.1,
-  "count": 31
+  "count": 36
  },
  "UK": {
   "name": "Uttarakhand",
@@ -51,7 +51,7 @@
   "name": "Uttar Pradesh",
   "lat": 27.0,
   "lng": 80.5,
-  "count": 74
+  "count": 75
  },
  "BR": {
   "name": "Bihar",
@@ -63,7 +63,7 @@
   "name": "Gujarat",
   "lat": 22.6,
   "lng": 71.6,
-  "count": 58
+  "count": 59
  },
  "MP": {
   "name": "Madhya Pradesh",
@@ -87,7 +87,7 @@
   "name": "West Bengal",
   "lat": 24.0,
   "lng": 87.9,
-  "count": 71
+  "count": 72
  },
  "OD": {
   "name": "Odisha",
@@ -99,7 +99,7 @@
   "name": "Maharashtra",
   "lat": 19.3,
   "lng": 76.2,
-  "count": 113
+  "count": 115
  },
  "TS": {
   "name": "Telangana",
@@ -117,7 +117,7 @@
   "name": "Karnataka",
   "lat": 14.8,
   "lng": 76.1,
-  "count": 96
+  "count": 97
  },
  "GA": {
   "name": "Goa",
@@ -129,19 +129,19 @@
   "name": "Kerala",
   "lat": 10.4,
   "lng": 76.4,
-  "count": 79
+  "count": 80
  },
  "TN": {
   "name": "Tamil Nadu",
   "lat": 11.0,
   "lng": 78.5,
-  "count": 82
+  "count": 83
  },
  "AS": {
   "name": "Assam",
   "lat": 26.3,
   "lng": 92.9,
-  "count": 43
+  "count": 44
  },
  "ML": {
   "name": "Meghalaya",
@@ -159,7 +159,7 @@
   "name": "Nagaland",
   "lat": 26.1,
   "lng": 94.4,
-  "count": 25
+  "count": 26
  },
  "MN": {
   "name": "Manipur",
@@ -183,13 +183,13 @@
   "name": "Sikkim",
   "lat": 27.6,
   "lng": 88.5,
-  "count": 37
+  "count": 38
  },
  "AN": {
   "name": "Andaman & Nicobar",
   "lat": 11.6,
   "lng": 92.7,
-  "count": 22
+  "count": 23
  },
  "LD": {
   "name": "Lakshadweep",
