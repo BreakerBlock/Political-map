@@ -791,6 +791,37 @@
    "desc": "15,069 ft summit climb that starts at Auli \u2014 open for about a month each spring",
    "wiki": "Auli,_Uttarakhand",
    "best": "Apr"
+  },
+  {
+   "name": "Gartang Gali, Nelang Valley",
+   "cat": "adventure",
+   "lat": 31.1125,
+   "lng": 79.00472,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Cliffside wooden stairway on an old Tibet trade route, reopened in 2021 after 59 years",
+   "wiki": "Nelang"
+  },
+  {
+   "name": "Harsil",
+   "cat": "scenic",
+   "lat": 31.033,
+   "lng": 78.733,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Apple-orchard village at 2,745 m on the Bhagirathi, on the road to Gangotri",
+   "wiki": "Harsil"
+  },
+  {
+   "name": "Kalpeshwar",
+   "cat": "religious",
+   "lat": 30.5770417,
+   "lng": 79.4229139,
+   "state": "Uttarakhand",
+   "stateCode": "UK",
+   "desc": "Fifth of the Panch Kedar, at 2,200 m in the Urgam valley \u2014 the only one open all year",
+   "wiki": "Kalpeshwar",
+   "best": "All year"
   }
  ]
 }

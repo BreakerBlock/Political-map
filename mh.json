@@ -1231,6 +1231,17 @@
    "stateCode": "MH",
    "desc": "Golden unrefined cane jaggery, 'Kolhapuri gul', used for tilgul at Sankranti; GI 2014",
    "wiki": "Kolhapur_jaggery"
+  },
+  {
+   "name": "Anjaneri Fort Trek",
+   "cat": "adventure",
+   "lat": 19.92,
+   "lng": 73.57,
+   "state": "Maharashtra",
+   "stateCode": "MH",
+   "desc": "Hill-fort climb near Nashik, legendary birthplace of Hanuman, with Jain rock-cut caves",
+   "wiki": "Anjaneri",
+   "best": "Jul\u2013Sep"
   }
  ]
 }

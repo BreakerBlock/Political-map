@@ -1028,6 +1028,16 @@
    "stateCode": "KA",
    "desc": "Fragrant rasabale banana from Devarasanahalli near Nanjangud; GI-tagged in 2005",
    "wiki": "Nanjanagud_banana"
+  },
+  {
+   "name": "Cauvery Wildlife Sanctuary",
+   "cat": "fauna",
+   "lat": 12.17,
+   "lng": 77.543,
+   "state": "Karnataka",
+   "stateCode": "KA",
+   "desc": "1,027 km\u00b2 of Kaveri gorge country \u2014 Mekedatu, the Sangam and Hogenakal falls",
+   "wiki": "Cauvery_Wildlife_Sanctuary"
   }
  ]
 }

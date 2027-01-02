@@ -628,6 +628,17 @@
    "desc": "One of the subcontinent's largest freshwater lakes, 30 to 189 km\u00b2 by season",
    "wiki": "Wular_Lake",
    "best": "Apr\u2013Oct"
+  },
+  {
+   "name": "Tosa Maidan",
+   "cat": "scenic",
+   "lat": 33.91778,
+   "lng": 74.49917,
+   "state": "Jammu & Kashmir",
+   "stateCode": "JK",
+   "desc": "Vast Pir Panjal meadow in Budgam with summer Gujjar camps \u2014 open to visitors since 2016",
+   "wiki": "Tosa_Maidan",
+   "best": "Jun\u2013Sep"
   }
  ]
 }

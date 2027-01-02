@@ -766,6 +766,27 @@
    "desc": "Raj-era bakery and cafe on Nehru Road, begun around 1885 by an Italian family as 'Vado'",
    "wiki": "Glenary's",
    "best": "Mar\u2013May, Oct\u2013Nov"
+  },
+  {
+   "name": "Jhapan Festival, Bishnupur",
+   "cat": "festivals",
+   "lat": 23.0708583,
+   "lng": 87.319111,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "Snake charmers and Manasa idols parade on the last day of Srabon in Bankura's temple town",
+   "wiki": "Culture_of_Bankura_district",
+   "best": "Aug"
+  },
+  {
+   "name": "Krishnanagar Clay Dolls, Ghurni",
+   "cat": "arts",
+   "lat": 23.4286,
+   "lng": 88.5063,
+   "state": "West Bengal",
+   "stateCode": "WB",
+   "desc": "The Jalangi-bank neighbourhood where Krishnanagar's lifelike clay dolls are modelled",
+   "wiki": "Ghurni"
   }
  ]
 }

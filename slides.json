@@ -605,6 +605,19 @@
      "key": "SK|Dzongri Trek",
      "line": "Climb to Dzongri on the Goecha La trail for a sunrise skyline of Himalayan giants.",
      "season": "Mar\u2013May, Oct\u2013Nov"
+    },
+    {
+     "key": "UK|Gartang Gali, Nelang Valley",
+     "line": "Walk the cliffside wooden stairway on an old Tibet trade route, reopened in 2021 after 59 years."
+    },
+    {
+     "key": "LA|Pensi La",
+     "line": "Crest the 4,400 m gateway into Zanskar, with the Drang-Drung glacier spilling below."
+    },
+    {
+     "key": "MH|Anjaneri Fort Trek",
+     "line": "Climb the monsoon-green hill near Nashik held to be Hanuman's birthplace.",
+     "season": "Jul\u2013Sep"
     }
    ]
   },
@@ -1101,6 +1114,16 @@
      "key": "RJ|National Dussehra Fair, Kota",
      "line": "Walk a Dussehra fair that has run since 1723, now 25 days long.",
      "season": "Oct"
+    },
+    {
+     "key": "RJ|Rajasthan International Folk Festival",
+     "line": "Hear Rajasthan's folk masters under the brightest full moon of the year at Mehrangarh.",
+     "season": "Oct"
+    },
+    {
+     "key": "LA|Takthok Tsechu",
+     "line": "Watch masked dances at Ladakh's only Nyingma monastery, built around a meditation cave.",
+     "season": "Jul\u2013Aug"
     }
    ]
   },
@@ -1962,6 +1985,10 @@
      "key": "NL|Kisama Heritage Village",
      "line": "Walk the morungs of all 17 Naga tribes at the Hornbill venue.",
      "season": "Oct\u2013Apr"
+    },
+    {
+     "key": "HP|Masrur Rock-cut Temples",
+     "line": "Stand before 8th-century temples carved out of a single ridge, the Dhauladhars behind."
     }
    ]
   },
@@ -2248,6 +2275,11 @@
      "key": "UK|Sattal",
      "line": "Wander the shores of seven linked lakes in oak and pine forest near Nainital.",
      "season": "Mar\u2013Jun, Oct\u2013Nov"
+    },
+    {
+     "key": "JK|Tosa Maidan",
+     "line": "Roam a vast Pir Panjal meadow, open to travellers only since 2016.",
+     "season": "Jun\u2013Sep"
     }
    ]
   },
@@ -2958,6 +2990,18 @@
     {
      "key": "AS|Sattriya at Auniati Satra",
      "line": "See Sattriya, the classical dance of Majuli's monasteries."
+    },
+    {
+     "key": "KL|Uru Boat-building, Beypore",
+     "line": "See teak dhows built by hand, plank by plank, at the Chaliyar estuary."
+    },
+    {
+     "key": "RJ|Pichhwai Painting, Nathdwara",
+     "line": "Watch painters fill great cloths with Krishna, made to hang behind Shrinathji."
+    },
+    {
+     "key": "WB|Krishnanagar Clay Dolls, Ghurni",
+     "line": "Meet the modellers of Ghurni, whose lifelike clay figures made Krishnanagar famous."
     }
    ]
   },

@@ -865,6 +865,47 @@
    "desc": "The National Winter Carnival, held in Manali every January",
    "wiki": "Manali,_Himachal_Pradesh",
    "best": "Jan"
+  },
+  {
+   "name": "Masrur Rock-cut Temples",
+   "cat": "history",
+   "lat": 32.072556,
+   "lng": 76.137083,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Early 8th-century temples carved from a single ridge, facing the Dhauladhar range",
+   "wiki": "Masrur_Temples"
+  },
+  {
+   "name": "Baijnath Temple",
+   "cat": "religious",
+   "lat": 32.08361,
+   "lng": 76.96639,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Nagara-style Shiva temple to Vaidyanath in the Kangra valley, built by two merchants in 1204",
+   "wiki": "Baijnath_Temple"
+  },
+  {
+   "name": "Kaza",
+   "cat": "scenic",
+   "lat": 32.22556,
+   "lng": 78.07139,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Spiti's largest town at 3,650 m \u2014 one of India's coldest, and the base for Key, Kibber and Langza",
+   "wiki": "Kaza,_Himachal_Pradesh",
+   "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Sissu",
+   "cat": "scenic",
+   "lat": 32.48333,
+   "lng": 77.11667,
+   "state": "Himachal Pradesh",
+   "stateCode": "HP",
+   "desc": "Lahaul village at 3,120 m on the Chandra, just past the Atal Tunnel, facing a glacier-fed waterfall",
+   "wiki": "Sissu"
   }
  ]
 }

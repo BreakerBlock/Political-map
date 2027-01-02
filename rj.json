@@ -905,6 +905,27 @@
    "stateCode": "RJ",
    "desc": "Six-day Urs of Khwaja Moinuddin Chishti in Rajab, the seventh Islamic month",
    "wiki": "Urs_festival,_Ajmer"
+  },
+  {
+   "name": "Pichhwai Painting, Nathdwara",
+   "cat": "arts",
+   "lat": 24.93,
+   "lng": 73.82,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Large cloth paintings of Krishna made to hang behind Shrinathji \u2014 Nathdwara's signature art",
+   "wiki": "Pichhwai"
+  },
+  {
+   "name": "Rajasthan International Folk Festival",
+   "cat": "festivals",
+   "lat": 26.29806,
+   "lng": 73.01889,
+   "state": "Rajasthan",
+   "stateCode": "RJ",
+   "desc": "Folk musicians from Rajasthan and the world play Mehrangarh Fort at the Sharad Purnima full moon",
+   "wiki": "Rajasthan_International_Folk_Festival",
+   "best": "Oct"
   }
  ]
 }

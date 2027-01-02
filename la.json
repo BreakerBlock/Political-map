@@ -464,6 +464,38 @@
    "desc": "4,000 km\u00b2 of cold desert, one of India's few homes of the kiang (Tibetan wild ass)",
    "wiki": "Changthang_Wildlife_Sanctuary",
    "best": "Jun\u2013Sep"
+  },
+  {
+   "name": "Takthok Tsechu",
+   "cat": "festivals",
+   "lat": 34.00528,
+   "lng": 77.82028,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "Masked dances at Ladakh's only Nyingma monastery, built around Padmasambhava's cave",
+   "wiki": "Takthok_Monastery",
+   "best": "Jul\u2013Aug"
+  },
+  {
+   "name": "Pensi La",
+   "cat": "adventure",
+   "lat": 33.8678,
+   "lng": 76.3553,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "4,400 m gateway to Zanskar, between the Suru and Zanskar valleys",
+   "wiki": "Pensi_La"
+  },
+  {
+   "name": "Drang-Drung Glacier",
+   "cat": "scenic",
+   "lat": 33.7552,
+   "lng": 76.301,
+   "state": "Ladakh",
+   "stateCode": "LA",
+   "desc": "23 km river of ice below Pensi La \u2014 Ladakh's largest glacier after Siachen",
+   "wiki": "Drang-Drung_Glacier",
+   "best": "Jul\u2013Aug"
   }
  ]
 }

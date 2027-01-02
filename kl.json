@@ -849,6 +849,26 @@
    "stateCode": "KL",
    "desc": "Kerala's 'Pineapple City'; its golden-fleshed pineapple was GI-registered in 2009",
    "wiki": "Vazhakulam_pineapple"
+  },
+  {
+   "name": "Uru Boat-building, Beypore",
+   "cat": "arts",
+   "lat": 11.17358,
+   "lng": 75.80395,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "Teak dhows still built by hand at the Chaliyar estuary, as they were for Arab traders",
+   "wiki": "Uru_(boat)"
+  },
+  {
+   "name": "Chendamangalam Handloom",
+   "cat": "arts",
+   "lat": 10.1797,
+   "lng": 76.2097,
+   "state": "Kerala",
+   "stateCode": "KL",
+   "desc": "GI-tagged cotton saris and mundus with the puliyilakara (tamarind-leaf) border",
+   "wiki": "Chendamangalam_saree"
   }
  ]
 }
